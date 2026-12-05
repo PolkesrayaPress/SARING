@@ -1,0 +1,11 @@
+/* Browser-local conversion of flat tabular data. No network or upload. */
+import {dataset,num} from './core.js';
+export function parseCSV(text,delimiter=','){
+ if(![',',';','\t'].includes(delimiter))throw Error('Pemisah tidak valid');
+ let rows=[],row=[],cell='',quote=false,s=String(text).replace(/^\uFEFF/,'');
+ for(let i=0;i<s.length;i++){let c=s[i];if(quote){if(c==='"'){if(s[i+1]==='"'){cell+='"';i++}else quote=false}else cell+=c;continue}if(c==='"'&&cell===''){quote=true;continue}if(c===delimiter){row.push(cell);cell='';continue}if(c==='\r'||c==='\n'){if(c==='\r'&&s[i+1]==='\n')i++;row.push(cell);if(row.some(x=>x.trim()))rows.push(row);row=[];cell='';continue}cell+=c;}if(quote)throw Error('CSV: kutip tidak tertutup');row.push(cell);if(row.some(x=>x.trim()))rows.push(row);if(!rows.length)throw Error('CSV kosong');let h=rows.shift().map(x=>x.trim());if(h.some(x=>!x)||new Set(h).size!==h.length)throw Error('Header kosong/duplikat');return rows.map((r,i)=>{if(r.length!==h.length)throw Error('Jumlah kolom salah di baris '+(i+2));return Object.fromEntries(h.map((k,j)=>[k,r[j]]))});}
+export function convertFlat(rows,{idKey,nameKey,naKey,basis,unit,source,prefix,decimal='dot'}){
+ if(!Array.isArray(rows)||rows.length>20000)throw Error('Maksimum 20.000 record per batch');
+ if(!/^[A-Za-z0-9_-]{1,40}$/.test(prefix)||!['mg','g_sodium','g_salt'].includes(unit)||!['dot','comma'].includes(decimal))throw Error('Pengaturan konversi tidak valid');
+ const factor={mg:1,g_sodium:1000,g_salt:400}[unit];
+ return dataset(rows.map((r,i)=>{if(!r||typeof r!=='object'||!Object.hasOwn(r,nameKey)||!Object.hasOwn(r,naKey)||(idKey&&!Object.hasOwn(r,idKey)))throw Error('Kolom tidak ditemukan di record '+(i+1));let v=r[naKey];if(typeof v==='string'){v=v.trim();if(['','-','—','NA','N/A','NULL','ND','TR','TRACE'].includes(v.toUpperCase()))v=null;else if(decimal==='comma'){if(!/^\d+(,\d+)?$/.test(v))throw Error('Format angka koma tidak valid pada record '+(i+1));v=v.replace(',','.')}}let n=num(v,{max:100000});return {id:prefix+'-'+(idKey?String(r[idKey]):String(i+1)),name:String(r[nameKey]??''),basis,sodium_mg:n===null?null:n*factor,source,status:'impor lokal; belum ditelaah',notes:'Konversi dari '+unit+'; basis '+basis+'; ID sumber '+(idKey?String(r[idKey]):String(i+1))}}));}

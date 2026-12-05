@@ -1,0 +1,299 @@
+[
+  {
+    "id": "fda-0",
+    "name": "Asparagus mentah",
+    "basis": "100g",
+    "sodium_mg": 0.0,
+    "source": "FDA Nutrition Information for Raw Vegetables (US), https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables",
+    "status": "referensi label dibulatkan (AS)",
+    "notes": "0 mg per 93 g pada tabel FDA; konversi ke 100 g. Nol dapat merupakan hasil pembulatan, bukan bukti bebas natrium."
+  },
+  {
+    "id": "fda-1",
+    "name": "Paprika mentah",
+    "basis": "100g",
+    "sodium_mg": 27.027,
+    "source": "FDA Nutrition Information for Raw Vegetables (US), https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables",
+    "status": "referensi label dibulatkan (AS)",
+    "notes": "40 mg per 148 g pada tabel FDA; konversi ke 100 g. Nol dapat merupakan hasil pembulatan, bukan bukti bebas natrium."
+  },
+  {
+    "id": "fda-2",
+    "name": "Brokoli mentah",
+    "basis": "100g",
+    "sodium_mg": 54.054,
+    "source": "FDA Nutrition Information for Raw Vegetables (US), https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables",
+    "status": "referensi label dibulatkan (AS)",
+    "notes": "80 mg per 148 g pada tabel FDA; konversi ke 100 g. Nol dapat merupakan hasil pembulatan, bukan bukti bebas natrium."
+  },
+  {
+    "id": "fda-3",
+    "name": "Wortel mentah",
+    "basis": "100g",
+    "sodium_mg": 76.923,
+    "source": "FDA Nutrition Information for Raw Vegetables (US), https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables",
+    "status": "referensi label dibulatkan (AS)",
+    "notes": "60 mg per 78 g pada tabel FDA; konversi ke 100 g. Nol dapat merupakan hasil pembulatan, bukan bukti bebas natrium."
+  },
+  {
+    "id": "fda-4",
+    "name": "Kembang kol mentah",
+    "basis": "100g",
+    "sodium_mg": 30.303,
+    "source": "FDA Nutrition Information for Raw Vegetables (US), https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables",
+    "status": "referensi label dibulatkan (AS)",
+    "notes": "30 mg per 99 g pada tabel FDA; konversi ke 100 g. Nol dapat merupakan hasil pembulatan, bukan bukti bebas natrium."
+  },
+  {
+    "id": "fda-5",
+    "name": "Seledri mentah",
+    "basis": "100g",
+    "sodium_mg": 104.545,
+    "source": "FDA Nutrition Information for Raw Vegetables (US), https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables",
+    "status": "referensi label dibulatkan (AS)",
+    "notes": "115 mg per 110 g pada tabel FDA; konversi ke 100 g. Nol dapat merupakan hasil pembulatan, bukan bukti bebas natrium."
+  },
+  {
+    "id": "fda-6",
+    "name": "Mentimun mentah",
+    "basis": "100g",
+    "sodium_mg": 0.0,
+    "source": "FDA Nutrition Information for Raw Vegetables (US), https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables",
+    "status": "referensi label dibulatkan (AS)",
+    "notes": "0 mg per 99 g pada tabel FDA; konversi ke 100 g. Nol dapat merupakan hasil pembulatan, bukan bukti bebas natrium."
+  },
+  {
+    "id": "fda-7",
+    "name": "Buncis mentah",
+    "basis": "100g",
+    "sodium_mg": 0.0,
+    "source": "FDA Nutrition Information for Raw Vegetables (US), https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables",
+    "status": "referensi label dibulatkan (AS)",
+    "notes": "0 mg per 83 g pada tabel FDA; konversi ke 100 g. Nol dapat merupakan hasil pembulatan, bukan bukti bebas natrium."
+  },
+  {
+    "id": "fda-8",
+    "name": "Kubis hijau mentah",
+    "basis": "100g",
+    "sodium_mg": 23.81,
+    "source": "FDA Nutrition Information for Raw Vegetables (US), https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables",
+    "status": "referensi label dibulatkan (AS)",
+    "notes": "20 mg per 84 g pada tabel FDA; konversi ke 100 g. Nol dapat merupakan hasil pembulatan, bukan bukti bebas natrium."
+  },
+  {
+    "id": "fda-9",
+    "name": "Daun bawang mentah",
+    "basis": "100g",
+    "sodium_mg": 40.0,
+    "source": "FDA Nutrition Information for Raw Vegetables (US), https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables",
+    "status": "referensi label dibulatkan (AS)",
+    "notes": "10 mg per 25 g pada tabel FDA; konversi ke 100 g. Nol dapat merupakan hasil pembulatan, bukan bukti bebas natrium."
+  },
+  {
+    "id": "fda-10",
+    "name": "Selada iceberg mentah",
+    "basis": "100g",
+    "sodium_mg": 11.236,
+    "source": "FDA Nutrition Information for Raw Vegetables (US), https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables",
+    "status": "referensi label dibulatkan (AS)",
+    "notes": "10 mg per 89 g pada tabel FDA; konversi ke 100 g. Nol dapat merupakan hasil pembulatan, bukan bukti bebas natrium."
+  },
+  {
+    "id": "fda-11",
+    "name": "Selada daun mentah",
+    "basis": "100g",
+    "sodium_mg": 41.176,
+    "source": "FDA Nutrition Information for Raw Vegetables (US), https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables",
+    "status": "referensi label dibulatkan (AS)",
+    "notes": "35 mg per 85 g pada tabel FDA; konversi ke 100 g. Nol dapat merupakan hasil pembulatan, bukan bukti bebas natrium."
+  },
+  {
+    "id": "fda-12",
+    "name": "Jamur mentah",
+    "basis": "100g",
+    "sodium_mg": 17.857,
+    "source": "FDA Nutrition Information for Raw Vegetables (US), https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables",
+    "status": "referensi label dibulatkan (AS)",
+    "notes": "15 mg per 84 g pada tabel FDA; konversi ke 100 g. Nol dapat merupakan hasil pembulatan, bukan bukti bebas natrium."
+  },
+  {
+    "id": "fda-13",
+    "name": "Bawang bombai mentah",
+    "basis": "100g",
+    "sodium_mg": 3.378,
+    "source": "FDA Nutrition Information for Raw Vegetables (US), https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables",
+    "status": "referensi label dibulatkan (AS)",
+    "notes": "5 mg per 148 g pada tabel FDA; konversi ke 100 g. Nol dapat merupakan hasil pembulatan, bukan bukti bebas natrium."
+  },
+  {
+    "id": "fda-14",
+    "name": "Kentang mentah",
+    "basis": "100g",
+    "sodium_mg": 0.0,
+    "source": "FDA Nutrition Information for Raw Vegetables (US), https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables",
+    "status": "referensi label dibulatkan (AS)",
+    "notes": "0 mg per 148 g pada tabel FDA; konversi ke 100 g. Nol dapat merupakan hasil pembulatan, bukan bukti bebas natrium."
+  },
+  {
+    "id": "fda-15",
+    "name": "Lobak mentah",
+    "basis": "100g",
+    "sodium_mg": 64.706,
+    "source": "FDA Nutrition Information for Raw Vegetables (US), https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables",
+    "status": "referensi label dibulatkan (AS)",
+    "notes": "55 mg per 85 g pada tabel FDA; konversi ke 100 g. Nol dapat merupakan hasil pembulatan, bukan bukti bebas natrium."
+  },
+  {
+    "id": "fda-16",
+    "name": "Labu summer squash mentah",
+    "basis": "100g",
+    "sodium_mg": 0.0,
+    "source": "FDA Nutrition Information for Raw Vegetables (US), https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables",
+    "status": "referensi label dibulatkan (AS)",
+    "notes": "0 mg per 98 g pada tabel FDA; konversi ke 100 g. Nol dapat merupakan hasil pembulatan, bukan bukti bebas natrium."
+  },
+  {
+    "id": "fda-17",
+    "name": "Jagung manis mentah",
+    "basis": "100g",
+    "sodium_mg": 0.0,
+    "source": "FDA Nutrition Information for Raw Vegetables (US), https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables",
+    "status": "referensi label dibulatkan (AS)",
+    "notes": "0 mg per 90 g pada tabel FDA; konversi ke 100 g. Nol dapat merupakan hasil pembulatan, bukan bukti bebas natrium."
+  },
+  {
+    "id": "fda-18",
+    "name": "Ubi jalar mentah",
+    "basis": "100g",
+    "sodium_mg": 53.846,
+    "source": "FDA Nutrition Information for Raw Vegetables (US), https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables",
+    "status": "referensi label dibulatkan (AS)",
+    "notes": "70 mg per 130 g pada tabel FDA; konversi ke 100 g. Nol dapat merupakan hasil pembulatan, bukan bukti bebas natrium."
+  },
+  {
+    "id": "fda-19",
+    "name": "Tomat mentah",
+    "basis": "100g",
+    "sodium_mg": 13.514,
+    "source": "FDA Nutrition Information for Raw Vegetables (US), https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables",
+    "status": "referensi label dibulatkan (AS)",
+    "notes": "20 mg per 148 g pada tabel FDA; konversi ke 100 g. Nol dapat merupakan hasil pembulatan, bukan bukti bebas natrium."
+  },
+  {
+    "id": "nacl",
+    "name": "Garam NaCl murni",
+    "basis": "g",
+    "sodium_mg": 393,
+    "source": "Materi Bijak Garam PERSAGI, hlm 19 dan 23",
+    "status": "perkiraan komposisi kimia",
+    "notes": "Bukan nilai untuk campuran bumbu atau produk bermerek."
+  },
+  {
+    "id": "msg",
+    "name": "MSG monohidrat murni",
+    "basis": "g",
+    "sodium_mg": 123,
+    "source": "Materi Bijak Garam PERSAGI, hlm 19 dan 23",
+    "status": "perkiraan komposisi kimia",
+    "notes": "Bukan nilai untuk campuran bumbu atau produk bermerek."
+  },
+  {
+    "id": "local-0",
+    "name": "Wadi",
+    "basis": "100g",
+    "sodium_mg": null,
+    "source": "Daftar kandidat kurasi SARING; tidak ada angka referensi",
+    "status": "belum terverifikasi",
+    "notes": "Gunakan label atau data resep terverifikasi; untuk cairan periksa basis volume."
+  },
+  {
+    "id": "local-1",
+    "name": "Mandai",
+    "basis": "100g",
+    "sodium_mg": null,
+    "source": "Daftar kandidat kurasi SARING; tidak ada angka referensi",
+    "status": "belum terverifikasi",
+    "notes": "Gunakan label atau data resep terverifikasi; untuk cairan periksa basis volume."
+  },
+  {
+    "id": "local-2",
+    "name": "Juhu singkah",
+    "basis": "100g",
+    "sodium_mg": null,
+    "source": "Daftar kandidat kurasi SARING; tidak ada angka referensi",
+    "status": "belum terverifikasi",
+    "notes": "Gunakan label atau data resep terverifikasi; untuk cairan periksa basis volume."
+  },
+  {
+    "id": "local-3",
+    "name": "Soto Banjar",
+    "basis": "100g",
+    "sodium_mg": null,
+    "source": "Daftar kandidat kurasi SARING; tidak ada angka referensi",
+    "status": "belum terverifikasi",
+    "notes": "Gunakan label atau data resep terverifikasi; untuk cairan periksa basis volume."
+  },
+  {
+    "id": "local-4",
+    "name": "Ikan asin",
+    "basis": "100g",
+    "sodium_mg": null,
+    "source": "Daftar kandidat kurasi SARING; tidak ada angka referensi",
+    "status": "belum terverifikasi",
+    "notes": "Gunakan label atau data resep terverifikasi; untuk cairan periksa basis volume."
+  },
+  {
+    "id": "local-5",
+    "name": "Terasi",
+    "basis": "100g",
+    "sodium_mg": null,
+    "source": "Daftar kandidat kurasi SARING; tidak ada angka referensi",
+    "status": "belum terverifikasi",
+    "notes": "Gunakan label atau data resep terverifikasi; untuk cairan periksa basis volume."
+  },
+  {
+    "id": "local-6",
+    "name": "Kecap manis",
+    "basis": "100g",
+    "sodium_mg": null,
+    "source": "Daftar kandidat kurasi SARING; tidak ada angka referensi",
+    "status": "belum terverifikasi",
+    "notes": "Gunakan label atau data resep terverifikasi; untuk cairan periksa basis volume."
+  },
+  {
+    "id": "local-7",
+    "name": "Saus tiram",
+    "basis": "100g",
+    "sodium_mg": null,
+    "source": "Daftar kandidat kurasi SARING; tidak ada angka referensi",
+    "status": "belum terverifikasi",
+    "notes": "Gunakan label atau data resep terverifikasi; untuk cairan periksa basis volume."
+  },
+  {
+    "id": "local-8",
+    "name": "Kaldu bubuk",
+    "basis": "100g",
+    "sodium_mg": null,
+    "source": "Daftar kandidat kurasi SARING; tidak ada angka referensi",
+    "status": "belum terverifikasi",
+    "notes": "Gunakan label atau data resep terverifikasi; untuk cairan periksa basis volume."
+  },
+  {
+    "id": "local-9",
+    "name": "Mi instan",
+    "basis": "100g",
+    "sodium_mg": null,
+    "source": "Daftar kandidat kurasi SARING; tidak ada angka referensi",
+    "status": "belum terverifikasi",
+    "notes": "Gunakan label atau data resep terverifikasi; untuk cairan periksa basis volume."
+  },
+  {
+    "id": "local-10",
+    "name": "Minuman kemasan",
+    "basis": "100g",
+    "sodium_mg": null,
+    "source": "Daftar kandidat kurasi SARING; tidak ada angka referensi",
+    "status": "belum terverifikasi",
+    "notes": "Gunakan label atau data resep terverifikasi; untuk cairan periksa basis volume."
+  }
+]
