@@ -1,0 +1,11 @@
+H17 layout PASS 1440 light {"image": [89, 102, 1262, 508], "copy": [145, 199.921875, 460, 312.140625], "natural": [1672, 941], "fit": "contain", "position": "100% 50%", "overflow": false, "src": "./assets/photos/hero-nasi-campur.webp"}
+H17 layout PASS 1440 dark {"image": [89, 102, 1262, 508], "copy": [145, 199.921875, 460, 312.140625], "natural": [1672, 941], "fit": "contain", "position": "100% 50%", "overflow": false, "src": "./assets/photos/hero-nasi-campur.webp"}
+H17 layout PASS 1100 light {"image": [34, 128.578125, 1032, 427], "copy": [78, 204.1875, 377.59375, 275.765625], "natural": [1672, 941], "fit": "contain", "position": "100% 50%", "overflow": false, "src": "./assets/photos/hero-nasi-campur.webp"}
+H17 layout PASS 1100 dark {"image": [34, 128.578125, 1032, 427], "copy": [78, 204.1875, 377.59375, 275.765625], "natural": [1672, 941], "fit": "contain", "position": "100% 50%", "overflow": false, "src": "./assets/photos/hero-nasi-campur.webp"}
+H17 layout PASS 768 light {"image": [24.03125, 524.953125, 719.9375, 599.9375], "copy": [24.03125, 180.59375, 719.9375, 344.359375], "natural": [1672, 941], "fit": "cover", "position": "100% 50%", "overflow": false, "src": "./assets/photos/hero-nasi-campur.webp"}
+H17 layout PASS 768 dark {"image": [24.03125, 524.953125, 719.9375, 599.9375], "copy": [24.03125, 180.59375, 719.9375, 344.359375], "natural": [1672, 941], "fit": "cover", "position": "100% 50%", "overflow": false, "src": "./assets/photos/hero-nasi-campur.webp"}
+H17 layout PASS 390 light {"image": [13, 535.4375, 364, 303.328125], "copy": [13, 130.796875, 364, 404.640625], "natural": [1672, 941], "fit": "cover", "position": "100% 50%", "overflow": false, "src": "./assets/photos/hero-nasi-campur.webp"}
+H17 layout PASS 390 dark {"image": [13, 535.4375, 364, 303.328125], "copy": [13, 130.796875, 364, 404.640625], "natural": [1672, 941], "fit": "cover", "position": "100% 50%", "overflow": false, "src": "./assets/photos/hero-nasi-campur.webp"}
+H17 attribution hover and keyboard PASS
+H17 failure fallback PASS
+PAGE ERRORS []

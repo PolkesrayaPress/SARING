@@ -1,17 +1,15 @@
-# TEST REPORT | SARING v0.6.2-alpha15
-Framework POLKESRAYA Chat Edition v2.0-alpha3; STANDARD UI patch. Baseline SHA-256 `dcfd9df4a2bfde91dc09eefcd321bd0283adbe2309424d09ee1408f11a11f01d`.
+# TEST REPORT | SARING v0.6.4-alpha17
+POLKESRAYA Chat Edition v2.0-alpha3. Candidate source identity and baseline SHA-256 in DIFF_ALPHA17.json.
 
-| ID | Criterion / method | Actual / status |
-|---|---|---|
-| REG01 | Node 22, all existing tests, version/palette/layout assertions revised for authorized design | 77/77 PASS, TEST_OUTPUT_ALPHA15.txt |
-| UI01 | Actual source Chromium isolated fixture, 17 routes and existing integrated flows | PASS, DOM_FIXTURE_ALPHA15.txt |
-| PHOTO01 | All four local photographs render, light/dark, 1440/390 | PASS, BP05; fallback BP06 |
-| UI02 | Actual card background equal within each visual row, alternating rows when multiple cards per row, 1440/1100/768/390, both themes | 8 combinations PASS, BP07 |
-| PHOTO02 | Credit hidden by default, hover opens/closes, keyboard and emulated touch toggle | PASS, BP05/BP08–BP10 |
-| COPY01 | Unwanted copy absent on home, all four descriptions >100 characters | PASS, BP11 |
-| CT01 | Chromium computed cascade component contrast, gradient endpoints, overlay solid backing | 690/690 PASS, CONTRAST_ALPHA15.json |
-| DATA01 | Compare protected assets and business logic byte-for-byte with baseline | PASS, DIFF_ALPHA15.json |
-| PKG01 | ZIP reopened, CRC and all contents matched | See external package verification |
-| OFF01 | Real IndexedDB, service worker/offline and hosting | NOT_RUN |
+| ID | AC | Method / result | Status | Evidence |
+|---|---|---|---|---|
+| REG17 | 04 | Node 22.16.0, 78/78; 77 baseline and one new hero asset test | PASS | TEST_OUTPUT_ALPHA17.txt |
+| IMG17 | 01 | exact selected upload SHA-256 equals bundled WebP; 1672x941, 248418 bytes | PASS | HERO_ASSET_ALPHA17.json |
+| UI17 | 02 | Chromium isolated DOM, 1440/1100/768/390 both themes; image decoded, conservative plate bounds in image container, no copy overlap or horizontal overflow; height of rendered photo >=95% of image panel | PASS 8/8 | HERO_FIXTURE_ALPHA17.txt |
+| CREDIT17 | 03 | Chromium hover and keyboard attribution; image failure fallback with action visible | PASS | HERO_FIXTURE_ALPHA17.txt |
+| CT17 | 02 | 10 selected solid foreground/background hero pairs; min 5.528:1 | PASS | HERO_CONTRAST_ALPHA17.json |
+| DATA17 | 04 | 9810 food records, 9266 product records; all prior assets and protected logic byte-identical | PASS | DIFF_ALPHA17.json |
+| PKG17 | 05 | CRC, archive structure and version checks after packaging | PASS | external package verification |
+| OFF17 | 05 | actual IndexedDB, PWA/offline, public hosting, real touch and full accessibility | NOT_RUN | fixture is isolated |
 
-Tests use isolated DOM with intercepted local-file responses, not production. Contrast is representative, not a full accessibility certification. Browser network, actual storage and PWA cache upgrade not verified. Photo credit identity and dataset redistribution issues remain unchanged. No deployment. Rollback alpha14, back up local records first.
+Initial layout failed height criterion at 768px; breakpoint changed to 850px and title sizing refined; all 8 combinations rerun. Actual-source fixture rewrites module imports to data URLs, mocks fetch/storage, uses local image route and fallback fonts, no real network/storage/service worker. Photo is user-selected AI-edited derivative of Pexels source, not untouched original; no new generation. No claim of scientific or redistribution clearance. Previous reports historical.
