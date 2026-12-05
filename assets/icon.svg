@@ -1,1 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192"><rect width="192" height="192" rx="36" fill="#12685f"/><path d="M39 49h114l-44 49v43l-26 12V98Z" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/><circle cx="72" cy="31" r="6" fill="#bce59a"/><circle cx="96" cy="26" r="6" fill="#bce59a"/><circle cx="120" cy="31" r="6" fill="#bce59a"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Logo SARING">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F292F"/>
+      <stop offset="100%" stop-color="#501F3A"/>
+    </linearGradient>
+    <linearGradient id="fg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14A098"/>
+      <stop offset="100%" stop-color="#CB2D6F"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="164" fill="rgba(255,255,255,0.04)" opacity="0.32"/>
+  <path d="M166 142h180l-72 83v95l-38 18v-113z" fill="none" stroke="#ffffff" stroke-width="22" stroke-linejoin="round"/>
+  <path d="M216 154h80l-40 47z" fill="#14A098"/>
+  <path d="M156 308c28 31 64 46 103 46 50 0 93-17 129-52" fill="none" stroke="url(#fg)" stroke-width="28" stroke-linecap="round"/>
+  <circle cx="205" cy="122" r="12" fill="#CCCCCC"/>
+  <circle cx="256" cy="104" r="12" fill="#CCCCCC"/>
+  <circle cx="307" cy="122" r="12" fill="#CCCCCC"/>
+</svg>

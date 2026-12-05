@@ -1,1 +1,86 @@
-<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#12685f"><meta name="description" content="SARING, asisten edukasi natrium preventif gratis"><title>SARING | Bijak natrium</title><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./assets/icon.svg"><link rel="stylesheet" href="./style.css"></head><body><a class="skip" href="#main">Lewati ke konten</a><header><a class="brand" href="#home"><img src="./assets/icon.svg" alt="" width="44" height="44"><span><strong>SARING</strong><small>Kenali natrium. Bijak memilih.</small></span></a><div class="head-actions"><button id="theme" type="button" aria-label="Ubah tema">Mode gelap</button><button id="install" hidden>Pasang aplikasi</button></div></header><div class="layout"><aside><nav id="nav" aria-label="Modul SARING"></nav><div class="side-note">Gratis · nonkomersial<br>v0.3.0-alpha3<br>Data lokal, tanpa akun</div></aside><main id="main" tabindex="-1"><div id="notice" role="status" class="notice" hidden></div><div id="view"></div></main></div><footer>Prototipe edukasi preventif, bukan diagnosis atau terapi. Acuan WHO dewasa &lt; 2.000 mg natrium/hari. Anak dan kondisi klinis memerlukan panduan tenaga gizi. <a href="#about">Sumber, privasi &amp; backup</a>.</footer><script type="module" src="./app.js"></script></body></html>
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0F292F">
+  <meta name="description" content="SARING, aplikasi preventif natrium berbasis Food Intelligence Engine, gratis dan nonkomersial.">
+  <title>SARING | Saring Sebelum Memilih</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/icon.svg">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Lewati ke konten</a>
+
+  <header class="topbar">
+    <div class="topbar__left">
+      <a class="brand" href="#home" aria-label="Beranda SARING">
+        <img src="./assets/icon.svg" alt="Logo SARING" width="52" height="52">
+        <span>
+          <strong>SARING</strong>
+          <small>Saring Sebelum Memilih · Preventive Food Intelligence</small>
+        </span>
+      </a>
+      <span class="badge">Gratis · Nonkomersial · PWA</span>
+    </div>
+    <div class="head-actions">
+      <button id="theme" type="button" aria-label="Ubah tema">Mode gelap</button>
+      <button id="install" type="button" hidden>Pasang aplikasi</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar__intro">
+        <p class="eyebrow">RINGKASAN</p>
+        <h2>12 modul dalam satu aplikasi preventif</h2>
+        <p>Terinspirasi dari pendekatan operasional SANTAP, identitas visual baru dengan referensi KINERJA AI dan TANASKA, tetapi tetap berwujud aplikasi interaktif.</p>
+      </div>
+      <nav id="nav" aria-label="Modul SARING"></nav>
+      <div class="side-note">
+        <p><strong>Versi</strong><br>v0.4.0-alpha4</p>
+        <p><strong>Penyimpanan</strong><br>Local-first · tanpa akun</p>
+        <p><strong>Fokus</strong><br>Natrium, garam, komposisi, porsi, dan keputusan preventif</p>
+      </div>
+    </aside>
+
+    <main id="main" class="content" tabindex="-1">
+      <div id="notice" role="status" class="notice" hidden></div>
+      <div id="view"></div>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <section>
+        <h2>Tentang SARING</h2>
+        <p>SARING adalah aplikasi preventif untuk membantu masyarakat mengenali natrium dari makanan, minuman, bahan pangan, bumbu, dan resep sebelum dikonsumsi.</p>
+        <a href="https://polkesraya.ac.id" target="_blank" rel="noopener noreferrer">↗ Poltekkes Kemenkes Palangka Raya</a>
+      </section>
+      <section>
+        <h2>Tautan cepat</h2>
+        <ul class="footer-links">
+          <li><a href="#home">⌂ Beranda</a></li>
+          <li><a href="#guide">🧭 Panduan</a></li>
+          <li><a href="#database">🗂 Database Pangan</a></li>
+          <li><a href="#literacy">🧪 Literasi & Tes</a></li>
+          <li><a href="#faq">❓ FAQ</a></li>
+          <li><a href="#about">🔒 Privasi & Backup</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Pengembangan</h2>
+        <p>Dikembangkan sebagai inovasi digital preventif berbasis pangan. Fondasi pengetahuan memanfaatkan NutriBestie, pendekatan aplikasi mengadaptasi praktik baik SANTAP, dan desain diarahkan agar selaras dengan ekosistem aplikasi Polkesraya.</p>
+        <p><a href="https://bibliotec.polkesraya.ac.id" target="_blank" rel="noopener noreferrer">↗ bibliotec.polkesraya.ac.id</a></p>
+      </section>
+    </div>
+    <div class="footer-meta">
+      <p><strong>SARING</strong> · Kandidat alpha · Prototipe edukasi preventif, bukan diagnosis atau terapi.</p>
+      <p>Acuan umum dewasa WHO: kurang dari 2.000 mg natrium per hari. Kebutuhan individual dapat berbeda.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
