@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## v0.4.7-alpha11
+- Perbaiki konflik warna teks dan latar pada kedua tema dengan pasangan semantik; pertahankan palet alpha10, gradasi, layout dan ilustrasi.
+- Perbaiki kontras kartu hero, navigasi, formulir, hasil, peringatan, panduan, FAQ dan footer.
+- Tambahkan bukti regresi kontras fixture Chromium. Cache dan versi diperbarui.
+
 ## v0.4.6-alpha10
 - Revisi tema warna menggunakan palet unggahan: `#244855`, `#E64833`, `#874F41`, `#90AEAD`, `#FBE9D0`.
 - Tombol menu kiri dibuat lebih seragam; warna acak per modul dihilangkan, penekanan hanya untuk status aktif.
