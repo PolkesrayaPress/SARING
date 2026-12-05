@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## v0.7.0-alpha18
+- Tambah 85 entri pangan lokal Dayak, 68 profil gizi pada daftar umum, 17 identitas tanpa tabel.
+- Tambah 75 contoh resep dari dua edisi, beserta 823 baris bahan, takaran, porsi dan profil gizi.
+- Proteksi nilai natrium kosong, pemilihan sumber, dan pengawetan; enam contoh dibatasi ke mode baca.
+- Ganti foto Catat Makanan dengan unggahan pengguna; hero, palet, footer dan tiga foto lainnya tetap.
+- Perbarui panduan, sumber, README, versi dan cache.
+
 ## v0.6.4-alpha17
 - Hero baru: nasi campur hasil edit yang dipilih pengguna, foto sumber Kandhi Bharata / Pexels.
 - Gambar memenuhi tinggi hero pada desktop, teks tetap di kiri; ponsel menampilkan teks di atas gambar.

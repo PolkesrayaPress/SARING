@@ -4,13 +4,13 @@
 
 **Aplikasi edukasi gizi preventif untuk membantu masyarakat lebih bijak mengonsumsi garam dan natrium.**
 
-**Versi:** `0.6.4-alpha17` · **Status:** Alpha Candidate · **Akses:** Gratis · **Katalog:** 9.810 referensi pangan + 9.266 entri produk
+**Versi:** `0.7.0-alpha18` · **Status:** Alpha Candidate · **Akses:** Gratis · **Katalog:** 9.810 referensi pangan awal + 9.266 entri produk + 85 entri pangan Dayak + 75 contoh resep lintas edisi
 
 SARING membantu masyarakat memeriksa informasi gizi pada kemasan, mengenali sumber natrium tersembunyi, mencari informasi pangan, menghitung jumlah natrium sesuai porsi, membandingkan pilihan makanan, serta mencoba mengurangi garam dalam masakan. Aplikasi ini gratis, nonkomersial, dan tidak memerlukan akun.
 
 SARING ditujukan untuk masyarakat umum, keluarga, mahasiswa, pendidik, dan pendamping kegiatan literasi gizi. Aplikasi ini bukan alat diagnosis, terapi, atau pengganti penilaian tenaga kesehatan.
 
-> **Status paket:** v0.6.4-alpha17, kandidat uji lokal/terbatas. Seluruh katalog sudah dibundel, tetapi hak redistribusi TKPI, NutriSurvey, AndraFarm dan CSV produk Indonesia belum dipastikan. Jangan memublikasikan paket lengkap melalui repository atau website publik sebelum ketentuan sumber dipenuhi. Status gratis tidak dengan sendirinya memberikan hak redistribusi.
+> **Status paket:** v0.7.0-alpha18, kandidat uji lokal/terbatas. Seluruh katalog sudah dibundel, tetapi hak redistribusi TKPI, NutriSurvey, AndraFarm dan CSV produk Indonesia, kedua buku pangan Dayak serta foto Catat Makanan baru belum dipastikan. Jangan memublikasikan paket lengkap melalui repository atau website publik sebelum ketentuan sumber dipenuhi. Status gratis tidak dengan sendirinya memberikan hak redistribusi.
 
 ## Isi README
 
@@ -37,12 +37,22 @@ SARING ditujukan untuk masyarakat umum, keluarga, mahasiswa, pendidik, dan penda
 
 Database bawaan dimuat otomatis pada pembukaan website. Pengguna tidak perlu mengimpor sembilan file JSON secara manual. Koneksi internet diperlukan untuk pemuatan awal dari hosting. Penggunaan offline bergantung pada keberhasilan penyimpanan aset oleh service worker; fungsi AI eksternal dan pemuatan font dari internet tidak dijamin tersedia offline.
 
-## Katalog produk dan foto beranda alpha17
+## Pangan lokal dan resep Kalimantan Tengah (alpha18)
+
+Data berasal dari dua buku karya Yetti Wira Citerawati SY dan Anisa Silvianti: *Warisan Pangan Dayak Kalimantan Tengah: 51 Resep dan Profil Gizi* (naskah 2026) dan *Dari Huma ke Dapur: Filosofi dan Cita Rasa Masakan Khas Dayak Kalimantan Tengah* (Polkesraya Press, 2025, E-ISBN 978-623-89899-0-4).
+
+- **04 Daftar pangan:** 85 entri tambahan berdasarkan edisi dan basis sumber, terdiri dari 68 profil gizi dan 17 identitas tanpa tabel. Gunakan pencarian nama lokal dan filter edisi; 68 profil juga tersedia dalam pencarian umum dengan status perlu telaah. Tidak semua profil mencantumkan natrium; hanya 16 entri memuat angka tersebut (termasuk 2 satuan penukar dan 1 padanan oyong). Tidak ada data kosong yang diubah menjadi nol.
+- **06 Kurangi garam dalam resep:** 75 contoh dari bab resep kedua buku (51 + 24), termasuk 823 baris bahan, takaran asli, porsi dan profil gizi yang tercantum. Contoh berdasarkan edisi tidak dihitung sebagai hidangan unik. Enam entri tidak memiliki jumlah porsi yang ditetapkan; lima profil mencantumkan angka natrium. Angka tersebut tampil sebagai referensi, tidak dipakai ulang sebagai total bahan. Cari nama, pilih edisi, periksa takaran, lalu klik Gunakan daftar bahan. Semua nilai natrium dan sumber angka harus dilengkapi pengguna; hanya satuan gram atau mL yang eksplisit dapat disalin. Enam entri memerlukan telaah tambahan (wadi, mandai, dan pilihan bumbu Oseng Ujau pada masing-masing edisi) sehingga pemuatan otomatis ditahan; masih bisa dibaca sebagai contoh. Jangan mengubah garam pengawetan/fermentasi tanpa prosedur yang tervalidasi.
+- File `assets/datasets/dayak-foods.json`, `assets/datasets/dayak-recipes.json` dan `dayak-catalog.js` tersedia lokal dan dicantumkan dalam daftar cache. Bahan, takaran dan profil diekstraksi dari tabel; tidak menyalin keseluruhan narasi dan cara memasak buku. Ketelitian transkripsi dan pemilihan padanan gizi masih harus ditelaah tenaga gizi.
+- Database awal tetap 9.810 dan katalog produk tetap 9.266. Total 19.161 entri pangan/produk lintas sumber termasuk identitas pangan lokal, ditambah 75 contoh resep yang dihitung terpisah. Pencarian umum berisi 9.878 profil (9.810 + 68); identitas tanpa angka tersedia di panel pangan lokal.
+- Paket hanya untuk pengujian lokal/terbatas. Pastikan hak penggunaan data dan foto sebelum publikasi. Pangan liar tidak boleh diidentifikasi untuk konsumsi hanya berdasarkan nama atau foto.
+
+## Katalog produk dan foto beranda alpha18
 
 - Buka **04 Daftar pangan → Cari produk kemasan** (juga tersedia melalui Periksa foto & label serta Bandingkan makanan). Cari nama, merek, kategori atau barcode. Pilih Lihat detail untuk membaca komposisi dan indikasi sumber natrium.
 - 9.266 barcode unik berasal dari CSV pengguna; 8.856 memiliki nama dan 1.551 memiliki komposisi. Semua nilai natrium tetap tidak diketahui. Sebagian entri bukan pangan atau tidak lengkap. Selalu cocokkan produk dengan kemasan aktual.
 - Teruskan nama dan komposisi ke pemeriksaan label atau detektor bahan; masukkan sendiri angka dari label untuk kalkulator dan rencana makan. Pembanding dapat memilih nama produk A dan B berturut-turut, lalu isi kedua angka serta sumber; tidak ada angka yang diisi otomatis.
-- Empat kartu aksi menggunakan foto nyata unggahan pengguna, tersimpan di `assets/photos/` dalam format WebP. Foto tampil otomatis tanpa akses ke Wikimedia. Atribusi dan lisensi tampil sebagai panel di atas foto ketika kursor diarahkan; tombol informasi dapat disentuh atau diaktifkan melalui keyboard. Tidak ada teks teknis atau kredit di bawah foto. Hero menggunakan gambar nasi campur tersendiri yang diunggah pengguna, hasil penyuntingan AI dari foto sumber Kandhi Bharata (Pexels); kredit dan keterangan penyuntingan tersedia di atas gambar. Empat foto kegiatan tidak diubah. Atribusi juga tersedia di [PHOTO_CREDITS.md](PHOTO_CREDITS.md). Foto masuk daftar cache PWA; uji offline pada hosting masih diperlukan. Kartu tetap berfungsi jika gambar gagal dimuat.
+- Empat kartu aksi menggunakan foto nyata unggahan pengguna, tersimpan di `assets/photos/` dalam format WebP. Foto tampil otomatis tanpa akses ke Wikimedia. Atribusi dan lisensi tampil sebagai panel di atas foto ketika kursor diarahkan; tombol informasi dapat disentuh atau diaktifkan melalui keyboard. Tidak ada teks teknis atau kredit di bawah foto. Hero menggunakan gambar nasi campur tersendiri yang diunggah pengguna, hasil penyuntingan AI dari foto sumber Kandhi Bharata (Pexels); kredit dan keterangan penyuntingan tersedia di atas gambar. Tiga foto kegiatan lama dipertahankan; foto Catat Makanan diganti dengan unggahan hidangan lokal (kredit pembuat dan izin publikasi belum dikonfirmasi). Atribusi juga tersedia di [PHOTO_CREDITS.md](PHOTO_CREDITS.md). Foto masuk daftar cache PWA; uji offline pada hosting masih diperlukan. Kartu tetap berfungsi jika gambar gagal dimuat.
 - Database produk tersedia sebagai sepuluh bagian JSON dengan manifest dan dimuat saat katalog dibuka, bukan pada startup wajib. Converter opsional di `tools/convert_products.py` memerlukan CSV asli pengguna dan Python standar; tidak diperlukan untuk menjalankan aplikasi.
 
 ## Integrasi fungsi alpha12 yang dipertahankan
@@ -55,7 +65,7 @@ Database bawaan dimuat otomatis pada pembukaan website. Pengguna tidak perlu men
 
 ## Dua belas modul
 
-Nama berikut mengikuti menu antarmuka versi alpha17.
+Nama berikut mengikuti menu antarmuka versi alpha18.
 
 | No. | Menu | Kegunaan |
 |---|---|---|
@@ -121,7 +131,7 @@ Baca [DATA_SOURCES.md](DATA_SOURCES.md) untuk atribusi, ketentuan penggunaan, ba
 
 ## Desain dan aksesibilitas
 
-Alpha17 mempertahankan tata letak Arang Oranye dari alpha16: beranda selebar area konten, navigasi atas, hero hampir setinggi banner dengan gambar nasi campur pilihan pengguna, panel natrium harian, empat kartu fotografi dan kisi 12 modul. Menu kiri tetap tersedia di halaman modul. Kartu satu baris memakai warna yang seragam. Palet, Montserrat, logo dan footer dipertahankan. Angka harian berasal dari catatan, bukan angka contoh; catatan kosong, gagal dibaca dan angka belum diketahui dibedakan.
+Alpha18 mempertahankan tata letak Arang Oranye dari alpha16: beranda selebar area konten, navigasi atas, hero hampir setinggi banner dengan gambar nasi campur pilihan pengguna, panel natrium harian, empat kartu fotografi dan kisi 12 modul. Menu kiri tetap tersedia di halaman modul. Kartu satu baris memakai warna yang seragam. Palet, Montserrat, logo dan footer dipertahankan. Angka harian berasal dari catatan, bukan angka contoh; catatan kosong, gagal dibaca dan angka belum diketahui dibedakan.
 
 | Warna | Kode HEX | Peran visual |
 |---|---|---|
@@ -168,7 +178,7 @@ Pastikan seluruh struktur folder tetap utuh. `index.html`, `app.js`, `catalog.js
 | Cloudflare Pages | Direct Upload atau integrasi GitHub; untuk proyek statis gunakan konfigurasi tanpa framework/build, direktori keluaran berisi root website. |
 | InfinityFree | Ekstrak ZIP lalu unggah isi website ke web root domain, biasanya `htdocs`. Periksa HTTPS, tipe MIME JavaScript/JSON dan batas aset. |
 
-Ketentuan akses dan redistribusi yang sama berlaku pada kedua alternatif. Kompatibilitas aktual ketiga hosting belum diuji pada alpha17. Tidak diperlukan PHP, MySQL, npm, akun pengguna SARING, atau API AI berbayar untuk menjalankan website statis.
+Ketentuan akses dan redistribusi yang sama berlaku pada kedua alternatif. Kompatibilitas aktual ketiga hosting belum diuji pada alpha18. Tidak diperlukan PHP, MySQL, npm, akun pengguna SARING, atau API AI berbayar untuk menjalankan website statis.
 
 ## Struktur repository
 
@@ -211,9 +221,9 @@ Paket lengkap memuat seluruh source, katalog, tes dan dokumentasi. Seluruh file 
 
 ## Pengujian dan status rilis
 
-Kerangka POLKESRAYA AI ENGINEERING | Chat Edition v2.0-alpha3. Alpha17 mengganti gambar hero dan pengaturan layout hero di atas alpha16, bukan penyelesaian seluruh roadmap.
+Kerangka POLKESRAYA AI ENGINEERING | Chat Edition v2.0-alpha3. Alpha18 menambah pangan dan contoh resep lokal, serta mengganti foto Catat Makanan di atas alpha17. Hero dan desain tetap.
 
-Hasil pengujian kandidat alpha17 tersedia di [TEST_REPORT.md](docs/TEST_REPORT.md), [log unit](docs/TEST_OUTPUT_ALPHA17.txt), dan [checkpoint](docs/SARING_PROJECT_STATE.md). Bukti alpha16 dipertahankan sebagai riwayat, bukan hasil uji baru. Pengujian Node opsional: `node --test tests/*.test.js` dari root.
+Hasil pengujian kandidat alpha18 tersedia di [TEST_REPORT.md](docs/TEST_REPORT.md), [log unit](docs/TEST_OUTPUT_ALPHA18.txt), dan [checkpoint](docs/SARING_PROJECT_STATE.md). Bukti alpha17 dan sebelumnya dipertahankan sebagai riwayat, bukan hasil uji baru. Pengujian Node opsional: `node --test tests/*.test.js` dari root.
 
 Status **ALPHA CANDIDATE**, bukan STABLE. OCR lengkap, katalog porsi, dashboard kebiasaan dan validasi ilmiah belum selesai. Tidak ada deployment publik.
 
@@ -221,11 +231,11 @@ Status **ALPHA CANDIDATE**, bukan STABLE. OCR lengkap, katalog porsi, dashboard 
 
 1. Buka **Sumber, privasi & cadangan** dan unduh cadangan data sebelum memperbarui website.
 2. Gunakan seluruh isi ZIP kandidat untuk memperbarui lingkungan uji. Pertahankan alamat website yang sama agar penyimpanan lokal tetap dapat diakses.
-3. Tutup seluruh tab SARING pada alamat tersebut, buka kembali, dan muat ulang. Periksa indikator versi `v0.6.4-alpha17` dan jumlah 9.810 record bawaan.
+3. Tutup seluruh tab SARING pada alamat tersebut, buka kembali, dan muat ulang. Periksa indikator versi `v0.7.0-alpha18` dan jumlah 9.810 record bawaan.
 4. Uji mode terang/gelap, menu, input formulir, pencarian pangan, panduan, FAQ, footer, dan catatan lama.
 5. Jika versi lama tetap muncul, periksa cache/service worker. Jangan menghapus seluruh data situs atau IndexedDB tanpa cadangan.
 
-Rollback: kembalikan paket `v0.6.3-alpha16` pada lingkungan uji dan perbarui cache. Pemulihan melalui file cadangan mengganti seluruh catatan lokal setelah konfirmasi. Jangan commit file backup pengguna ke repository.
+Rollback: kembalikan paket `v0.6.4-alpha17` pada lingkungan uji dan perbarui cache. Pemulihan melalui file cadangan mengganti seluruh catatan lokal setelah konfirmasi. Jangan commit file backup pengguna ke repository.
 
 ## Privasi dan batasan
 
@@ -253,4 +263,4 @@ Yetti Wira Citerawati SY, S.Pd., S.Gz., M.Pd. (PLP Ahli Muda)
 
 [Website institusi](https://polkesraya.ac.id) · [Jurusan Gizi](https://gizi.polkesraya.ac.id) · [Perpustakaan](https://bibliotec.polkesraya.ac.id)
 
-*SARING v0.6.4-alpha17 · Saring Sebelum Memilih · 2026*
+*SARING v0.7.0-alpha18 · Saring Sebelum Memilih · 2026*
