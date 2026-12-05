@@ -1,0 +1,4 @@
+# SARING_PROJECT_STATE | v0.4.7-alpha11
+Project ID SARING; baseline alpha10 ZIP SHA-256 4efe4fc5e962e4a65f7b5de03d6037ee27c2e13ac0ddfb79bcb516e4d91858aa. STANDARD contrast patch; permitted changes CSS, version metadata, version-bound test assertions, docs, new contrast fixture. Non-goals: new features, palette redesign, data/domain changes, publication.
+AC01 contrast representative fixtures 516/516 PASS; AC02 Node 59/59 PASS; AC03 data and feature preservation PASS; AC04 lint and package verification. Full browser application and deployment BLOCKED/NOT_RUN. ALPHA CANDIDATE.
+Changes: semantic text/background tokens, dark hero cards and footer, light guide/form/result/table/nav text, accent usage, contrast fixtures and evidence. Assets and app logic unchanged. No data rights change. Rollback: restore alpha10 after backup and refresh cache, retain local data. Next: actual user smoke test in both modes at deployed test site and report any remaining color conflict.

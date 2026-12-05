@@ -19,7 +19,7 @@ Ambil foto dengan pencahayaan yang baik atau ketik informasi natrium dan komposi
 Tidak. SARING adalah aplikasi mandiri. NutriBestie dan SANTAP merupakan referensi pengembangan. Bantuan AI eksternal hanya salah satu pilihan untuk membaca foto.
 
 ## Apakah saya perlu memasukkan database sendiri?
-Tidak. Ada 9.810 catatan pangan bawaan yang dimuat otomatis. Anda dapat langsung mencari makanan. Data dari Open Food Facts belum termasuk.
+Tidak. Ada 9.810 catatan pangan bawaan yang dimuat otomatis. Anda dapat langsung mencari makanan. Daftar produk kemasan tambahan memuat 9.266 entri yang dapat dicari dengan nama, merek atau barcode. Angka natriumnya belum tersedia; periksa label sendiri.
 
 ## Mengapa ada nama pangan yang sama dengan angka berbeda?
 Sumber, jenis pangan, cara memasak dan metode pengukuran dapat berbeda. Pilih yang paling sesuai dengan makanan Anda. Jangan merata-ratakan angka atau memilih yang paling rendah tanpa alasan.

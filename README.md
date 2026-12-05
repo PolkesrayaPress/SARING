@@ -4,13 +4,13 @@
 
 **Aplikasi edukasi gizi preventif untuk membantu masyarakat lebih bijak mengonsumsi garam dan natrium.**
 
-**Versi:** `0.4.7-alpha11` · **Status:** Alpha Candidate · **Akses:** Gratis · **Katalog:** 9.810 record
+**Versi:** `0.6.0-alpha13` · **Status:** Alpha Candidate · **Akses:** Gratis · **Katalog:** 9.810 referensi pangan + 9.266 entri produk
 
 SARING membantu masyarakat memeriksa informasi gizi pada kemasan, mengenali sumber natrium tersembunyi, mencari informasi pangan, menghitung jumlah natrium sesuai porsi, membandingkan pilihan makanan, serta mencoba mengurangi garam dalam masakan. Aplikasi ini gratis, nonkomersial, dan tidak memerlukan akun.
 
 SARING ditujukan untuk masyarakat umum, keluarga, mahasiswa, pendidik, dan pendamping kegiatan literasi gizi. Aplikasi ini bukan alat diagnosis, terapi, atau pengganti penilaian tenaga kesehatan.
 
-> **Status paket:** v0.4.7-alpha11, kandidat uji lokal/terbatas. Seluruh katalog sudah dibundel, tetapi hak redistribusi TKPI, NutriSurvey dan AndraFarm belum dipastikan. Jangan memublikasikan paket lengkap melalui repository atau website publik sebelum ketentuan sumber dipenuhi. Status gratis tidak dengan sendirinya memberikan hak redistribusi.
+> **Status paket:** v0.6.0-alpha13, kandidat uji lokal/terbatas. Seluruh katalog sudah dibundel, tetapi hak redistribusi TKPI, NutriSurvey, AndraFarm dan CSV produk Indonesia belum dipastikan. Jangan memublikasikan paket lengkap melalui repository atau website publik sebelum ketentuan sumber dipenuhi. Status gratis tidak dengan sendirinya memberikan hak redistribusi.
 
 ## Isi README
 
@@ -37,9 +37,25 @@ SARING ditujukan untuk masyarakat umum, keluarga, mahasiswa, pendidik, dan penda
 
 Database bawaan dimuat otomatis pada pembukaan website. Pengguna tidak perlu mengimpor sembilan file JSON secara manual. Koneksi internet diperlukan untuk pemuatan awal dari hosting. Penggunaan offline bergantung pada keberhasilan penyimpanan aset oleh service worker; fungsi AI eksternal dan pemuatan font dari internet tidak dijamin tersedia offline.
 
+## Katalog produk dan foto beranda alpha13
+
+- Buka **04 Daftar pangan → Cari produk kemasan** (juga tersedia melalui Periksa foto & label serta Bandingkan makanan). Cari nama, merek, kategori atau barcode. Pilih Lihat detail untuk membaca komposisi dan indikasi sumber natrium.
+- 9.266 barcode unik berasal dari CSV pengguna; 8.856 memiliki nama dan 1.551 memiliki komposisi. Semua nilai natrium tetap tidak diketahui. Sebagian entri bukan pangan atau tidak lengkap. Selalu cocokkan produk dengan kemasan aktual.
+- Teruskan nama dan komposisi ke pemeriksaan label atau detektor bahan; masukkan sendiri angka dari label untuk kalkulator dan rencana makan. Pembanding dapat memilih nama produk A dan B berturut-turut, lalu isi kedua angka serta sumber; tidak ada angka yang diisi otomatis.
+- Empat kartu aksi memakai foto fotografi nyata dari Wikimedia Commons. Tekan **Tampilkan foto** untuk memuat foto dari internet. Atribusi dan lisensi ada pada kartu dan [PHOTO_CREDITS.md](PHOTO_CREDITS.md). File foto belum dapat diunduh lokal pada lingkungan pembangunan; foto offline dan akses thumbnail pada hosting belum teruji. Kartu tetap berfungsi tanpa foto.
+- Database produk tersedia sebagai sepuluh bagian JSON dengan manifest dan dimuat saat katalog dibuka, bukan pada startup wajib. Converter opsional di `tools/convert_products.py` memerlukan CSV asli pengguna dan Python standar; tidak diperlukan untuk menjalankan aplikasi.
+
+## Integrasi fungsi alpha12 yang dipertahankan
+
+- Dari **Periksa foto & label**, **Hitung natrium**, **Hitung bahan dan porsi**, atau **Kurangi garam resep**, tekan **Rencanakan sebelum makan** untuk membawa hasil perhitungan ke rencana harian, atau **Siapkan catatan makan** untuk draf catatan. Draf berada di memori sesi dan tidak tersimpan tanpa tindakan pengguna. Nilai dari resep adalah untuk satu porsi. Jika angka sudah mewakili jumlah yang akan dimakan, gunakan jumlah sajian 1. Sumber pada draf gabungan diringkas sesuai batas kolom catatan lama (300 karakter).
+- Periksa hasil, jumlah dan sumber. Perubahan input mewajibkan perhitungan ulang. Simpan catatan hanya setelah konsumsi aktual dikonfirmasi. Nilai tidak diketahui tetap kosong.
+- Pencarian daftar pangan dan Hitung bahan dan porsi menerima istilah Indonesia terpilih (ayam/chicken, nasi/rice, kecap/soy sauce) dan toleransi satu edit pada kata tunggal jika tidak ada hasil langsung/alias. Nama asli, ID, sumber dan tanda telaah tidak diubah. Ini bantuan pencarian, bukan pencocokan otomatis atau terjemahan seluruh katalog.
+- Pencarian teks label dapat menyarankan takaran saji gram/mL dan jumlah sajian per kemasan bila tertulis secara jelas. Pengguna tetap memilih dasar nilai natrium dan memeriksa label. OCR mandiri belum ditambahkan.
+- Rencana harian tidak menganggap hari tanpa catatan sebagai konsumsi nol. Proyeksi total dan selisih hanya diberikan jika data lengkap dikonfirmasi; simulasi separuh porsi dan pengurangan seperempat porsi menunjukkan perubahan natrium. Tidak ada diagnosis atau jaminan kesehatan.
+
 ## Dua belas modul
 
-Nama berikut mengikuti menu antarmuka versi alpha11.
+Nama berikut mengikuti menu antarmuka versi alpha13.
 
 | No. | Menu | Kegunaan |
 |---|---|---|
@@ -91,7 +107,7 @@ NutriBestie merupakan rujukan pengetahuan pangan dan pola ekstraksi informasi vi
 | AndraFarm TKPI 2019 | 1.148 | 850 | 298 | Kandidat telaah |
 | **Total** | **9.810** | **8.837** | **973** | **Lintas sumber** |
 
-Jumlah tersebut bukan jumlah jenis pangan unik. Pangan yang sama dapat tercatat pada beberapa sumber. Nilai yang tersedia tidak berarti semuanya sudah tervalidasi ilmiah. Katalog berfokus pada referensi natrium, bukan seluruh zat gizi dari database asli. Open Food Facts belum dibundel.
+Jumlah tersebut bukan jumlah jenis pangan unik. Pangan yang sama dapat tercatat pada beberapa sumber. Nilai yang tersedia tidak berarti semuanya sudah tervalidasi ilmiah. Katalog berfokus pada referensi natrium, bukan seluruh zat gizi dari database asli. Katalog produk dari CSV tambahan dibundel terpisah; asal upstream belum dikonfirmasi.
 
 ### Cara kerja katalog
 
@@ -105,7 +121,7 @@ Baca [DATA_SOURCES.md](DATA_SOURCES.md) untuk atribusi, ketentuan penggunaan, ba
 
 ## Desain dan aksesibilitas
 
-Alpha11 mempertahankan desain aplikasi, navigasi berupa tombol berikon, gradasi, aksen ilustrasi gizi, dan footer tiga kolom dengan kredit pengembang. Perubahan utamanya adalah perbaikan kontras pada kedua tema, khususnya hero, kartu statistik, navigasi, formulir, tabel, hasil, panduan dan FAQ. Warna aktif menandai menu yang sedang dibuka.
+Alpha13 mempertahankan desain aplikasi, navigasi berupa tombol berikon, gradasi, aksen ilustrasi gizi, dan footer tiga kolom dengan kredit pengembang. Perbaikan kontras alpha11 dipertahankan pada kedua tema, khususnya hero, kartu statistik, navigasi, formulir, tabel, hasil, panduan dan FAQ. Warna aktif menandai menu yang sedang dibuka.
 
 | Warna | Kode HEX | Peran visual |
 |---|---|---|
@@ -152,7 +168,7 @@ Pastikan seluruh struktur folder tetap utuh. `index.html`, `app.js`, `catalog.js
 | Cloudflare Pages | Direct Upload atau integrasi GitHub; untuk proyek statis gunakan konfigurasi tanpa framework/build, direktori keluaran berisi root website. |
 | InfinityFree | Ekstrak ZIP lalu unggah isi website ke web root domain, biasanya `htdocs`. Periksa HTTPS, tipe MIME JavaScript/JSON dan batas aset. |
 
-Ketentuan akses dan redistribusi yang sama berlaku pada kedua alternatif. Kompatibilitas aktual ketiga hosting belum diuji pada alpha11. Tidak diperlukan PHP, MySQL, npm, akun pengguna SARING, atau API AI berbayar untuk menjalankan website statis.
+Ketentuan akses dan redistribusi yang sama berlaku pada kedua alternatif. Kompatibilitas aktual ketiga hosting belum diuji pada alpha13. Tidak diperlukan PHP, MySQL, npm, akun pengguna SARING, atau API AI berbayar untuk menjalankan website statis.
 
 ## Struktur repository
 
@@ -162,7 +178,9 @@ Ketentuan akses dan redistribusi yang sama berlaku pada kedua alternatif. Kompat
 ├── app.js                     # tampilan dan interaksi 12 modul
 ├── core.js                    # validasi dan kalkulasi natrium
 ├── catalog.js                 # pemuatan katalog multisumber
+├── product-catalog.js          # katalog komposisi produk kemasan
 ├── food-intelligence.js       # identitas pangan, porsi dan BDD
+├── preventive.js              # draf hasil, proyeksi lengkap dan saran label
 ├── converter.js              # konversi CSV/JSON lokal opsional
 ├── santap-adapter.js          # adapter santap-label-2
 ├── help-content.js            # panduan dan FAQ dalam aplikasi
@@ -172,67 +190,50 @@ Ketentuan akses dan redistribusi yang sama berlaku pada kedua alternatif. Kompat
 ├── assets/
 │   ├── foods.json             # 33 referensi awal
 │   ├── datasets/              # delapan file JSON tambahan
+│   ├── products/              # manifest dan 10 JSON produk
 │   ├── icon.svg
 │   ├── icon-192.png
 │   └── icon-512.png
 ├── vendor/README.txt         # catatan OCR; aset belum dibundel
-├── tests/                    # delapan file tes Node.js
+├── tools/                    # converter CSV produk
+├── tests/                    # tes Node.js
 ├── docs/                     # panduan, checkpoint dan bukti tes
 ├── package.json               # konfigurasi ESM dan tes developer
 ├── DATA_SOURCES.md
+├── PHOTO_CREDITS.md
 ├── CHANGELOG.md
 ├── README.md
 └── .nojekyll
 ```
 
-Total isi paket: 62 file. Seluruh file data individual berukuran di bawah 1 MB. Aplikasi menggunakan HTML, CSS, JavaScript ES Modules, JSON, IndexedDB dan Service Worker, tanpa build step atau backend wajib.
+Paket lengkap memuat seluruh source, katalog, tes dan dokumentasi. Seluruh file data individual berukuran di bawah 1 MB. Aplikasi menggunakan HTML, CSS, JavaScript ES Modules, JSON, IndexedDB dan Service Worker, tanpa build step atau backend wajib.
 
 ## Pengujian dan status rilis
 
-Kerangka engineering: POLKESRAYA AI ENGINEERING | Chat Edition **v2.0-alpha3** untuk batch alpha11. Versi aplikasi dan versi kerangka kerja merupakan dua hal berbeda.
+Kerangka POLKESRAYA AI ENGINEERING | Chat Edition v2.0-alpha3. Alpha13 adalah vertical slice katalog produk dan foto beranda, bukan penyelesaian seluruh roadmap.
 
-Hasil yang tercatat pada paket alpha11:
-
-| Pemeriksaan | Hasil terdokumentasi |
+| Pemeriksaan | Hasil kandidat alpha13 |
 |---|---|
-| Tes unit dan regresi Node.js | 59/59 PASS |
-| Kontras komponen representatif, mode terang | 258/258 PASS |
-| Kontras komponen representatif, mode gelap | 258/258 PASS |
-| Rasio minimum pada sampel kontras | 4,602:1 (target 4,5:1) |
-| Sintaks file JavaScript root | 8/8 PASS |
-| Preservasi sembilan aset dataset | 9.810 record, identik dengan baseline alpha10 |
-| Render aplikasi penuh | BLOCKED / belum diuji penuh pada kandidat |
-| Hosting aktual, upgrade cache PWA, interaksi pengguna | NOT_RUN |
-| Validasi ilmiah independen dan hak redistribusi | Belum selesai |
+| Regresi dan tes Node.js | 77/77 PASS (69 regresi, 8 baru) |
+| Chromium DOM fixture | BF01–BF08 dan BP01–BP05 PASS, 17 rute, tidak ada page error |
+| Kontras representatif | 660/660 PASS (516 lama + 144 kartu foto) |
+| Database lama | 9.810 record dipertahankan; katalog produk terpisah 9.266 |
+| Pemuatan foto melalui jaringan hosting, IndexedDB aktual, service worker, hosting dan UAT | NOT_RUN / BLOCKED untuk unduhan foto lokal |
+| Akurasi OCR, validasi ilmiah independen dan hak redistribusi | Belum selesai |
 
-Pengujian kontras menggunakan Chromium pada fixture HTML representatif dengan stylesheet aktual, pada lebar 1440, 768 dan 390 piksel. Angka 516 merupakan jumlah pemeriksaan elemen, tema dan viewport, bukan jumlah komponen unik atau bukti kepatuhan WCAG menyeluruh. Kondisi interaksi, overlay dekoratif, isi dinamis dan tampilan website terpasang belum diuji secara menyeluruh.
+Fixture DOM menggunakan HTML/CSS/JS aktual, impor modul data URL dan fetch fixture. Tidak menguji jaringan, IndexedDB aktual atau service worker. Lihat [laporan pengujian](docs/TEST_REPORT.md), [log unit](docs/TEST_OUTPUT_ALPHA13.txt), [DOM fixture](docs/DOM_FIXTURE_ALPHA13.txt), [kontras](docs/CONTRAST_ALPHA13_EXTENDED.json) dan [checkpoint](docs/SARING_PROJECT_STATE.md). Tes pengembang opsional: `node --test tests/*.test.js` dari root.
 
-Bukti: [laporan pengujian alpha11](docs/TEST_REPORT.md), [log Node.js](docs/TEST_OUTPUT_ALPHA11.txt), [hasil kontras](docs/CONTRAST_ALPHA11.json), [baseline kontras alpha10](docs/CONTRAST_ALPHA10_BASELINE.json), [manifest build](docs/BUILD_MANIFEST_ALPHA11.json), dan [checkpoint SARING](docs/SARING_PROJECT_STATE.md).
-
-Tes pengembang bersifat opsional. Dari root paket, dengan Node.js yang mendukung `node:test` (lingkungan pengujian tercatat Node v22.16.0):
-
-```sh
-SARING_DATA_DIR=./assets/datasets node --test tests/*.test.js
-```
-
-PowerShell:
-
-```powershell
-$env:SARING_DATA_DIR='./assets/datasets'
-node --test tests/*.test.js
-```
-
-Status **ALPHA CANDIDATE**, bukan STABLE. Hasil terdokumentasi tersebut berasal dari batch aplikasi alpha11, bukan pengujian ulang akibat perubahan README.
+Status **ALPHA CANDIDATE**, bukan STABLE. OCR lengkap, katalog porsi, dashboard kebiasaan dan validasi ilmiah belum selesai. Tidak ada deployment publik.
 
 ## Pembaruan dan pemulihan
 
 1. Buka **Sumber, privasi & cadangan** dan unduh cadangan data sebelum memperbarui website.
 2. Gunakan seluruh isi ZIP kandidat untuk memperbarui lingkungan uji. Pertahankan alamat website yang sama agar penyimpanan lokal tetap dapat diakses.
-3. Tutup seluruh tab SARING pada alamat tersebut, buka kembali, dan muat ulang. Periksa indikator versi `v0.4.7-alpha11` dan jumlah 9.810 record bawaan.
+3. Tutup seluruh tab SARING pada alamat tersebut, buka kembali, dan muat ulang. Periksa indikator versi `v0.6.0-alpha13` dan jumlah 9.810 record bawaan.
 4. Uji mode terang/gelap, menu, input formulir, pencarian pangan, panduan, FAQ, footer, dan catatan lama.
 5. Jika versi lama tetap muncul, periksa cache/service worker. Jangan menghapus seluruh data situs atau IndexedDB tanpa cadangan.
 
-Rollback: kembalikan paket `v0.4.6-alpha10` pada lingkungan uji dan perbarui cache. Pemulihan melalui file cadangan mengganti seluruh catatan lokal setelah konfirmasi. Jangan commit file backup pengguna ke repository.
+Rollback: kembalikan paket `v0.5.0-alpha12` pada lingkungan uji dan perbarui cache. Pemulihan melalui file cadangan mengganti seluruh catatan lokal setelah konfirmasi. Jangan commit file backup pengguna ke repository.
 
 ## Privasi dan batasan
 
@@ -260,4 +261,4 @@ Yetti Wira Citerawati SY, S.Pd., S.Gz., M.Pd. (PLP Ahli Muda)
 
 [Website institusi](https://polkesraya.ac.id) · [Jurusan Gizi](https://gizi.polkesraya.ac.id) · [Perpustakaan](https://bibliotec.polkesraya.ac.id)
 
-*SARING v0.4.7-alpha11 · Saring Sebelum Memilih · 2026*
+*SARING v0.6.0-alpha13 · Saring Sebelum Memilih · 2026*

@@ -1,19 +1,20 @@
-# TEST REPORT | SARING v0.4.7-alpha11
-Framework: POLKESRAYA AI ENGINEERING Chat Edition v2.0-alpha3 (application baseline alpha10). STANDARD, accessibility contrast patch only.
-Baseline ZIP SHA-256: 4efe4fc5e962e4a65f7b5de03d6037ee27c2e13ac0ddfb79bcb516e4d91858aa; CRC verified. Candidate style.css SHA-256: f1bb22179d9eeb88684c3ff0158b67d420222bb2397d85fb038ee3ba95fa3cd1.
-Environment: Node v22.16.0, Chromium 144.0.7559.96 built on Debian GNU/Linux 13 (trixie), Python Playwright. No production access.
+# TEST REPORT | SARING v0.6.0-alpha13
+Framework alpha3; MAJOR vertical slice. Candidate scope: CSV catalog, product flow, real photo cards, documentation, cache. Baseline alpha12 SHA-256 ec6da8d985e1f812123ef8957628cf98e893ac75c9245addce20e9c4ccbbcfac.
 
-| ID | Acceptance criterion / method | Actual | Status / evidence |
-|---|---|---|---|
-| AC01 / CT01 | Computed text contrast >=4.5:1 on representative CSS fixture, light and dark, 1440/768/390 px | 516/516; light 258/258; dark 258/258; minimum 4.602:1 | PASS, CONTRAST_ALPHA11.json |
-| CT00 | Same fixture on baseline (reproduction) | 118/516 below threshold; light 71, dark 47; minimum 1.014:1 | FAIL on alpha10, CONTRAST_ALPHA10_BASELINE.json |
-| AC02 / REG01 | All existing Node tests; version assertions updated only | 59/59 | PASS, TEST_OUTPUT_ALPHA11.txt |
-| AC03 / DIFF01 | Compare files and nine dataset assets, preserve functions/storage/help/footer | 9.810 records, all 12 assets byte-identical; app.js and help-content.js identical; core/index/sw version only; 10 listed invariant files unchanged | PASS, BUILD_MANIFEST_ALPHA11.json |
-| AC04 / LINT01 | node --check for root JS files | 8/8 (app.js, catalog.js, converter.js, core.js, food-intelligence.js, help-content.js, santap-adapter.js, sw.js) | PASS, BUILD_MANIFEST_ALPHA11.json |
-| B01 | Full application render at local HTTP origin | ERR_BLOCKED_BY_ADMINISTRATOR on baseline attempt | BLOCKED; no full candidate navigation test |
-| B02 | Actual hosting, PWA cache upgrade, interaction and user acceptance | Not executed | NOT_RUN |
-| SCI01 | Independent scientific validation and dataset rights | Not evaluated in this batch | NOT_RUN / unchanged restriction |
+| ID | Criteria / method | Result / evidence |
+|---|---|---|
+| REG01 | Existing 69 Node tests, only version assertions updated | PASS 69/69, TEST_OUTPUT_ALPHA13.txt |
+| P01–P08 | Actual product counts, null, lookup, leading zeros, source hash, cache manifest, missing shard, photo opt-in | PASS 8/8, same log |
+| BF01–BF08 | Isolated Chromium UI, existing interactions and 17 routes | PASS, DOM_FIXTURE_ALPHA13.txt |
+| BP01–BP05 | Product to label, calculator/plan, compare A/B, missing composition, photo opt-in/link fallback | PASS, same log; no external image success tested |
+| CT01 | Computed CSS representative fixture, gradient stops, three widths, two themes | PASS 660/660 (516 existing + 144 photo card); CONTRAST_ALPHA13_EXTENDED.json |
+| LINT01 | node --check all root JS | PASS 10/10 |
+| DATA01 | Compare 12 existing assets byte-for-byte to alpha12 | PASS; DIFF_ALPHA13.json |
+| PHOTO01 | Source page/license checks | STATIC; PHOTO_CREDITS.md |
+| PHOTO02 | Download actual photos to bundle | BLOCKED DNS / download failed; only remote URLs included |
+| PHOTO03 | Live remote photo delivery / visual actual images | NOT_RUN |
+| PWA01 | Real IndexedDB, upgrade/offline cache | NOT_RUN |
+| HOST01–03 | Deployment and real hosting | NOT_RUN |
+| SCI01 | Expert validation and source redistribution | NOT_RUN / unresolved |
 
-Method CT01: Playwright set_content on an isolated representative HTML fixture, actual stylesheet and browser-computed cascade; contrast calculated from foreground/background and gradient stop endpoints with alpha compositing. It is not a complete WCAG audit, actual app render, screenshot pixel test, interaction-state test or verification of font download. Decorative SVG/pseudo-elements, gradient interior, hover/focus/disabled states and all dynamic contents are not exhaustively measured. See docs/contrast_fixture.py. The fixture deliberately uses readable text icons as proxies. 516 checks are repeated element/viewport combinations, not 516 distinct components. Baseline failure retained as evidence. Previous UI tests did not validate the CSS cascade; new fixture guard exits nonzero on contrast failure. No production changes.
-
-Install: backup user data, replace files in test environment with full ZIP contents, close tabs/reopen and confirm v0.4.7-alpha11, then check light/dark, forms, guide, FAQ and footer. Rollback alpha10, keep IndexedDB; do not delete site data. Dataset redistribution unresolved; local test only. ALPHA CANDIDATE, not STABLE.
+Node v22.16.0 and Chromium via Playwright isolated fixture; fetch uses local files; no real network/storage/SW. Contrast does not prove full WCAG or photo rendering. Parser selects available language, no translation, no inference of sodium; not independently reviewed. No production action. ALPHA CANDIDATE.

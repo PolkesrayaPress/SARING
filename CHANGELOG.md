@@ -1,5 +1,19 @@
 # CHANGELOG
 
+## v0.6.0-alpha13
+- Katalog 9.266 entri produk kemasan terpisah, pencarian nama/merek/kategori/barcode dan deteksi komposisi. Seluruh natrium produk tetap null.
+- Integrasi pilihan produk dengan label, kalkulator, detektor dan pembanding A/B.
+- Empat kartu beranda dengan foto nyata Wikimedia Commons opsional, atribusi dan fallback; unduhan foto lokal terblokir.
+- README, panduan, cache dan tes diperbarui.
+
+## v0.5.0-alpha12
+- Integrasi draf perhitungan dari label, kalkulator, bahan/porsi dan resep ke rencana harian serta catatan makan.
+- Alias Indonesia dan pencarian ejaan mirip terbatas; metadata katalog tetap asli.
+- Saran takaran saji dan jumlah sajian dari teks label yang jelas.
+- Konfirmasi kelengkapan konsumsi dan simulasi perubahan porsi; data tidak diketahui tidak dianggap nol.
+- Pintasan kegiatan pada beranda, pembaruan panduan, README, cache dan tes.
+- Palet, Montserrat, footer, 9.810 record, 12 modul dan schema penyimpanan tetap.
+
 ## v0.4.7-alpha11
 - Perbaiki konflik warna teks dan latar pada kedua tema dengan pasangan semantik; pertahankan palet alpha10, gradasi, layout dan ilustrasi.
 - Perbaiki kontras kartu hero, navigasi, formulir, hasil, peringatan, panduan, FAQ dan footer.

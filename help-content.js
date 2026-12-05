@@ -7,10 +7,10 @@ export const GUIDE = [
     "steps": [
       "Pilih jenis makanan: makanan kemasan, minuman kemasan, makanan siap makan, bahan mentah, bumbu, atau resep lengkap. Pilihan ini menentukan cara aplikasi menangani angka natrium.",
       "Jika ada kemasan, foto bagian Informasi Nilai Gizi dan daftar komposisi. Pastikan angka, satuan mg, dan takaran saji terlihat jelas. Anda boleh memilih beberapa foto (maksimal 6, masing-masing 10 MB).",
-      "Tekan Baca teks foto bila tersedia. Jika tidak berhasil, ketik sendiri baris natrium dari label, misalnya Natrium 380 mg, lalu tekan Cari angka natrium. Masukkan daftar komposisi pada kolom bahan.",
+      "Tekan Baca teks foto bila tersedia. Jika tidak berhasil, ketik sendiri baris natrium, takaran saji dan jumlah sajian per kemasan seperti tertulis pada label, lalu tekan Cari angka natrium. SARING menyarankan angka yang jelas terbaca; periksa kembali semua isian dan pilih sendiri apakah angka berlaku per sajian atau per 100 g/mL. Masukkan komposisi pada kolom bahan.",
       "Bila ingin bantuan AI, tekan Salin instruksi AI. Buka layanan AI pilihan Anda, unggah foto tanpa informasi pribadi, tempel instruksi, lalu salin jawaban berbentuk JSON (teks data berformat khusus) ke kolom hasil AI pada bagian Bantuan AI (opsional) di SARING, lalu tekan Periksa data AI. Langkah ini opsional.",
       "Periksa nama produk, angka natrium, apakah angka tersebut per sajian atau per 100 g/mL, serta jumlah yang benar-benar akan dimakan. Isi kolom tambahan jika datanya tersedia. Jangan mengisi 0 jika angka tidak diketahui.",
-      "Centang kotak konfirmasi hanya setelah cocok dengan label. Tekan Hitung dan tampilkan hasil. Gunakan tombol Catat hasil ke hari ini bila benar-benar sudah dikonsumsi, atau Periksa natrium tersembunyi untuk membaca bahan. Untuk hidangan dan resep gunakan menu Hitung bahan dan porsi."
+      "Centang kotak konfirmasi setelah cocok dengan label, lalu tekan Hitung dan tampilkan hasil. Pilih Rencanakan sebelum makan untuk membawa jumlah natrium ke rencana harian, atau Siapkan catatan makan bila sudah dikonsumsi. Periksa kembali sebelum menyimpan. Gunakan Periksa natrium tersembunyi untuk membaca bahan. Untuk hidangan gunakan Hitung bahan dan porsi."
     ],
     "example": "Contoh label: 380 mg per sajian, satu bungkus berisi dua sajian. Jika Anda menghabiskan bungkus itu, isi jumlah 2 sajian. Hasilnya 760 mg natrium. Jika makan satu sajian, hasilnya 380 mg.",
     "note": "Foto saja tidak dapat memastikan kadar garam hidangan. Pembacaan foto otomatis belum tersedia di semua browser. Jangan menganggap hasil AI sudah benar hanya karena format datanya diterima."
@@ -37,7 +37,7 @@ export const GUIDE = [
       "Isi angka natrium dalam mg. Untuk angka 380 mg per sajian, pilih Per sajian. Untuk 250 mg per 100 g, pilih Per 100 g. Jangan tertukar antara gram garam dan miligram natrium.",
       "Isi jumlah yang dimakan dan satuannya. Untuk angka per 100 g, gunakan Gram. Untuk angka per 100 mL, gunakan mL. Untuk angka per sajian, gunakan Sajian.",
       "Tulis sumber angka, misalnya label produk atau nama tabel pangan. Centang konfirmasi setelah memeriksa semuanya, lalu tekan Hitung.",
-      "Baca hasilnya dalam mg natrium. Jika hasil belum diketahui, periksa kembali apakah angka natrium tersedia. Jangan menambahkan angka rekaan."
+      "Baca hasil dalam mg natrium. Jika belum diketahui, jangan menambahkan angka rekaan. Isi nama makanan sebelum menghitung bila ingin membawa hasil ke Rencanakan sebelum makan atau Siapkan catatan makan. Bila jumlah atau sumber berubah, hitung dan konfirmasi ulang."
     ],
     "example": "Bahan berisi 500 mg natrium per 100 g. Anda menggunakan 50 g. Hasilnya 250 mg natrium.",
     "note": "Angka dari TKPI, NutriSurvey, dan AndraFarm yang masih perlu diperiksa tidak diisikan otomatis. Gunakan angka yang sudah Anda verifikasi sendiri."
@@ -48,13 +48,13 @@ export const GUIDE = [
     "when": "Gunakan untuk mencari informasi natrium berbagai bahan, makanan, dan minuman.",
     "steps": [
       "Buka Daftar pangan. Tunggu hingga jumlah data bawaan selesai dimuat. SARING sudah menyediakan 9.810 catatan referensi dari tujuh kelompok sumber, sehingga Anda tidak perlu mengunduh atau memasukkan database sendiri.",
-      "Ketik nama pangan yang ingin dicari, misalnya nasi, terasi, ikan asin, rice, chicken atau soy sauce. Beberapa sumber luar negeri menggunakan nama bahasa Inggris.",
+      "Ketik nama pangan, misalnya nasi, ayam atau kecap. SARING juga mencari istilah bahasa Inggris yang terkait, seperti rice, chicken dan soy sauce. Jika tidak ada hasil, ejaan yang mirip dapat ditampilkan. Periksa jenis dan cara memasaknya sendiri; jangan menganggap hasil pencarian sebagai kecocokan otomatis.",
       "Gunakan pilihan Sumber untuk mempersempit pencarian. Nama yang sama dari sumber berbeda dapat menunjukkan jenis atau cara pengolahan yang berbeda.",
       "Baca angka natrium dan dasar nilainya, misalnya per 100 g. Baca juga nama sumber dan keterangan apakah angkanya masih perlu diperiksa. Jika tertulis Belum diketahui, jangan menganggapnya nol.",
       "Untuk menghitung porsi yang Anda makan, tekan Hitung bahan dan porsi. Jika pencarian kosong, coba nama yang lebih umum atau bahasa lain."
     ],
     "example": "Cari nasi di TKPI dan rice di USDA. Pilih jenis nasi yang benar-benar mendekati makanan Anda, bukan sekadar angka paling rendah.",
-    "note": "Ini adalah daftar referensi, bukan hasil pemeriksaan laboratorium makanan Anda. Jumlah 9.810 mencakup data dari berbagai sumber, termasuk pangan yang mungkin sama. Fitur tambah data lanjutan hanya diperlukan oleh pengelola data."
+    "note": "Ini adalah daftar referensi, bukan hasil pemeriksaan laboratorium makanan Anda. Jumlah 9.810 mencakup data dari berbagai sumber, termasuk pangan yang mungkin sama. Untuk produk kemasan, tekan Cari produk kemasan, ketik nama atau barcode, buka detail, lalu cocokkan dengan label asli. Angka natrium tidak tersedia di katalog produk. Fitur tambah data lanjutan hanya diperlukan oleh pengelola data."
   },
   {
     "route": "intelligence",
@@ -66,7 +66,7 @@ export const GUIDE = [
       "Tekan Pilih pangan pada hasil yang cocok. Masukkan berat atau jumlah yang akan dimakan. Jika sudah menimbang tanpa tulang, kulit atau bagian yang dibuang, pilih Berat bersih.",
       "Jika yang ditimbang masih termasuk bagian yang dibuang, pilih Berat kotor dan isi BDD (bagian yang dapat dimakan) berdasarkan sumber yang sesuai. Misalnya BDD 80% berarti hanya 80% berat yang dimakan. Jangan menerapkannya lagi pada berat bersih.",
       "Jika belum menimbang, pilih contoh ukuran porsi yang cocok, misalnya nasi putih 100, 200, atau 300 g. Ini hanya perkiraan. Konfirmasi setiap bahan sebelum melanjutkan.",
-      "Jika memakai rincian bahan, masukkan semua bahan yang relevan, termasuk bumbu, saus dan kuah yang diminum. Centang pernyataan kelengkapan hanya jika benar-benar lengkap. Centang konfirmasi akhir dan tekan Hitung rencana."
+      "Jika memakai rincian bahan, masukkan semua bahan termasuk bumbu, saus dan kuah yang diminum. Centang kelengkapan hanya jika lengkap. Centang konfirmasi akhir dan tekan Hitung rencana. Bawa hasil ke rencana harian atau draf catatan melalui tombol yang tersedia; jika ada angka belum diketahui, isian jumlah tetap kosong."
     ],
     "example": "Ikan berat kotor 150 g, BDD 80%: berat bersih 120 g. Jika referensi menunjukkan 100 mg natrium per 100 g, hasil perkiraan 120 mg. Angka contoh ini bukan nilai ikan tertentu.",
     "note": "Jika ada bahan yang nilainya belum diketahui atau masih perlu pemeriksaan, aplikasi hanya menampilkan jumlah dari data yang tersedia. Total lengkap tidak dapat dipastikan."
@@ -94,7 +94,7 @@ export const GUIDE = [
       "Isi nama, jumlah natrium dan dasar angka, satuan, jumlah awal serta jumlah baru. Isi juga sumber angka. Jika bahan tidak diubah, isi jumlah awal dan jumlah baru sama.",
       "Isi jumlah porsi hidangan. Pastikan jumlah porsi awal dan baru sama agar perbandingannya adil.",
       "Centang kotak konfirmasi jika sumber, jumlah dan satuan sudah diperiksa. Aplikasi mengasumsikan seluruh natrium bahan masuk ke masakan. Tekan Hitung perubahan.",
-      "Bandingkan angka total awal dan baru serta natrium per porsi. Ulangi dengan perubahan kecil pada bahan. Gunakan ide rempah untuk memperkaya rasa, dan cicipi secara wajar sebelum menambah bumbu.",
+      "Bandingkan total awal dan baru serta natrium per porsi. Ulangi dengan perubahan kecil pada bahan. Gunakan ide rempah dan cicipi secara wajar. Tombol Rencanakan sebelum makan atau Siapkan catatan makan membawa hasil resep baru untuk satu porsi; sesuaikan jika jumlah yang dimakan berbeda.",
       "Jika ingin latihan, pilih Contoh resep untuk mengisi angka ilustrasi dari materi Bijak Garam. Periksa setiap bahan sebelum menjalankan perhitungan."
     ],
     "example": "Contoh bawaan: 2 g garam menjadi 1 g garam + 1 g MSG, bahan lain tetap 1.470 mg natrium. Total berubah dari 2.256 menjadi 1.986 mg untuk empat porsi, atau dari 564 menjadi sekitar 496,5 mg per porsi.",
@@ -106,9 +106,9 @@ export const GUIDE = [
     "when": "Gunakan sebelum makan untuk melihat berapa banyak natrium yang mungkin sudah dan akan dikonsumsi hari ini.",
     "steps": [
       "Periksa Catatan makan hari ini. Jika belum mencatat semua makanan, tambahkan catatan yang diketahui terlebih dahulu.",
-      "Isi jumlah natrium yang sudah dikonsumsi atau dicatat hari ini dalam mg. Aplikasi dapat mengambil jumlah dari catatan yang tersedia; periksa apakah catatan itu lengkap.",
-      "Isi natrium per sajian makanan berikutnya dan jumlah sajian yang direncanakan. Jika informasi berasal dari per 100 g, hitung dulu sesuai porsi Anda.",
-      "Tekan Hitung rencana. Perhatikan jumlah tambahan, perkiraan total dan selisih terhadap acuan umum dewasa 2.000 mg per hari.",
+      "Isi jumlah natrium yang sudah dikonsumsi hari ini dalam mg. Angka dari catatan dapat muncul jika seluruh nilai yang dicatat diketahui, tetapi belum tentu seluruh makanan sudah tercatat. Centang pernyataan kelengkapan hanya jika semua konsumsi sebelum rencana sudah diperhitungkan. Isi nol hanya jika benar-benar belum mengonsumsi natrium.",
+      "Isi natrium per sajian makanan berikutnya dan jumlah sajian yang direncanakan. Jika datang dari hasil sebelumnya, jumlah yang sudah dihitung akan terisi; gunakan 1 agar tidak dikalikan dua kali. Jika informasi berasal dari per 100 g, hitung dahulu sesuai porsi.",
+      "Tekan Hitung rencana. Perhatikan tambahan natrium, subtotal yang diketahui, dan perkiraan total serta selisih terhadap acuan hanya bila data lengkap. Lihat juga simulasi jika porsi dikurangi menjadi separuh atau dikurangi seperempat. Ini pilihan edukatif, bukan target pribadi.",
       "Jika mendekati atau melebihi acuan, pertimbangkan porsi lain atau bandingkan makanan sejenis. Jika ada angka yang tidak diketahui, jangan mengisi nol untuk membuat total terlihat lebih kecil."
     ],
     "example": "Sudah tercatat 850 mg, rencana makan satu sajian berisi 760 mg. Perkiraan total 1.610 mg, selisih 390 mg terhadap acuan 2.000 mg.",
@@ -134,7 +134,7 @@ export const GUIDE = [
     "steps": [
       "Pilih tanggal konsumsi dan tulis nama makanan atau minuman. Tulis jumlah natrium dalam mg yang benar-benar dimakan, bukan jumlah untuk seluruh kemasan jika hanya makan sebagian.",
       "Isi sumber angka, misalnya label atau hasil hitung. Jika angka tidak tersedia, biarkan kosong agar catatan tidak dianggap nol.",
-      "Tekan Simpan catatan. Anda juga dapat menyimpan hasil NutriVision setelah memastikan jumlah dan bahwa makanan tersebut telah dikonsumsi.",
+      "Tekan Simpan catatan setelah makanan benar-benar dikonsumsi. Jika membuka dari tombol Siapkan catatan makan, nama, jumlah dan sumber sudah dibawa sebagai draf. Periksa jumlah sebenarnya, centang konfirmasi, lalu tekan Simpan catatan. Draf tidak langsung tersimpan.",
       "Pada Riwayat, pilih tanggal untuk melihat jumlah yang tercatat dan daftar makanannya. Jangan menganggap hari tanpa catatan berarti tidak mengonsumsi natrium.",
       "Jika salah memasukkan catatan, hapus catatan yang salah dengan konfirmasi, lalu masukkan yang benar. Simpan cadangan secara berkala."
     ],
@@ -238,7 +238,7 @@ export const FAQ = [
   ],
   [
     "Apakah saya perlu memasukkan database sendiri?",
-    "Tidak. Ada 9.810 catatan pangan bawaan yang dimuat otomatis. Anda dapat langsung mencari makanan. Data dari Open Food Facts belum termasuk."
+    "Tidak. Ada 9.810 catatan pangan bawaan yang dimuat otomatis. Anda dapat langsung mencari makanan. Daftar produk kemasan tambahan memuat 9.266 entri yang dapat dicari dengan nama, merek atau barcode. Angka natriumnya belum tersedia; periksa label sendiri."
   ],
   [
     "Mengapa ada nama pangan yang sama dengan angka berbeda?",

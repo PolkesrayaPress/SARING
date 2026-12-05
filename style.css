@@ -171,3 +171,22 @@ html[data-theme=light] .guide-sections details[open] summary,html[data-theme=lig
 #nav a.nav-tile[aria-current=page] .nav-icon{background:var(--action-bg);color:var(--action-ink)}
 html[data-theme=light] .card:not(.module):not(.guide-intro){border-top-color:#90AEAD}
 html[data-theme=light] .card:nth-of-type(2n):not(.module):not(.guide-intro){border-top-color:#874F41}
+/* alpha13: photo cards; content not superimposed on photos; both themes */
+.photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0}
+.photo-tile{background:#244855;color:#FFF8EF;border:1px solid #90AEAD;border-radius:16px;padding:12px;min-width:0;overflow:hidden}
+.photo-tile:nth-child(2n){background:#874F41;border-color:#FBE9D0}
+.photo-action{display:block;color:inherit;text-decoration:none}
+.photo-action:hover{opacity:1;text-decoration:underline}
+.photo-tile h3,.photo-tile p,.photo-tile small,.photo-tile small a{color:#FFF8EF}
+.photo-tile p{margin:5px 0 10px}
+.photo-tile small a{text-decoration:underline}
+.photo-frame{aspect-ratio:16/9;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);border-radius:12px;display:grid;place-items:center;overflow:hidden;margin-bottom:12px;color:#FFF8EF}
+.photo-frame img{display:none;width:100%;height:100%;object-fit:cover}
+.photo-frame.loaded img{display:block;grid-area:1/1}.photo-frame.loaded span{display:none}
+html[data-theme=light] .photo-tile:nth-child(3){background:#DDE8E7;color:#244855;border-color:#90AEAD}
+html[data-theme=light] .photo-tile:nth-child(4){background:#F3DFD3;color:#244855;border-color:#874F41}
+html[data-theme=light] .photo-tile:nth-child(n+3) :is(h3,p,small,small a,.photo-frame){color:#244855}
+.product-row{padding:12px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.product-ingredients{overflow-wrap:anywhere;white-space:pre-wrap}
+@media(max-width:480px){.photo-grid{grid-template-columns:1fr}}
+.photo-frame.loading img{display:block;grid-area:1/1;visibility:hidden}.photo-frame.loading span{grid-area:1/1}

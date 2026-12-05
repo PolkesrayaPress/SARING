@@ -1,0 +1,4 @@
+B01 BLOCKED_OR_FAIL Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:40439/#home
+Call log:
+  - navigating to "http://127.0.0.1:40439/#home", waiting until "domcontentloaded"
+

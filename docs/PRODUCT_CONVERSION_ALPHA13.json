@@ -1,0 +1,63 @@
+{
+  "count": 9266,
+  "source": "produk_indonesia.csv (unggahan pengguna; asal upstream dan lisensi belum dikonfirmasi)",
+  "source_sha256": "6b0a4f1863d6c2f196672fa872b5e4e44bbf057cc9c11025cc9af2d2c724bedf",
+  "counts": {
+    "name_available": 8856,
+    "ingredients_available": 1551,
+    "name_unparsed": 0,
+    "ingredients_unparsed": 0
+  },
+  "files": [
+    {
+      "path": "./assets/products/products-01.json",
+      "count": 1000,
+      "sha256": "04a347f6345824333bc35a91a4efb6dd948f5dee688a9e40af55a857a4c9600a"
+    },
+    {
+      "path": "./assets/products/products-02.json",
+      "count": 1000,
+      "sha256": "1d919a16e54c635afc0a38570d062643f30d33e3d078df8eed2bfcb2d43a6aa8"
+    },
+    {
+      "path": "./assets/products/products-03.json",
+      "count": 1000,
+      "sha256": "9716bf11ac43adc6e3fef6c313495f845eed4a1e48b32c618d6b6fd0df15fc12"
+    },
+    {
+      "path": "./assets/products/products-04.json",
+      "count": 1000,
+      "sha256": "c14d4b9ca083e4fe109c8955734541706a24c56824050c3fc32809fd3b91e440"
+    },
+    {
+      "path": "./assets/products/products-05.json",
+      "count": 1000,
+      "sha256": "f663d07d84f03cf652197360b3a0310f23080032ffe602796629e2846b002e2e"
+    },
+    {
+      "path": "./assets/products/products-06.json",
+      "count": 1000,
+      "sha256": "a683fceb9e650b5e5123415e435f1c62c41f78576fbba0cd8208177478b6caf1"
+    },
+    {
+      "path": "./assets/products/products-07.json",
+      "count": 1000,
+      "sha256": "473989ea6d39aded1a925a21f9ebfc8ae484b9ea68900556c8b0776bb3d40103"
+    },
+    {
+      "path": "./assets/products/products-08.json",
+      "count": 1000,
+      "sha256": "beacc4df8e670f9003a754dda3ed80f729f34f729617458dd59d08ab42482688"
+    },
+    {
+      "path": "./assets/products/products-09.json",
+      "count": 1000,
+      "sha256": "19f8b122a834cbcc00772ded305a5b4e33a9d2ccfd7034a81f9350bdb4cf6555"
+    },
+    {
+      "path": "./assets/products/products-10.json",
+      "count": 266,
+      "sha256": "f48c2c6c711e676d765f3033081b20f5c642daf8997d9224e97e31510773bdbd"
+    }
+  ]
+}
