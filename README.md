@@ -2,7 +2,7 @@
 
 # SARING | Saring Sebelum Memilih
 
-**Aplikasi gizi preventif gratis dan nonkomersial** · v0.4.5-alpha9 · Progressive Web App (PWA)
+**Aplikasi gizi preventif gratis dan nonkomersial** · v0.4.6-alpha10 · Progressive Web App (PWA)
 
 SARING membantu pengguna mengenali natrium dari label, komposisi, pangan, minuman, bumbu dan resep sebelum memilih atau mengonsumsi makanan. Aplikasi mandiri ini mengadaptasi pendekatan ekstraksi NutriBestie dan kontrak data SANTAP, tanpa mewajibkan keduanya dijalankan bersamaan. Dibangun dalam kerangka POLKESRAYA AI ENGINEERING | Chat Edition v2.0-alpha2.
 
@@ -46,7 +46,7 @@ Dataset bawaan tidak disalin ke IndexedDB. Data pribadi, catatan dan dataset imp
 **Langkah GitHub Pages di bawah ini hanya berlaku setelah hak redistribusi ketiga dataset telaah dipastikan. Untuk saat ini gunakan server HTTP lokal atau lingkungan uji dengan akses terbatas. Repo privat tidak otomatis membuat Pages privat.**
 
 1. Buat repository GitHub baru, misalnya `saring`. Untuk GitHub Pages pada GitHub Free, gunakan repository publik; pastikan semua berkas layak dipublikasikan.
-2. Ekstrak ZIP **SARING-v0.4.5-alpha9-GitHub-Lengkap-Uji-Lokal**. Pilih **Add file → Upload files** dan unggah seluruh isi folder hasil ekstraksi ke root repository, bukan ZIP-nya. Pastikan `index.html`, `README.md`, `catalog.js`, folder `assets/` beserta `assets/datasets/`, serta file lainnya terlihat di repository.
+2. Ekstrak ZIP **SARING-v0.4.6-alpha10-GitHub-Lengkap-Uji-Lokal**. Pilih **Add file → Upload files** dan unggah seluruh isi folder hasil ekstraksi ke root repository, bukan ZIP-nya. Pastikan `index.html`, `README.md`, `catalog.js`, folder `assets/` beserta `assets/datasets/`, serta file lainnya terlihat di repository.
 3. Commit ke branch `main`. Buka **Settings → Pages**, pilih **Deploy from a branch**, branch `main`, folder `/ (root)`, klik **Save**.
 4. Setelah GitHub Pages selesai membangun, buka alamat yang ditampilkan pada Settings → Pages. Contoh pola alamat: `https://USERNAME.github.io/saring/`. Ini bukan alamat deployment yang sudah dibuat.
 5. Buka **04 Daftar pangan**. Periksa indikator `9.810 / 9.810 data bawaan` dan coba pencarian `rice`, `chicken`, `soy sauce` (nama CNF/USDA terutama bahasa Inggris). Tidak perlu mengunggah JSON melalui aplikasi.
@@ -110,3 +110,12 @@ Pada paket lengkap, jalankan Node.js yang mendukung `node:test`: `SARING_DATA_DI
 ## Pembaruan antarmuka alpha9
 
 Palet dan Montserrat tetap. Navigasi berupa tombol berikon dengan pengelompokan warna. Panduan publik 15 bagian dan 75 langkah, 20 FAQ, serta 30 soal. Petunjuk hosting hanya dalam README. Tombol Pengembang di header menuju footer; nama dan tautan tetap. Menu tambah data opsional tetap tersedia di Daftar pangan. Lihat [Panduan pengguna](docs/PANDUAN.md) dan [FAQ](docs/FAQ.md).
+
+
+## Palet tema
+- #244855
+- #E64833
+- #874F41
+- #90AEAD
+- #FBE9D0
+

@@ -1,5 +1,5 @@
 {
-  "version": "0.4.5-alpha9",
+  "version": "0.4.6-alpha10",
   "runtime_manifest_sha256": "22bd7c8d630a8666ff5738fa43069da20214072b27dc3095e6067202bf34f137",
   "files": {
     "app.js": "619731876e3f1797e67512bde42294c0f8c7e4525bb3da2ba151c70b5008a708",
