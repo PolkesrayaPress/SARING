@@ -1,0 +1,27 @@
+Baseline alpha8 vs candidate alpha9
+CHANGED
+CHANGELOG.md
+README.md
+app.js
+core.js
+docs/DESIGN_BASELINE.md
+docs/FAQ.md
+docs/PANDUAN.md
+docs/PROJECT_STATE.md
+docs/TEST_REPORT.md
+index.html
+package.json
+style.css
+sw.js
+tests/catalog.test.js
+tests/ui-static.test.js
+ADDED
+docs/BROWSER_CHECK_ALPHA9.txt
+docs/BUILD_MANIFEST_ALPHA9.json
+docs/TEST_OUTPUT_ALPHA9.txt
+help-content.js
+tests/ux-guide.test.js
+REMOVED
+none
+
+All data assets identical. All original input helper and bind IDs preserved. Core only version changed. Original calculation and extraction instruction unchanged. Source-only checks, not browser validation.

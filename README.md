@@ -2,7 +2,7 @@
 
 # SARING | Saring Sebelum Memilih
 
-**Aplikasi gizi preventif gratis dan nonkomersial** · v0.4.4-alpha8 · Progressive Web App (PWA)
+**Aplikasi gizi preventif gratis dan nonkomersial** · v0.4.5-alpha9 · Progressive Web App (PWA)
 
 SARING membantu pengguna mengenali natrium dari label, komposisi, pangan, minuman, bumbu dan resep sebelum memilih atau mengonsumsi makanan. Aplikasi mandiri ini mengadaptasi pendekatan ekstraksi NutriBestie dan kontrak data SANTAP, tanpa mewajibkan keduanya dijalankan bersamaan. Dibangun dalam kerangka POLKESRAYA AI ENGINEERING | Chat Edition v2.0-alpha2.
 
@@ -46,10 +46,10 @@ Dataset bawaan tidak disalin ke IndexedDB. Data pribadi, catatan dan dataset imp
 **Langkah GitHub Pages di bawah ini hanya berlaku setelah hak redistribusi ketiga dataset telaah dipastikan. Untuk saat ini gunakan server HTTP lokal atau lingkungan uji dengan akses terbatas. Repo privat tidak otomatis membuat Pages privat.**
 
 1. Buat repository GitHub baru, misalnya `saring`. Untuk GitHub Pages pada GitHub Free, gunakan repository publik; pastikan semua berkas layak dipublikasikan.
-2. Ekstrak ZIP **SARING-v0.4.4-alpha8-GitHub-Lengkap-Uji-Lokal**. Pilih **Add file → Upload files** dan unggah seluruh isi folder hasil ekstraksi ke root repository, bukan ZIP-nya. Pastikan `index.html`, `README.md`, `catalog.js`, folder `assets/` beserta `assets/datasets/`, serta file lainnya terlihat di repository.
+2. Ekstrak ZIP **SARING-v0.4.5-alpha9-GitHub-Lengkap-Uji-Lokal**. Pilih **Add file → Upload files** dan unggah seluruh isi folder hasil ekstraksi ke root repository, bukan ZIP-nya. Pastikan `index.html`, `README.md`, `catalog.js`, folder `assets/` beserta `assets/datasets/`, serta file lainnya terlihat di repository.
 3. Commit ke branch `main`. Buka **Settings → Pages**, pilih **Deploy from a branch**, branch `main`, folder `/ (root)`, klik **Save**.
 4. Setelah GitHub Pages selesai membangun, buka alamat yang ditampilkan pada Settings → Pages. Contoh pola alamat: `https://USERNAME.github.io/saring/`. Ini bukan alamat deployment yang sudah dibuat.
-5. Buka **04 Database pangan**. Periksa indikator `9.810 / 9.810 record bawaan` dan coba pencarian `rice`, `chicken`, `soy sauce` (nama CNF/USDA terutama bahasa Inggris). Tidak perlu mengunggah JSON melalui aplikasi.
+5. Buka **04 Daftar pangan**. Periksa indikator `9.810 / 9.810 data bawaan` dan coba pencarian `rice`, `chicken`, `soy sauce` (nama CNF/USDA terutama bahasa Inggris). Tidak perlu mengunggah JSON melalui aplikasi.
 
 GitHub Pages melayani file statis: tidak memerlukan PHP, MySQL, npm, token maupun backend. Jangan commit backup, credential atau data peserta.
 
@@ -87,7 +87,7 @@ Paket tunggal ini juga memuat `tests/`, `package.json`, `docs/`, `.nojekyll`, da
 
 ## Pembaruan dan rollback
 
-Ekspor backup melalui **Sumber, privasi & backup** sebelum pembaruan. Ganti semua file aplikasi dengan isi paket lengkap baru, jangan hanya mengganti `foods.json`. Tutup semua tab SARING di origin tersebut, buka kembali dan muat ulang agar service worker baru aktif. Bila versi masih lama, hapus cache service worker melalui DevTools (jangan hapus IndexedDB/site data tanpa backup). Pastikan indikator versi alpha8 dan jumlah database muncul. Jika gagal, unggah kembali paket alpha7 dan ulangi pembaruan cache; jangan menghapus catatan lokal. Backup lama dengan ID yang kini ada di database bawaan tetap dapat dipulihkan setelah konfirmasi; duplikat disembunyikan, tidak dihapus.
+Ekspor backup melalui **Sumber, privasi dan cadangan** sebelum pembaruan. Ganti semua file aplikasi dengan isi paket lengkap baru, jangan hanya mengganti `foods.json`. Tutup semua tab SARING di origin tersebut, buka kembali dan muat ulang agar service worker baru aktif. Bila versi masih lama, hapus cache service worker melalui DevTools (jangan hapus IndexedDB/site data tanpa backup). Pastikan indikator versi alpha9 dan jumlah database muncul. Jika gagal, unggah kembali paket alpha8 dan ulangi pembaruan cache; jangan menghapus catatan lokal. Backup lama dengan ID yang kini ada di database bawaan tetap dapat dipulihkan setelah konfirmasi; duplikat disembunyikan, tidak dihapus.
 
 ## Tipografi
 
@@ -105,4 +105,8 @@ Sumber institusi: [Poltekkes Kemenkes Palangka Raya](https://polkesraya.ac.id) �
 
 ### Pengujian developer (opsional)
 
-Pada paket lengkap, jalankan Node.js yang mendukung `node:test`: `SARING_DATA_DIR=./assets/datasets node --test tests/*.test.js` (shell POSIX). Pada PowerShell, gunakan `$env:SARING_DATA_DIR='./assets/datasets'; node --test tests/*.test.js`. Ini bukan syarat instalasi pengguna. Bukti aktual tersedia di `docs/TEST_OUTPUT_ALPHA8.txt`. Tes browser lokal pada alpha5 diblokir `ERR_BLOCKED_BY_ADMINISTRATOR`; runtime alpha8 belum diuji; lakukan smoke test pada hosting uji sebelum rilis.
+Pada paket lengkap, jalankan Node.js yang mendukung `node:test`: `SARING_DATA_DIR=./assets/datasets node --test tests/*.test.js` (shell POSIX). Pada PowerShell, gunakan `$env:SARING_DATA_DIR='./assets/datasets'; node --test tests/*.test.js`. Ini bukan syarat instalasi pengguna. Bukti aktual tersedia di `docs/TEST_OUTPUT_ALPHA9.txt`. Tes browser lokal pada alpha5 diblokir `ERR_BLOCKED_BY_ADMINISTRATOR`; pengujian browser alpha9 kembali diblokir; lakukan smoke test pada hosting uji sebelum rilis.
+
+## Pembaruan antarmuka alpha9
+
+Palet dan Montserrat tetap. Navigasi berupa tombol berikon dengan pengelompokan warna. Panduan publik 15 bagian dan 75 langkah, 20 FAQ, serta 30 soal. Petunjuk hosting hanya dalam README. Tombol Pengembang di header menuju footer; nama dan tautan tetap. Menu tambah data opsional tetap tersedia di Daftar pangan. Lihat [Panduan pengguna](docs/PANDUAN.md) dan [FAQ](docs/FAQ.md).

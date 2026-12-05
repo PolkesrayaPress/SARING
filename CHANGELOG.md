@@ -1,5 +1,16 @@
 # CHANGELOG
 
+## v0.4.5-alpha9
+- Pertahankan palet alpha8 dan Montserrat. Batalkan usulan palet lain.
+- Navigasi kiri berupa tombol berikon; warna dan hierarki kartu mengikuti pendekatan screenshot Jurusan Gizi, bukan menyalin palet atau layout.
+- Perkuat perbedaan panel, latar, tabel dan formulir pada mode terang.
+- Tulis ulang judul, label, bantuan, pesan hasil, FAQ dan 30 soal menggunakan bahasa yang lebih mudah dipahami.
+- Panduan untuk masyarakat: 15 bagian, 75 langkah, contoh dan batasan; petunjuk hosting tetap di README.
+- Fitur bantuan AI dan pengelolaan data lanjutan dilipat secara opsional; seluruh kontrol dipertahankan.
+- Tombol Pengembang menuju footer dengan fokus keyboard, tanpa mengganti halaman aktif.
+- Cache PWA mencakup konten bantuan dan memakai nama versi baru.
+- Seluruh 9.810 record, logo, kredit, kontrak data dan kalkulasi dipertahankan.
+
 ## v0.4.4-alpha8
 - Tipografi UI Montserrat 400–800 melalui Google Fonts, dengan fallback sistem dan display swap.
 - Formulir termasuk tombol pilih file mewarisi font. Palet, tata letak, footer, katalog 9.810 record dan fungsi existing dipertahankan.
