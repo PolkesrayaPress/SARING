@@ -1,0 +1,118 @@
+{
+  "baseline": "SARING-v0.6.4-alpha17-GitHub-Lengkap-Uji-Lokal.zip",
+  "baseline_sha256": "daa9f0b17e3cb69a48e2263331f05634c368b7025606ea913df3a253e189265a",
+  "version": "0.7.0-alpha18",
+  "source_inputs": {
+    "Warisan_Pangan_Dayak_Kalimantan_Tengah_Revisi_BRIN.docx": "800b6d266c6776a741ace6f93a49d7c71a583a23fa335d9b7f0f274b4801a1eb",
+    "ISBN_9786238989904.pdf": "0a20820e8bf6b0f5c269bae9196b2ed02c193d74cf986d2bfeebfd6b6bbccafd",
+    "f11ebb5c-f4e9-4cf4-a4aa-b7009a9bfff8.webp": "db13deb0f17ec9e47def00ca3b927d9b9a9fe35c5f928e85f629a79464f5dce2"
+  },
+  "preserved_protected_assets": [
+    "assets/datasets/andrafarm-review.json",
+    "assets/datasets/cnf2026-01.json",
+    "assets/datasets/cnf2026-02.json",
+    "assets/datasets/cnf2026-03.json",
+    "assets/datasets/fda-previous-01.json",
+    "assets/datasets/nutrisurvey-review.json",
+    "assets/datasets/tkpi2020-review.json",
+    "assets/datasets/usda-foundation2026-01.json",
+    "assets/photos/belanja.webp",
+    "assets/photos/bumbu-indonesia.webp",
+    "assets/photos/hero-nasi-campur.webp",
+    "assets/photos/label-gizi.webp",
+    "assets/products/manifest.json",
+    "assets/products/products-01.json",
+    "assets/products/products-02.json",
+    "assets/products/products-03.json",
+    "assets/products/products-04.json",
+    "assets/products/products-05.json",
+    "assets/products/products-06.json",
+    "assets/products/products-07.json",
+    "assets/products/products-08.json",
+    "assets/products/products-09.json",
+    "assets/products/products-10.json"
+  ],
+  "changed": {
+    "help-content.js": {
+      "before": "6f89800cd84cf63708114ab2467676abf42b5eac7ae38ca760def1cb2b9c59bf",
+      "after": "cb78636e0f344b44e0ae26b8b44a8c5c30903586c666cd28dc4ad4503459fd38"
+    },
+    "food-intelligence.js": {
+      "before": "7d49f95a273768c550f6d14b43391150f39476e2a90b3eccf746f2ec3c2c13ea",
+      "after": "224103f8cd3c8ef38aabf91f932a3529c4d8e232b0edcac966b459d2ebfb45ed"
+    },
+    "tests/products.test.js": {
+      "before": "d437cb635658959276b2097be7179fb10a513b806822fac229dca61be7f54a7a",
+      "after": "86a646cbe2fc063747ff915caf3a3bcadf0b502dd02001dc307e6d8fffffcfe0"
+    },
+    "package.json": {
+      "before": "a8a71a028895cbd429d1506eeabfccae26658f729ece3e3cc19245bcffab2b4f",
+      "after": "2ec60b851212e792ec2efb3834523346b5860a6830dd80fdb6f24924dd9aada1"
+    },
+    "README.md": {
+      "before": "139750086db802b911069e0c2b356648a9b4c4d74c30e6e9794c06122fe3a18c",
+      "after": "f1aa6bb5b4fdcc0a44193ce02f580275d8ad1441ef8aff3e64a37e0dca29bec8"
+    },
+    "tests/ui-static.test.js": {
+      "before": "be3ff8674873eaf2168f66738d9a88b377fc9cae94c1dad28d97cbebd03ccb45",
+      "after": "ef4d1627fcf53c7e3aa6d9abde34b6126c8e6dc0b65f226f1f3cd084503af587"
+    },
+    "PHOTO_CREDITS.md": {
+      "before": "e427859369e84cc311f0ad1cf4f29e4dc00aeb3bacfb386ffeccaefe625c09d8",
+      "after": "195fd15f8094d7da36a913174a96e88ffc8b83d698acab34848b3a9ad6b9f9d7"
+    },
+    "tests/catalog.test.js": {
+      "before": "f64b0dbed2e30f74723f62890ae377483d6ae3a8eabf161f725de6fb83062414",
+      "after": "caf1d9962b1dd2cbc47e4fe9c58eaf7ef2665d64904460f5dfeb40d4bb066637"
+    },
+    "assets/photos/catatan-makan.webp": {
+      "before": "abe5b2b4f071da6b278aaab55f792a0e4f882a6bbc0dbd831b1348865342f6a6",
+      "after": "c8ba51c638a8e0cfe87dd3788d58719c61674611a794bd4e63f962be72c291ae"
+    },
+    "app.js": {
+      "before": "3b907d7908224640dd5a421e10e64ddacca9492e1319fd292849cb1ac1e724c1",
+      "after": "81edb3295a879ccb8d2c9164e8407c4db2b34372237001773669532d63a3e324"
+    },
+    "index.html": {
+      "before": "8ef83751789a6ee7e37842070d552d9c8e2e1b67fbbb8656ab9007a646eceadc",
+      "after": "8b6909a21c278e0777e3494dd8afe50ba53730a4291fb6b7433dc6d99565d79a"
+    },
+    "docs/TEST_REPORT.md": {
+      "before": "496ea0eba82b59f20b677ffe18fadc571f97e5e962581ddecaf37fbd01e83507",
+      "after": "e7a0d1ec5b029e11339335cabc136343693197c07ea499a0f3ff0e2a85aa5317"
+    },
+    "DATA_SOURCES.md": {
+      "before": "76e9b6ae0aa08ec91e6be8958dc16e0fe5693bec7b5f72ab611988af9262abaa",
+      "after": "d3b8bbea63f9eb5d322bd54f83fe540f251773a5ed485db0ac55f6b74bdce45b"
+    },
+    "sw.js": {
+      "before": "5ebb03d6e4b4f43a66f5c8fba00a1bbbafde10642eb23d74a2faa753eff68f75",
+      "after": "ed524b939bc3b022262cbeaab99cf63f44a7aa1ce27fbc4035ba6583828168f3"
+    },
+    "CHANGELOG.md": {
+      "before": "c2e7c0caa1322b8fe7b8518685563d94168cdd689fa9436472f9f3c6ac63d4c2",
+      "after": "4c00f50bd294595b09ab95695e88678eeff8be37a887ddf899a9251f81d98e25"
+    },
+    "core.js": {
+      "before": "d34649e70cb404c052cb82bcf47a1d53a241e489e5cf6fda52055d79ae34b4a1",
+      "after": "f9ddf11bda25427d9a302aa61ee00ff1a51a618151446f0c4a13d8490ae96ceb"
+    },
+    "docs/SARING_PROJECT_STATE.md": {
+      "before": "387c316d2c243c0f9d1f9c8055271ffe75e3f7f53076c5c489746b9a373f268d",
+      "after": "352b3bc1629dafba9b146ffe334e6b2f264274cbef03fd4828adf66e033da5f7"
+    }
+  },
+  "new": {
+    "docs/browser_fixture_alpha18.py": "3a407cb697ab54fc2d56bf8e2ad432d528900cedbd340d0d362e21c88a378f45",
+    "tests/dayak.test.js": "b442ac9d38f2dc792f8c877566eda3d08742d655746314192efcf6f264623858",
+    "assets/datasets/dayak-recipes.json": "0245042ec72399a84c8a161e31c6e5353655bfd6ece15cb8ac6a74f28e5e71d6",
+    "assets/datasets/dayak-foods.json": "c48d27bc4fbeaf65efaa66b28bcb27506bd3b79e3ab0c18be2f81cbea3679ffa",
+    "docs/TEST_OUTPUT_ALPHA18.txt": "3edc903329fa1fda60c4b3da2dbf1ae8ed6fae5213d67c1113f63b879cf598cc",
+    "docs/SARING_PROJECT_STATE_ALPHA17.md": "387c316d2c243c0f9d1f9c8055271ffe75e3f7f53076c5c489746b9a373f268d",
+    "docs/TEST_REPORT_ALPHA17.md": "496ea0eba82b59f20b677ffe18fadc571f97e5e962581ddecaf37fbd01e83507",
+    "docs/BROWSER_FIXTURE_ALPHA18.txt": "b51bf33cdc8242758a39a8999b3c4aaa8a488ef8b4ac3803fdb8b7cf3f3e9e2f",
+    "docs/SARING_SCOPE_ALPHA18.md": "6581515691eba447ba9216c7e4da9ee60896958074274afb18d0f88b29251812",
+    "dayak-catalog.js": "1a7a77fe1d896726caab12f145d55f7805e453bfe73e4292880952a1e8bb2403"
+  },
+  "removed": []
+}

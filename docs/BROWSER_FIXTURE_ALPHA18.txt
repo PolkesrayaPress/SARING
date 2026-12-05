@@ -1,0 +1,8 @@
+B18-01 local replacement photo PASS
+B18-02 local catalogue and general filter PASS
+B18-03 recipe source, quantity, blank sodium and preservation guards PASS
+B18-04 layout PASS 1440 light
+B18-04 layout PASS 1440 dark
+B18-04 layout PASS 390 light
+B18-04 layout PASS 390 dark
+PAGE ERRORS []
