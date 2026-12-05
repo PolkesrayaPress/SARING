@@ -1,0 +1,1 @@
+CNF raw archive Nutrient_Amount.csv, nutrient 307 (mg), Decimal equality: 5993 rows checked, 0 mismatches.

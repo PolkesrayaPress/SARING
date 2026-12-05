@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';
+const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
+test('FONT01 Montserrat family, variable weights and swap stylesheet',()=>{const h=read('index.html'),c=read('style.css');assert.match(h,/fonts\.googleapis\.com\/css2\?family=Montserrat:wght@400\.\.800&amp;display=swap/);assert.match(c,/body\{[^}]*font:15px\/1\.6 'Montserrat',system-ui/);assert.match(h,/referrerpolicy="no-referrer"/);});
+test('FONT02 shared form inheritance and no font override by light theme',()=>{const c=read('style.css');assert.match(c,/button,input,textarea,select,input::file-selector-button\{font:inherit\}/);const light=c.match(/html\[data-theme=light\]\{[^}]+\}/)[0];assert.doesNotMatch(light,/font:/);assert.ok(c.includes("'Segoe UI',sans-serif"));});

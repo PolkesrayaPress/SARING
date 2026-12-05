@@ -1,0 +1,316 @@
+TAP version 13
+# Subtest: A01 label preserves basis, composition and requires confirmation
+ok 1 - A01 label preserves basis, composition and requires confirmation
+  ---
+  duration_ms: 2.934537
+  type: 'test'
+  ...
+# Subtest: A02 unread sodium remains null, salt not converted
+ok 2 - A02 unread sodium remains null, salt not converted
+  ---
+  duration_ms: 0.571255
+  type: 'test'
+  ...
+# Subtest: A03 reject package basis
+ok 3 - A03 reject package basis
+  ---
+  duration_ms: 0.579394
+  type: 'test'
+  ...
+# Subtest: A04 reject conflicting read status
+ok 4 - A04 reject conflicting read status
+  ---
+  duration_ms: 0.225096
+  type: 'test'
+  ...
+# Subtest: A05 reject missing basis or unknown basis
+ok 5 - A05 reject missing basis or unknown basis
+  ---
+  duration_ms: 0.151046
+  type: 'test'
+  ...
+# Subtest: A06 drink and condiment mode
+ok 6 - A06 drink and condiment mode
+  ---
+  duration_ms: 0.272615
+  type: 'test'
+  ...
+# Subtest: A07 reject malformed numeric value
+ok 7 - A07 reject malformed numeric value
+  ---
+  duration_ms: 0.752929
+  type: 'test'
+  ...
+# Subtest: A08 explicit zero preserved
+ok 8 - A08 explicit zero preserved
+  ---
+  duration_ms: 0.364174
+  type: 'test'
+  ...
+# Subtest: C01 auto load nine packaged files without storage/import
+ok 9 - C01 auto load nine packaged files without storage/import
+  ---
+  duration_ms: 64.210286
+  type: 'test'
+  ...
+# Subtest: C02 source counts and null values
+ok 10 - C02 source counts and null values
+  ---
+  duration_ms: 45.421054
+  type: 'test'
+  ...
+# Subtest: C03 missing shard atomic fallback
+ok 11 - C03 missing shard atomic fallback
+  ---
+  duration_ms: 53.014342
+  type: 'test'
+  ...
+# Subtest: C04 invalid count and repeated IDs rejected
+ok 12 - C04 invalid count and repeated IDs rejected
+  ---
+  duration_ms: 114.427929
+  type: 'test'
+  ...
+# Subtest: C05 base failure does not claim loaded
+ok 13 - C05 base failure does not claim loaded
+  ---
+  duration_ms: 0.852647
+  type: 'test'
+  ...
+# Subtest: C06 old backup with duplicate IDs retained and builtin wins
+ok 14 - C06 old backup with duplicate IDs retained and builtin wins
+  ---
+  duration_ms: 10.013902
+  type: 'test'
+  ...
+# Subtest: C07 capacity with 20000 unique local records
+ok 15 - C07 capacity with 20000 unique local records
+  ---
+  duration_ms: 50.4122
+  type: 'test'
+  ...
+# Subtest: C08 assets hashes and cache manifest match
+ok 16 - C08 assets hashes and cache manifest match
+  ---
+  duration_ms: 5.288262
+  type: 'test'
+  ...
+# Subtest: T01 label 380 x 2
+ok 17 - T01 label 380 x 2
+  ---
+  duration_ms: 1.009873
+  type: 'test'
+  ...
+# Subtest: T02 unknown null, not zero
+ok 18 - T02 unknown null, not zero
+  ---
+  duration_ms: 0.87041
+  type: 'test'
+  ...
+# Subtest: T03 pure salt and MSG
+ok 19 - T03 pure salt and MSG
+  ---
+  duration_ms: 0.175319
+  type: 'test'
+  ...
+# Subtest: T04 basis mismatch, invalid numeric
+ok 20 - T04 basis mismatch, invalid numeric
+  ---
+  duration_ms: 0.353872
+  type: 'test'
+  ...
+# Subtest: T05 reformulation example and zero amount
+ok 21 - T05 reformulation example and zero amount
+  ---
+  duration_ms: 0.346455
+  type: 'test'
+  ...
+# Subtest: T06 incomplete recipe blocks total
+ok 22 - T06 incomplete recipe blocks total
+  ---
+  duration_ms: 0.117292
+  type: 'test'
+  ...
+# Subtest: T07 ingredient presence only
+ok 23 - T07 ingredient presence only
+  ---
+  duration_ms: 17.240083
+  type: 'test'
+  ...
+# Subtest: T08 OCR text parser ambiguity
+ok 24 - T08 OCR text parser ambiguity
+  ---
+  duration_ms: 0.633091
+  type: 'test'
+  ...
+# Subtest: T09 AI modes no guessed plate sodium
+ok 25 - T09 AI modes no guessed plate sodium
+  ---
+  duration_ms: 0.439001
+  type: 'test'
+  ...
+# Subtest: T10 AI invalid and null
+ok 26 - T10 AI invalid and null
+  ---
+  duration_ms: 1.234604
+  type: 'test'
+  ...
+# Subtest: T11 seed validated, source present, duplicates rejected
+ok 27 - T11 seed validated, source present, duplicates rejected
+  ---
+  duration_ms: 0.880699
+  type: 'test'
+  ...
+# Subtest: T12 projection
+ok 28 - T12 projection
+  ---
+  duration_ms: 0.156334
+  type: 'test'
+  ...
+# Subtest: T13 backup validate
+ok 29 - T13 backup validate
+  ---
+  duration_ms: 0.177111
+  type: 'test'
+  ...
+# Subtest: T14 CSV quotes and missing values
+ok 30 - T14 CSV quotes and missing values
+  ---
+  duration_ms: 0.635491
+  type: 'test'
+  ...
+# Subtest: T15 salt equivalent, gram sodium and decimal
+ok 31 - T15 salt equivalent, gram sodium and decimal
+  ---
+  duration_ms: 0.224594
+  type: 'test'
+  ...
+# Subtest: T16 reject malformed CSV/missing field/duplicate
+ok 32 - T16 reject malformed CSV/missing field/duplicate
+  ---
+  duration_ms: 0.18403
+  type: 'test'
+  ...
+# Subtest: I01 all Indonesia source filters and null counts
+ok 33 - I01 all Indonesia source filters and null counts
+  ---
+  duration_ms: 37.616294
+  type: 'test'
+  ...
+# Subtest: I02 every candidate guarded, including older ID prefixes
+ok 34 - I02 every candidate guarded, including older ID prefixes
+  ---
+  duration_ms: 3.943591
+  type: 'test'
+  ...
+# Subtest: I03 Indonesia source IDs distinct and search by name/code
+ok 35 - I03 Indonesia source IDs distinct and search by name/code
+  ---
+  duration_ms: 36.305721
+  type: 'test'
+  ...
+# Subtest: I04 old local imports preserved and never duplicate or override built-in review records
+ok 36 - I04 old local imports preserved and never duplicate or override built-in review records
+  ---
+  duration_ms: 10.141173
+  type: 'test'
+  ...
+# Subtest: I05 source warnings and filters in both views, no automatic fill
+ok 37 - I05 source warnings and filters in both views, no automatic fill
+  ---
+  duration_ms: 0.850769
+  type: 'test'
+  ...
+# Subtest: F01 exact rank, token search and source
+ok 38 - F01 exact rank, token search and source
+  ---
+  duration_ms: 3.900826
+  type: 'test'
+  ...
+# Subtest: F02 same name across sources remains separate
+ok 39 - F02 same name across sources remains separate
+  ---
+  duration_ms: 18.373507
+  type: 'test'
+  ...
+# Subtest: F03 edible portion and BDD once
+ok 40 - F03 edible portion and BDD once
+  ---
+  duration_ms: 0.873823
+  type: 'test'
+  ...
+# Subtest: F04 complete ingredient subtotal and known total
+ok 41 - F04 complete ingredient subtotal and known total
+  ---
+  duration_ms: 1.495328
+  type: 'test'
+  ...
+# Subtest: F05 unknown and unconfirmed completeness
+ok 42 - F05 unknown and unconfirmed completeness
+  ---
+  duration_ms: 0.796993
+  type: 'test'
+  ...
+# Subtest: F06 prevent aggregate plus component in whole mode
+ok 43 - F06 prevent aggregate plus component in whole mode
+  ---
+  duration_ms: 0.346293
+  type: 'test'
+  ...
+# Subtest: F07 block candidate review values
+ok 44 - F07 block candidate review values
+  ---
+  duration_ms: 1.285839
+  type: 'test'
+  ...
+# Subtest: F08 user confirmations required
+ok 45 - F08 user confirmations required
+  ---
+  duration_ms: 0.401973
+  type: 'test'
+  ...
+# Subtest: F09 portion references and basis mismatch
+ok 46 - F09 portion references and basis mismatch
+  ---
+  duration_ms: 2.354607
+  type: 'test'
+  ...
+# Subtest: F10 6458 real data search with bounded results
+ok 47 - F10 6458 real data search with bounded results
+  ---
+  duration_ms: 146.147574
+  type: 'test'
+  ...
+# Subtest: UI01 exact footer credits and all module links
+ok 48 - UI01 exact footer credits and all module links
+  ---
+  duration_ms: 1.138414
+  type: 'test'
+  ...
+# Subtest: UI02 palette and defaults, version consistency
+ok 49 - UI02 palette and defaults, version consistency
+  ---
+  duration_ms: 0.54091
+  type: 'test'
+  ...
+# Subtest: UI03 question count and FAQ retained (source check)
+ok 50 - UI03 question count and FAQ retained (source check)
+  ---
+  duration_ms: 0.446098
+  type: 'test'
+  ...
+# Subtest: UI04 selected text contrast pairs >=4.5:1
+ok 51 - UI04 selected text contrast pairs >=4.5:1
+  ---
+  duration_ms: 1.063069
+  type: 'test'
+  ...
+1..51
+# tests 51
+# suites 0
+# pass 51
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 498.923773

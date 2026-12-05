@@ -1,0 +1,262 @@
+TAP version 13
+# Subtest: A01 label preserves basis, composition and requires confirmation
+ok 1 - A01 label preserves basis, composition and requires confirmation
+  ---
+  duration_ms: 3.093193
+  type: 'test'
+  ...
+# Subtest: A02 unread sodium remains null, salt not converted
+ok 2 - A02 unread sodium remains null, salt not converted
+  ---
+  duration_ms: 0.426845
+  type: 'test'
+  ...
+# Subtest: A03 reject package basis
+ok 3 - A03 reject package basis
+  ---
+  duration_ms: 0.841376
+  type: 'test'
+  ...
+# Subtest: A04 reject conflicting read status
+ok 4 - A04 reject conflicting read status
+  ---
+  duration_ms: 0.20699
+  type: 'test'
+  ...
+# Subtest: A05 reject missing basis or unknown basis
+ok 5 - A05 reject missing basis or unknown basis
+  ---
+  duration_ms: 0.183319
+  type: 'test'
+  ...
+# Subtest: A06 drink and condiment mode
+ok 6 - A06 drink and condiment mode
+  ---
+  duration_ms: 0.255201
+  type: 'test'
+  ...
+# Subtest: A07 reject malformed numeric value
+ok 7 - A07 reject malformed numeric value
+  ---
+  duration_ms: 0.427716
+  type: 'test'
+  ...
+# Subtest: A08 explicit zero preserved
+ok 8 - A08 explicit zero preserved
+  ---
+  duration_ms: 0.181373
+  type: 'test'
+  ...
+# Subtest: C01 auto load six packaged files without storage/import
+ok 9 - C01 auto load six packaged files without storage/import
+  ---
+  duration_ms: 25.729448
+  type: 'test'
+  ...
+# Subtest: C02 source counts and null values
+ok 10 - C02 source counts and null values
+  ---
+  duration_ms: 42.748266
+  type: 'test'
+  ...
+# Subtest: C03 missing shard atomic fallback
+ok 11 - C03 missing shard atomic fallback
+  ---
+  duration_ms: 16.680673
+  type: 'test'
+  ...
+# Subtest: C04 invalid count and repeated IDs rejected
+ok 12 - C04 invalid count and repeated IDs rejected
+  ---
+  duration_ms: 33.990361
+  type: 'test'
+  ...
+# Subtest: C05 base failure does not claim loaded
+ok 13 - C05 base failure does not claim loaded
+  ---
+  duration_ms: 0.302123
+  type: 'test'
+  ...
+# Subtest: C06 old backup with duplicate IDs retained and builtin wins
+ok 14 - C06 old backup with duplicate IDs retained and builtin wins
+  ---
+  duration_ms: 3.50064
+  type: 'test'
+  ...
+# Subtest: C07 capacity with 20000 unique local records
+ok 15 - C07 capacity with 20000 unique local records
+  ---
+  duration_ms: 129.113734
+  type: 'test'
+  ...
+# Subtest: C08 assets hashes and cache manifest match
+ok 16 - C08 assets hashes and cache manifest match
+  ---
+  duration_ms: 13.86368
+  type: 'test'
+  ...
+# Subtest: T01 label 380 x 2
+ok 17 - T01 label 380 x 2
+  ---
+  duration_ms: 1.561087
+  type: 'test'
+  ...
+# Subtest: T02 unknown null, not zero
+ok 18 - T02 unknown null, not zero
+  ---
+  duration_ms: 1.028453
+  type: 'test'
+  ...
+# Subtest: T03 pure salt and MSG
+ok 19 - T03 pure salt and MSG
+  ---
+  duration_ms: 0.17846
+  type: 'test'
+  ...
+# Subtest: T04 basis mismatch, invalid numeric
+ok 20 - T04 basis mismatch, invalid numeric
+  ---
+  duration_ms: 0.480775
+  type: 'test'
+  ...
+# Subtest: T05 reformulation example and zero amount
+ok 21 - T05 reformulation example and zero amount
+  ---
+  duration_ms: 0.290228
+  type: 'test'
+  ...
+# Subtest: T06 incomplete recipe blocks total
+ok 22 - T06 incomplete recipe blocks total
+  ---
+  duration_ms: 0.107658
+  type: 'test'
+  ...
+# Subtest: T07 ingredient presence only
+ok 23 - T07 ingredient presence only
+  ---
+  duration_ms: 19.615815
+  type: 'test'
+  ...
+# Subtest: T08 OCR text parser ambiguity
+ok 24 - T08 OCR text parser ambiguity
+  ---
+  duration_ms: 0.653727
+  type: 'test'
+  ...
+# Subtest: T09 AI modes no guessed plate sodium
+ok 25 - T09 AI modes no guessed plate sodium
+  ---
+  duration_ms: 1.762609
+  type: 'test'
+  ...
+# Subtest: T10 AI invalid and null
+ok 26 - T10 AI invalid and null
+  ---
+  duration_ms: 0.507147
+  type: 'test'
+  ...
+# Subtest: T11 seed validated, source present, duplicates rejected
+ok 27 - T11 seed validated, source present, duplicates rejected
+  ---
+  duration_ms: 1.235598
+  type: 'test'
+  ...
+# Subtest: T12 projection
+ok 28 - T12 projection
+  ---
+  duration_ms: 0.229681
+  type: 'test'
+  ...
+# Subtest: T13 backup validate
+ok 29 - T13 backup validate
+  ---
+  duration_ms: 0.223156
+  type: 'test'
+  ...
+# Subtest: T14 CSV quotes and missing values
+ok 30 - T14 CSV quotes and missing values
+  ---
+  duration_ms: 0.763084
+  type: 'test'
+  ...
+# Subtest: T15 salt equivalent, gram sodium and decimal
+ok 31 - T15 salt equivalent, gram sodium and decimal
+  ---
+  duration_ms: 0.309212
+  type: 'test'
+  ...
+# Subtest: T16 reject malformed CSV/missing field/duplicate
+ok 32 - T16 reject malformed CSV/missing field/duplicate
+  ---
+  duration_ms: 0.454565
+  type: 'test'
+  ...
+# Subtest: F01 exact rank, token search and source
+ok 33 - F01 exact rank, token search and source
+  ---
+  duration_ms: 2.568626
+  type: 'test'
+  ...
+# Subtest: F02 same name across sources remains separate
+ok 34 - F02 same name across sources remains separate
+  ---
+  duration_ms: 8.264112
+  type: 'test'
+  ...
+# Subtest: F03 edible portion and BDD once
+ok 35 - F03 edible portion and BDD once
+  ---
+  duration_ms: 0.476621
+  type: 'test'
+  ...
+# Subtest: F04 complete ingredient subtotal and known total
+ok 36 - F04 complete ingredient subtotal and known total
+  ---
+  duration_ms: 0.861895
+  type: 'test'
+  ...
+# Subtest: F05 unknown and unconfirmed completeness
+ok 37 - F05 unknown and unconfirmed completeness
+  ---
+  duration_ms: 0.235816
+  type: 'test'
+  ...
+# Subtest: F06 prevent aggregate plus component in whole mode
+ok 38 - F06 prevent aggregate plus component in whole mode
+  ---
+  duration_ms: 0.248181
+  type: 'test'
+  ...
+# Subtest: F07 block candidate review values
+ok 39 - F07 block candidate review values
+  ---
+  duration_ms: 0.39113
+  type: 'test'
+  ...
+# Subtest: F08 user confirmations required
+ok 40 - F08 user confirmations required
+  ---
+  duration_ms: 0.258485
+  type: 'test'
+  ...
+# Subtest: F09 portion references and basis mismatch
+ok 41 - F09 portion references and basis mismatch
+  ---
+  duration_ms: 2.659533
+  type: 'test'
+  ...
+# Subtest: F10 6458 real data search with bounded results
+ok 42 - F10 6458 real data search with bounded results
+  ---
+  duration_ms: 84.719073
+  type: 'test'
+  ...
+1..42
+# tests 42
+# suites 0
+# pass 42
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 420.326797

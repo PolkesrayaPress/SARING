@@ -1,0 +1,20 @@
+Baseline alpha7; allowed patch only.
+Changed:
+CHANGELOG.md
+README.md
+core.js
+docs/DESIGN_BASELINE.md
+docs/PANDUAN.md
+docs/PROJECT_STATE.md
+docs/TEST_REPORT.md
+index.html
+package.json
+style.css
+sw.js
+tests/catalog.test.js
+tests/ui-static.test.js
+docs/DIFF_REPORT.txt
+Added:
+docs/TEST_OUTPUT_ALPHA8.txt
+tests/typography.test.js
+All other original files unchanged. 9,810 unique food records.
