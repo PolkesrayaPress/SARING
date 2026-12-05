@@ -1,0 +1,5945 @@
+{
+  "method": "Chromium computed CSS, isolated synthetic component fixture, gradient stop endpoints and ancestor alpha compositing; excludes images/pseudo overlays/interaction states/real application runtime",
+  "records": [
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".topbar .brand strong",
+      "text": "SARING",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.546,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".topbar .brand small",
+      "text": "Bijak garam",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 5.918,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".badge",
+      "text": "Gratis",
+      "foreground": "rgb(91, 105, 112)",
+      "min_ratio": 4.946,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": "#theme",
+      "text": "Mode terang",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".sidebar .eyebrow",
+      "text": "PILIH KEGIATAN",
+      "foreground": "rgb(135, 79, 65)",
+      "min_ratio": 5.553,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".sidebar h2",
+      "text": "Mau melakukan apa?",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.395,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".sidebar__intro p:not(.eyebrow)",
+      "text": "Pilih menu",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 5.813,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": "#nav [aria-current] .nav-label",
+      "text": "Beranda",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.054,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": "#nav [aria-current] .nav-icon",
+      "text": "H",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": "#nav [aria-current] .nav-arrow",
+      "text": "\u203a",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.054,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": "#nav [data-route=vision] .nav-label",
+      "text": "Periksa foto",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.546,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": "#nav [data-route=vision] .nav-icon",
+      "text": "V",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 5.863,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": "#nav [data-route=vision] .nav-arrow",
+      "text": "\u203a",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.546,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".hero .label",
+      "text": "Kenali makanan Anda",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 8.283,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".hero h1",
+      "text": "Saring sebelum memilih.Lebih bijak mengonsumsi garam.",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.995,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".hero h1 span",
+      "text": "Lebih bijak mengonsumsi garam.",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.203,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".hero .lead",
+      "text": "Periksa makanan sebelum membeli.",
+      "foreground": "rgb(231, 237, 237)",
+      "min_ratio": 6.226,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".hero .button:not(.secondary)",
+      "text": "Periksa foto",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.283,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".hero .button.secondary",
+      "text": "Cari makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".hero .metric-card h3",
+      "text": "Natrium hari ini",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.486,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".hero .metric-card h3",
+      "text": "Daftar pangan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.486,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".hero .metric-card strong",
+      "text": "0 mg",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.638,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".hero .metric-card strong",
+      "text": "9.810",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.638,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".hero .metric-card .sub",
+      "text": "Catatan belum lengkap",
+      "foreground": "rgb(231, 237, 237)",
+      "min_ratio": 6.663,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".hero .metric-card .sub",
+      "text": "Siap dicari",
+      "foreground": "rgb(231, 237, 237)",
+      "min_ratio": 6.663,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".kicker",
+      "text": "Mulai dari sini",
+      "foreground": "rgb(135, 79, 65)",
+      "min_ratio": 5.479,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".info-card .step-number",
+      "text": "01",
+      "foreground": "rgb(135, 79, 65)",
+      "min_ratio": 5.605,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".info-card .step-number",
+      "text": "02",
+      "foreground": "rgb(135, 79, 65)",
+      "min_ratio": 5.056,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".info-card .step-number",
+      "text": "03",
+      "foreground": "rgb(135, 79, 65)",
+      "min_ratio": 5.392,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".info-card h3",
+      "text": "Periksa",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.473,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".info-card h3",
+      "text": "Sesuaikan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.644,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".info-card h3",
+      "text": "Pilih",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.151,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".info-card p",
+      "text": "Baca label",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 5.868,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".info-card p",
+      "text": "Masukkan jumlah",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 5.294,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".info-card p",
+      "text": "Bandingkan",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 5.645,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".module strong",
+      "text": "Periksa foto",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.644,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".module strong",
+      "text": "Natrium tersembunyi",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.151,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".module strong",
+      "text": "Hitung natrium",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.473,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".module span:not(.module-icon)",
+      "text": "Baca label",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 5.294,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".module span:not(.module-icon)",
+      "text": "Kenali bahan",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 5.645,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".module span:not(.module-icon)",
+      "text": "Sesuaikan porsi",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 5.868,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".module-icon",
+      "text": "V",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".module-icon",
+      "text": "H",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".module-icon",
+      "text": "C",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".card.page-hero .label",
+      "text": "Informasi",
+      "foreground": "rgb(135, 79, 65)",
+      "min_ratio": 5.2,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".card.page-hero h2",
+      "text": "Hitung natrium",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.778,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".card.page-hero .muted",
+      "text": "Periksa satuan",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 6.079,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".context-help",
+      "text": "Buka panduan",
+      "foreground": "rgb(135, 79, 65)",
+      "min_ratio": 5.806,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": "label",
+      "text": "Nama makanan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.778,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": "label",
+      "text": "Foto",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.778,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": "label",
+      "text": "SatuanGram",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.778,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": "label",
+      "text": "Komposisi",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.778,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": "#food",
+      "text": "",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 9.702,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": "#food::placeholder",
+      "text": "",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 6.718,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": "#photo",
+      "text": "",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 9.702,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": "#photo::file-selector-button",
+      "text": "",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": "select",
+      "text": "Gram",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 9.702,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": "textarea::placeholder",
+      "text": "",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 6.718,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".card.page-hero button:not(.secondary)",
+      "text": "Hitung",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".card.page-hero button.secondary",
+      "text": "Contoh",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.778,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".result",
+      "text": "Hasil 250 mg",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.377,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".callout",
+      "text": "Perhatikan angka Panduan",
+      "foreground": "rgb(113, 61, 50)",
+      "min_ratio": 7.021,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".callout",
+      "text": "Perhatikan label",
+      "foreground": "rgb(113, 61, 50)",
+      "min_ratio": 7.021,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".callout a",
+      "text": "Panduan",
+      "foreground": "rgb(113, 61, 50)",
+      "min_ratio": 7.021,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".notice",
+      "text": "Data belum lengkap",
+      "foreground": "rgb(113, 61, 50)",
+      "min_ratio": 7.021,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".tag",
+      "text": "Referensi",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.377,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": "th",
+      "text": "Natrium",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.413,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": "td",
+      "text": "250 mgSumber data",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 9.415,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": "td small",
+      "text": "Sumber data",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 6.52,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".advanced summary",
+      "text": "Bantuan opsional",
+      "foreground": "rgb(135, 79, 65)",
+      "min_ratio": 6.421,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".guide-intro .label",
+      "text": "Mulai dengan mudah",
+      "foreground": "rgb(135, 79, 65)",
+      "min_ratio": 5.2,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".guide-intro h2",
+      "text": "Panduan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.862,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".guide-intro p",
+      "text": "Pilih kegiatan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.862,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".guide-intro .button",
+      "text": "Periksa makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".guide-intro .button",
+      "text": "Cari makanan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.778,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".guide-sections summary",
+      "text": "Hitung natrium",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.644,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".guide-sections summary",
+      "text": "Periksa foto",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.151,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".guide-steps li",
+      "text": "Pilih makanan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 9.415,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".guide-example p",
+      "text": "250 mg",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.377,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".faq-sections summary",
+      "text": "Apa itu natrium?",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.644,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".faq-sections summary",
+      "text": "Cara menggunakan?",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.151,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".faq-sections details p",
+      "text": "Mineral dalam makanan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 9.415,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".footer-identity .brand strong",
+      "text": "SARING",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.294,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".footer-identity .brand small",
+      "text": "Bijak garam",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.797,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".developer-credit",
+      "text": "Dikembangkan oleh:Tim SARING",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.797,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".developer-credit b",
+      "text": "Dikembangkan oleh:",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.467,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".footer-grid h2",
+      "text": "Menu SARING",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.467,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".footer-links a",
+      "text": "Panduan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".footer-meta",
+      "text": "Versi uji coba",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.797,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".photo-tile h3",
+      "text": "Periksa makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".photo-tile h3",
+      "text": "Periksa makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".photo-tile h3",
+      "text": "Periksa makanan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.862,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".photo-tile h3",
+      "text": "Periksa makanan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.644,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".photo-tile p",
+      "text": "Foto atau baca label pangan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".photo-tile p",
+      "text": "Foto atau baca label pangan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".photo-tile p",
+      "text": "Foto atau baca label pangan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.862,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".photo-tile p",
+      "text": "Foto atau baca label pangan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.644,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".photo-tile small",
+      "text": "Fotografer \u00b7 Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".photo-tile small",
+      "text": "Fotografer \u00b7 Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".photo-tile small",
+      "text": "Fotografer \u00b7 Lisensi",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.862,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".photo-tile small",
+      "text": "Fotografer \u00b7 Lisensi",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.644,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".photo-tile small a",
+      "text": "Fotografer",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".photo-tile small a",
+      "text": "Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".photo-tile small a",
+      "text": "Fotografer",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".photo-tile small a",
+      "text": "Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".photo-tile small a",
+      "text": "Fotografer",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.862,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".photo-tile small a",
+      "text": "Lisensi",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.862,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".photo-tile small a",
+      "text": "Fotografer",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.644,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".photo-tile small a",
+      "text": "Lisensi",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.644,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".photo-frame span",
+      "text": "Foto kegiatan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.422,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".photo-frame span",
+      "text": "Foto kegiatan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 5.133,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".photo-frame span",
+      "text": "Foto kegiatan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.01,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "selector": ".photo-frame span",
+      "text": "Foto kegiatan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.806,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".topbar .brand strong",
+      "text": "SARING",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.546,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".topbar .brand small",
+      "text": "Bijak garam",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 5.918,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".badge",
+      "text": "Gratis",
+      "foreground": "rgb(91, 105, 112)",
+      "min_ratio": 4.946,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": "#theme",
+      "text": "Mode terang",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".sidebar .eyebrow",
+      "text": "PILIH KEGIATAN",
+      "foreground": "rgb(135, 79, 65)",
+      "min_ratio": 5.553,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": "#nav [aria-current] .nav-label",
+      "text": "Beranda",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.054,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": "#nav [aria-current] .nav-icon",
+      "text": "H",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": "#nav [data-route=vision] .nav-label",
+      "text": "Periksa foto",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.546,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": "#nav [data-route=vision] .nav-icon",
+      "text": "V",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 5.863,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".hero .label",
+      "text": "Kenali makanan Anda",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 8.283,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".hero h1",
+      "text": "Saring sebelum memilih.Lebih bijak mengonsumsi garam.",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.995,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".hero h1 span",
+      "text": "Lebih bijak mengonsumsi garam.",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.203,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".hero .lead",
+      "text": "Periksa makanan sebelum membeli.",
+      "foreground": "rgb(231, 237, 237)",
+      "min_ratio": 6.226,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".hero .button:not(.secondary)",
+      "text": "Periksa foto",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.283,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".hero .button.secondary",
+      "text": "Cari makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".hero .metric-card h3",
+      "text": "Natrium hari ini",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.486,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".hero .metric-card h3",
+      "text": "Daftar pangan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.486,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".hero .metric-card strong",
+      "text": "0 mg",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.638,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".hero .metric-card strong",
+      "text": "9.810",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.638,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".hero .metric-card .sub",
+      "text": "Catatan belum lengkap",
+      "foreground": "rgb(231, 237, 237)",
+      "min_ratio": 6.663,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".hero .metric-card .sub",
+      "text": "Siap dicari",
+      "foreground": "rgb(231, 237, 237)",
+      "min_ratio": 6.663,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".kicker",
+      "text": "Mulai dari sini",
+      "foreground": "rgb(135, 79, 65)",
+      "min_ratio": 5.479,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".info-card .step-number",
+      "text": "01",
+      "foreground": "rgb(135, 79, 65)",
+      "min_ratio": 5.605,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".info-card .step-number",
+      "text": "02",
+      "foreground": "rgb(135, 79, 65)",
+      "min_ratio": 5.056,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".info-card .step-number",
+      "text": "03",
+      "foreground": "rgb(135, 79, 65)",
+      "min_ratio": 5.392,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".info-card h3",
+      "text": "Periksa",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.473,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".info-card h3",
+      "text": "Sesuaikan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.644,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".info-card h3",
+      "text": "Pilih",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.151,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".info-card p",
+      "text": "Baca label",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 5.868,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".info-card p",
+      "text": "Masukkan jumlah",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 5.294,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".info-card p",
+      "text": "Bandingkan",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 5.645,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".module strong",
+      "text": "Periksa foto",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.644,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".module strong",
+      "text": "Natrium tersembunyi",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.151,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".module strong",
+      "text": "Hitung natrium",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.473,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".module span:not(.module-icon)",
+      "text": "Baca label",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 5.294,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".module span:not(.module-icon)",
+      "text": "Kenali bahan",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 5.645,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".module span:not(.module-icon)",
+      "text": "Sesuaikan porsi",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 5.868,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".module-icon",
+      "text": "V",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".module-icon",
+      "text": "H",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".module-icon",
+      "text": "C",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".card.page-hero .label",
+      "text": "Informasi",
+      "foreground": "rgb(135, 79, 65)",
+      "min_ratio": 5.2,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".card.page-hero h2",
+      "text": "Hitung natrium",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.778,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".card.page-hero .muted",
+      "text": "Periksa satuan",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 6.079,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".context-help",
+      "text": "Buka panduan",
+      "foreground": "rgb(135, 79, 65)",
+      "min_ratio": 5.806,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": "label",
+      "text": "Nama makanan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.778,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": "label",
+      "text": "Foto",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.778,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": "label",
+      "text": "SatuanGram",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.778,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": "label",
+      "text": "Komposisi",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.778,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": "#food",
+      "text": "",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 9.702,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": "#food::placeholder",
+      "text": "",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 6.718,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": "#photo",
+      "text": "",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 9.702,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": "#photo::file-selector-button",
+      "text": "",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": "select",
+      "text": "Gram",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 9.702,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": "textarea::placeholder",
+      "text": "",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 6.718,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".card.page-hero button:not(.secondary)",
+      "text": "Hitung",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".card.page-hero button.secondary",
+      "text": "Contoh",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.778,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".result",
+      "text": "Hasil 250 mg",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.377,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".callout",
+      "text": "Perhatikan angka Panduan",
+      "foreground": "rgb(113, 61, 50)",
+      "min_ratio": 7.021,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".callout",
+      "text": "Perhatikan label",
+      "foreground": "rgb(113, 61, 50)",
+      "min_ratio": 7.021,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".callout a",
+      "text": "Panduan",
+      "foreground": "rgb(113, 61, 50)",
+      "min_ratio": 7.021,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".notice",
+      "text": "Data belum lengkap",
+      "foreground": "rgb(113, 61, 50)",
+      "min_ratio": 7.021,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".tag",
+      "text": "Referensi",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.377,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": "th",
+      "text": "Natrium",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.413,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": "td",
+      "text": "250 mgSumber data",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 9.415,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": "td small",
+      "text": "Sumber data",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 6.52,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".advanced summary",
+      "text": "Bantuan opsional",
+      "foreground": "rgb(135, 79, 65)",
+      "min_ratio": 6.421,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".guide-intro .label",
+      "text": "Mulai dengan mudah",
+      "foreground": "rgb(135, 79, 65)",
+      "min_ratio": 5.2,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".guide-intro h2",
+      "text": "Panduan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.862,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".guide-intro p",
+      "text": "Pilih kegiatan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.862,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".guide-intro .button",
+      "text": "Periksa makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".guide-intro .button",
+      "text": "Cari makanan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.778,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".guide-sections summary",
+      "text": "Hitung natrium",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.644,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".guide-sections summary",
+      "text": "Periksa foto",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.151,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".guide-steps li",
+      "text": "Pilih makanan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 9.415,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".guide-example p",
+      "text": "250 mg",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.377,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".faq-sections summary",
+      "text": "Apa itu natrium?",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.644,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".faq-sections summary",
+      "text": "Cara menggunakan?",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.151,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".faq-sections details p",
+      "text": "Mineral dalam makanan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 9.415,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".footer-identity .brand strong",
+      "text": "SARING",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.294,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".footer-identity .brand small",
+      "text": "Bijak garam",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.797,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".developer-credit",
+      "text": "Dikembangkan oleh:Tim SARING",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.797,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".developer-credit b",
+      "text": "Dikembangkan oleh:",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.467,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".footer-grid h2",
+      "text": "Menu SARING",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.467,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".footer-links a",
+      "text": "Panduan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".footer-meta",
+      "text": "Versi uji coba",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.797,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".photo-tile h3",
+      "text": "Periksa makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".photo-tile h3",
+      "text": "Periksa makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".photo-tile h3",
+      "text": "Periksa makanan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.862,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".photo-tile h3",
+      "text": "Periksa makanan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.644,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".photo-tile p",
+      "text": "Foto atau baca label pangan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".photo-tile p",
+      "text": "Foto atau baca label pangan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".photo-tile p",
+      "text": "Foto atau baca label pangan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.862,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".photo-tile p",
+      "text": "Foto atau baca label pangan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.644,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".photo-tile small",
+      "text": "Fotografer \u00b7 Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".photo-tile small",
+      "text": "Fotografer \u00b7 Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".photo-tile small",
+      "text": "Fotografer \u00b7 Lisensi",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.862,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".photo-tile small",
+      "text": "Fotografer \u00b7 Lisensi",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.644,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".photo-tile small a",
+      "text": "Fotografer",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".photo-tile small a",
+      "text": "Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".photo-tile small a",
+      "text": "Fotografer",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".photo-tile small a",
+      "text": "Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".photo-tile small a",
+      "text": "Fotografer",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.862,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".photo-tile small a",
+      "text": "Lisensi",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.862,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".photo-tile small a",
+      "text": "Fotografer",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.644,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".photo-tile small a",
+      "text": "Lisensi",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.644,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".photo-frame span",
+      "text": "Foto kegiatan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.422,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".photo-frame span",
+      "text": "Foto kegiatan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 5.133,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".photo-frame span",
+      "text": "Foto kegiatan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.01,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "selector": ".photo-frame span",
+      "text": "Foto kegiatan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.806,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".topbar .brand strong",
+      "text": "SARING",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.546,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".topbar .brand small",
+      "text": "Bijak garam",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 5.918,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": "#theme",
+      "text": "Mode terang",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".sidebar .eyebrow",
+      "text": "PILIH KEGIATAN",
+      "foreground": "rgb(135, 79, 65)",
+      "min_ratio": 5.553,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": "#nav [aria-current] .nav-label",
+      "text": "Beranda",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.054,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": "#nav [aria-current] .nav-icon",
+      "text": "H",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": "#nav [data-route=vision] .nav-label",
+      "text": "Periksa foto",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.546,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": "#nav [data-route=vision] .nav-icon",
+      "text": "V",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 5.863,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".hero .label",
+      "text": "Kenali makanan Anda",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 8.283,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".hero h1",
+      "text": "Saring sebelum memilih.Lebih bijak mengonsumsi garam.",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.995,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".hero h1 span",
+      "text": "Lebih bijak mengonsumsi garam.",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.203,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".hero .lead",
+      "text": "Periksa makanan sebelum membeli.",
+      "foreground": "rgb(231, 237, 237)",
+      "min_ratio": 6.226,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".hero .button:not(.secondary)",
+      "text": "Periksa foto",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.283,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".hero .button.secondary",
+      "text": "Cari makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".hero .metric-card h3",
+      "text": "Natrium hari ini",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.486,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".hero .metric-card h3",
+      "text": "Daftar pangan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.486,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".hero .metric-card strong",
+      "text": "0 mg",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.638,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".hero .metric-card strong",
+      "text": "9.810",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.638,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".hero .metric-card .sub",
+      "text": "Catatan belum lengkap",
+      "foreground": "rgb(231, 237, 237)",
+      "min_ratio": 6.663,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".hero .metric-card .sub",
+      "text": "Siap dicari",
+      "foreground": "rgb(231, 237, 237)",
+      "min_ratio": 6.663,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".kicker",
+      "text": "Mulai dari sini",
+      "foreground": "rgb(135, 79, 65)",
+      "min_ratio": 5.479,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".info-card .step-number",
+      "text": "01",
+      "foreground": "rgb(135, 79, 65)",
+      "min_ratio": 5.605,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".info-card .step-number",
+      "text": "02",
+      "foreground": "rgb(135, 79, 65)",
+      "min_ratio": 5.056,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".info-card .step-number",
+      "text": "03",
+      "foreground": "rgb(135, 79, 65)",
+      "min_ratio": 5.392,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".info-card h3",
+      "text": "Periksa",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.473,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".info-card h3",
+      "text": "Sesuaikan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.644,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".info-card h3",
+      "text": "Pilih",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.151,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".info-card p",
+      "text": "Baca label",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 5.868,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".info-card p",
+      "text": "Masukkan jumlah",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 5.294,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".info-card p",
+      "text": "Bandingkan",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 5.645,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".module strong",
+      "text": "Periksa foto",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.644,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".module strong",
+      "text": "Natrium tersembunyi",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.151,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".module strong",
+      "text": "Hitung natrium",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.473,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".module span:not(.module-icon)",
+      "text": "Baca label",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 5.294,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".module span:not(.module-icon)",
+      "text": "Kenali bahan",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 5.645,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".module span:not(.module-icon)",
+      "text": "Sesuaikan porsi",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 5.868,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".module-icon",
+      "text": "V",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".module-icon",
+      "text": "H",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".module-icon",
+      "text": "C",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".card.page-hero .label",
+      "text": "Informasi",
+      "foreground": "rgb(135, 79, 65)",
+      "min_ratio": 5.2,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".card.page-hero h2",
+      "text": "Hitung natrium",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.778,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".card.page-hero .muted",
+      "text": "Periksa satuan",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 6.079,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".context-help",
+      "text": "Buka panduan",
+      "foreground": "rgb(135, 79, 65)",
+      "min_ratio": 5.806,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": "label",
+      "text": "Nama makanan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.778,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": "label",
+      "text": "Foto",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.778,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": "label",
+      "text": "SatuanGram",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.778,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": "label",
+      "text": "Komposisi",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.778,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": "#food",
+      "text": "",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 9.702,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": "#food::placeholder",
+      "text": "",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 6.718,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": "#photo",
+      "text": "",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 9.702,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": "#photo::file-selector-button",
+      "text": "",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": "select",
+      "text": "Gram",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 9.702,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": "textarea::placeholder",
+      "text": "",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 6.718,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".card.page-hero button:not(.secondary)",
+      "text": "Hitung",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".card.page-hero button.secondary",
+      "text": "Contoh",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.778,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".result",
+      "text": "Hasil 250 mg",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.377,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".callout",
+      "text": "Perhatikan angka Panduan",
+      "foreground": "rgb(113, 61, 50)",
+      "min_ratio": 7.021,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".callout",
+      "text": "Perhatikan label",
+      "foreground": "rgb(113, 61, 50)",
+      "min_ratio": 7.021,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".callout a",
+      "text": "Panduan",
+      "foreground": "rgb(113, 61, 50)",
+      "min_ratio": 7.021,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".notice",
+      "text": "Data belum lengkap",
+      "foreground": "rgb(113, 61, 50)",
+      "min_ratio": 7.021,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".tag",
+      "text": "Referensi",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.377,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": "th",
+      "text": "Natrium",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.413,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": "td",
+      "text": "250 mgSumber data",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 9.415,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": "td small",
+      "text": "Sumber data",
+      "foreground": "rgb(75, 94, 99)",
+      "min_ratio": 6.52,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".advanced summary",
+      "text": "Bantuan opsional",
+      "foreground": "rgb(135, 79, 65)",
+      "min_ratio": 6.421,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".guide-intro .label",
+      "text": "Mulai dengan mudah",
+      "foreground": "rgb(135, 79, 65)",
+      "min_ratio": 5.2,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".guide-intro h2",
+      "text": "Panduan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.862,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".guide-intro p",
+      "text": "Pilih kegiatan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.862,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".guide-intro .button",
+      "text": "Periksa makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".guide-intro .button",
+      "text": "Cari makanan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.778,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".guide-sections summary",
+      "text": "Hitung natrium",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.644,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".guide-sections summary",
+      "text": "Periksa foto",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.151,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".guide-steps li",
+      "text": "Pilih makanan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 9.415,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".guide-example p",
+      "text": "250 mg",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.377,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".faq-sections summary",
+      "text": "Apa itu natrium?",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.644,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".faq-sections summary",
+      "text": "Cara menggunakan?",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.151,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".faq-sections details p",
+      "text": "Mineral dalam makanan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 9.415,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".footer-identity .brand strong",
+      "text": "SARING",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.294,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".footer-identity .brand small",
+      "text": "Bijak garam",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.797,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".developer-credit",
+      "text": "Dikembangkan oleh:Tim SARING",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.797,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".developer-credit b",
+      "text": "Dikembangkan oleh:",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.467,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".footer-grid h2",
+      "text": "Menu SARING",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.467,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".footer-links a",
+      "text": "Panduan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".footer-meta",
+      "text": "Versi uji coba",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.797,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".photo-tile h3",
+      "text": "Periksa makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".photo-tile h3",
+      "text": "Periksa makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".photo-tile h3",
+      "text": "Periksa makanan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.862,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".photo-tile h3",
+      "text": "Periksa makanan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.644,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".photo-tile p",
+      "text": "Foto atau baca label pangan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".photo-tile p",
+      "text": "Foto atau baca label pangan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".photo-tile p",
+      "text": "Foto atau baca label pangan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.862,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".photo-tile p",
+      "text": "Foto atau baca label pangan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.644,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".photo-tile small",
+      "text": "Fotografer \u00b7 Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".photo-tile small",
+      "text": "Fotografer \u00b7 Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".photo-tile small",
+      "text": "Fotografer \u00b7 Lisensi",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.862,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".photo-tile small",
+      "text": "Fotografer \u00b7 Lisensi",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.644,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".photo-tile small a",
+      "text": "Fotografer",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".photo-tile small a",
+      "text": "Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".photo-tile small a",
+      "text": "Fotografer",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".photo-tile small a",
+      "text": "Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".photo-tile small a",
+      "text": "Fotografer",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.862,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".photo-tile small a",
+      "text": "Lisensi",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.862,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".photo-tile small a",
+      "text": "Fotografer",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.644,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".photo-tile small a",
+      "text": "Lisensi",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.644,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".photo-frame span",
+      "text": "Foto kegiatan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.422,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".photo-frame span",
+      "text": "Foto kegiatan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 5.133,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".photo-frame span",
+      "text": "Foto kegiatan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.01,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "selector": ".photo-frame span",
+      "text": "Foto kegiatan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 7.806,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".topbar .brand strong",
+      "text": "SARING",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.441,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".topbar .brand small",
+      "text": "Bijak garam",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 7.504,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".badge",
+      "text": "Gratis",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.814,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": "#theme",
+      "text": "Mode terang",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.283,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".sidebar .eyebrow",
+      "text": "PILIH KEGIATAN",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 8.357,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".sidebar h2",
+      "text": "Mau melakukan apa?",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.424,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".sidebar__intro p:not(.eyebrow)",
+      "text": "Pilih menu",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 7.49,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": "#nav [aria-current] .nav-label",
+      "text": "Beranda",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 8.288,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": "#nav [aria-current] .nav-icon",
+      "text": "H",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.283,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": "#nav [aria-current] .nav-arrow",
+      "text": "\u203a",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 8.288,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": "#nav [data-route=vision] .nav-label",
+      "text": "Periksa foto",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.1,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": "#nav [data-route=vision] .nav-icon",
+      "text": "V",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 4.602,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": "#nav [data-route=vision] .nav-arrow",
+      "text": "\u203a",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.1,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".hero .label",
+      "text": "Kenali makanan Anda",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 8.283,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".hero h1",
+      "text": "Saring sebelum memilih.Lebih bijak mengonsumsi garam.",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.995,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".hero h1 span",
+      "text": "Lebih bijak mengonsumsi garam.",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.203,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".hero .lead",
+      "text": "Periksa makanan sebelum membeli.",
+      "foreground": "rgb(231, 237, 237)",
+      "min_ratio": 6.226,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".hero .button:not(.secondary)",
+      "text": "Periksa foto",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.283,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".hero .button.secondary",
+      "text": "Cari makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".hero .metric-card h3",
+      "text": "Natrium hari ini",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.486,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".hero .metric-card h3",
+      "text": "Daftar pangan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.486,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".hero .metric-card strong",
+      "text": "0 mg",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.638,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".hero .metric-card strong",
+      "text": "9.810",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.638,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".hero .metric-card .sub",
+      "text": "Catatan belum lengkap",
+      "foreground": "rgb(231, 237, 237)",
+      "min_ratio": 6.663,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".hero .metric-card .sub",
+      "text": "Siap dicari",
+      "foreground": "rgb(231, 237, 237)",
+      "min_ratio": 6.663,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".kicker",
+      "text": "Mulai dari sini",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 9.873,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".info-card .step-number",
+      "text": "01",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.266,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".info-card .step-number",
+      "text": "02",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 5.676,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".info-card .step-number",
+      "text": "03",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.287,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".info-card h3",
+      "text": "Periksa",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.066,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".info-card h3",
+      "text": "Sesuaikan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.401,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".info-card h3",
+      "text": "Pilih",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.09,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".info-card p",
+      "text": "Baca label",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.616,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".info-card p",
+      "text": "Masukkan jumlah",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.088,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".info-card p",
+      "text": "Bandingkan",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.635,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".module strong",
+      "text": "Periksa foto",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.401,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".module strong",
+      "text": "Natrium tersembunyi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.09,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".module strong",
+      "text": "Hitung natrium",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.066,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".module span:not(.module-icon)",
+      "text": "Baca label",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.088,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".module span:not(.module-icon)",
+      "text": "Kenali bahan",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.635,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".module span:not(.module-icon)",
+      "text": "Sesuaikan porsi",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.616,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".module-icon",
+      "text": "V",
+      "foreground": "rgb(23, 50, 60)",
+      "min_ratio": 5.677,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".module-icon",
+      "text": "H",
+      "foreground": "rgb(23, 50, 60)",
+      "min_ratio": 5.677,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".module-icon",
+      "text": "C",
+      "foreground": "rgb(23, 50, 60)",
+      "min_ratio": 5.677,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".card.page-hero .label",
+      "text": "Informasi",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.733,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".card.page-hero h2",
+      "text": "Hitung natrium",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.385,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".card.page-hero .muted",
+      "text": "Periksa satuan",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 7.459,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".context-help",
+      "text": "Buka panduan",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 8.322,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": "label",
+      "text": "Nama makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.385,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": "label",
+      "text": "Foto",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.385,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": "label",
+      "text": "SatuanGram",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.385,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": "label",
+      "text": "Komposisi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.385,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": "#food",
+      "text": "",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 11.281,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": "#food::placeholder",
+      "text": "",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 8.966,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": "#photo",
+      "text": "",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 11.281,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": "#photo::file-selector-button",
+      "text": "",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.283,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": "select",
+      "text": "Gram",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 11.281,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": "textarea::placeholder",
+      "text": "",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 8.966,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".card.page-hero button:not(.secondary)",
+      "text": "Hitung",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.283,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".card.page-hero button.secondary",
+      "text": "Contoh",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 11.281,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".result",
+      "text": "Hasil 250 mg",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 8.928,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".callout",
+      "text": "Perhatikan angka Panduan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".callout",
+      "text": "Perhatikan label",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".callout a",
+      "text": "Panduan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".notice",
+      "text": "Data belum lengkap",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".tag",
+      "text": "Referensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 8.928,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": "th",
+      "text": "Natrium",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.504,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": "td",
+      "text": "250 mgSumber data",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": "td small",
+      "text": "Sumber data",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 7.424,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".advanced summary",
+      "text": "Bantuan opsional",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 10.003,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".guide-intro .label",
+      "text": "Mulai dengan mudah",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.203,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".guide-intro h2",
+      "text": "Panduan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.995,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".guide-intro p",
+      "text": "Pilih kegiatan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.995,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".guide-intro .button",
+      "text": "Periksa makanan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.283,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".guide-intro .button",
+      "text": "Cari makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 11.281,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".guide-sections summary",
+      "text": "Hitung natrium",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.352,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".guide-sections summary",
+      "text": "Periksa foto",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.724,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".guide-steps li",
+      "text": "Pilih makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".guide-example p",
+      "text": "250 mg",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 8.928,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".faq-sections summary",
+      "text": "Apa itu natrium?",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.352,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".faq-sections summary",
+      "text": "Cara menggunakan?",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.724,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".faq-sections details p",
+      "text": "Mineral dalam makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".footer-identity .brand strong",
+      "text": "SARING",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.294,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".footer-identity .brand small",
+      "text": "Bijak garam",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.797,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".developer-credit",
+      "text": "Dikembangkan oleh:Tim SARING",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.797,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".developer-credit b",
+      "text": "Dikembangkan oleh:",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.467,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".footer-grid h2",
+      "text": "Menu SARING",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.467,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".footer-links a",
+      "text": "Panduan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".footer-meta",
+      "text": "Versi uji coba",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.797,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".photo-tile h3",
+      "text": "Periksa makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".photo-tile h3",
+      "text": "Periksa makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".photo-tile h3",
+      "text": "Periksa makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".photo-tile h3",
+      "text": "Periksa makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".photo-tile p",
+      "text": "Foto atau baca label pangan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".photo-tile p",
+      "text": "Foto atau baca label pangan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".photo-tile p",
+      "text": "Foto atau baca label pangan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".photo-tile p",
+      "text": "Foto atau baca label pangan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".photo-tile small",
+      "text": "Fotografer \u00b7 Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".photo-tile small",
+      "text": "Fotografer \u00b7 Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".photo-tile small",
+      "text": "Fotografer \u00b7 Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".photo-tile small",
+      "text": "Fotografer \u00b7 Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".photo-tile small a",
+      "text": "Fotografer",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".photo-tile small a",
+      "text": "Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".photo-tile small a",
+      "text": "Fotografer",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".photo-tile small a",
+      "text": "Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".photo-tile small a",
+      "text": "Fotografer",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".photo-tile small a",
+      "text": "Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".photo-tile small a",
+      "text": "Fotografer",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".photo-tile small a",
+      "text": "Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".photo-frame span",
+      "text": "Foto kegiatan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.422,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".photo-frame span",
+      "text": "Foto kegiatan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 5.133,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".photo-frame span",
+      "text": "Foto kegiatan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.422,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "selector": ".photo-frame span",
+      "text": "Foto kegiatan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 5.133,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".topbar .brand strong",
+      "text": "SARING",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.441,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".topbar .brand small",
+      "text": "Bijak garam",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 7.504,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".badge",
+      "text": "Gratis",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.814,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": "#theme",
+      "text": "Mode terang",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.283,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".sidebar .eyebrow",
+      "text": "PILIH KEGIATAN",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 8.357,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": "#nav [aria-current] .nav-label",
+      "text": "Beranda",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 8.288,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": "#nav [aria-current] .nav-icon",
+      "text": "H",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.283,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": "#nav [data-route=vision] .nav-label",
+      "text": "Periksa foto",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.1,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": "#nav [data-route=vision] .nav-icon",
+      "text": "V",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 4.602,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".hero .label",
+      "text": "Kenali makanan Anda",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 8.283,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".hero h1",
+      "text": "Saring sebelum memilih.Lebih bijak mengonsumsi garam.",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.995,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".hero h1 span",
+      "text": "Lebih bijak mengonsumsi garam.",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.203,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".hero .lead",
+      "text": "Periksa makanan sebelum membeli.",
+      "foreground": "rgb(231, 237, 237)",
+      "min_ratio": 6.226,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".hero .button:not(.secondary)",
+      "text": "Periksa foto",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.283,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".hero .button.secondary",
+      "text": "Cari makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".hero .metric-card h3",
+      "text": "Natrium hari ini",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.486,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".hero .metric-card h3",
+      "text": "Daftar pangan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.486,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".hero .metric-card strong",
+      "text": "0 mg",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.638,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".hero .metric-card strong",
+      "text": "9.810",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.638,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".hero .metric-card .sub",
+      "text": "Catatan belum lengkap",
+      "foreground": "rgb(231, 237, 237)",
+      "min_ratio": 6.663,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".hero .metric-card .sub",
+      "text": "Siap dicari",
+      "foreground": "rgb(231, 237, 237)",
+      "min_ratio": 6.663,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".kicker",
+      "text": "Mulai dari sini",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 9.873,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".info-card .step-number",
+      "text": "01",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.266,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".info-card .step-number",
+      "text": "02",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 5.676,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".info-card .step-number",
+      "text": "03",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.287,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".info-card h3",
+      "text": "Periksa",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.066,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".info-card h3",
+      "text": "Sesuaikan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.401,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".info-card h3",
+      "text": "Pilih",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.09,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".info-card p",
+      "text": "Baca label",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.616,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".info-card p",
+      "text": "Masukkan jumlah",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.088,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".info-card p",
+      "text": "Bandingkan",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.635,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".module strong",
+      "text": "Periksa foto",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.401,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".module strong",
+      "text": "Natrium tersembunyi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.09,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".module strong",
+      "text": "Hitung natrium",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.066,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".module span:not(.module-icon)",
+      "text": "Baca label",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.088,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".module span:not(.module-icon)",
+      "text": "Kenali bahan",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.635,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".module span:not(.module-icon)",
+      "text": "Sesuaikan porsi",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.616,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".module-icon",
+      "text": "V",
+      "foreground": "rgb(23, 50, 60)",
+      "min_ratio": 5.677,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".module-icon",
+      "text": "H",
+      "foreground": "rgb(23, 50, 60)",
+      "min_ratio": 5.677,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".module-icon",
+      "text": "C",
+      "foreground": "rgb(23, 50, 60)",
+      "min_ratio": 5.677,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".card.page-hero .label",
+      "text": "Informasi",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.733,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".card.page-hero h2",
+      "text": "Hitung natrium",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.385,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".card.page-hero .muted",
+      "text": "Periksa satuan",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 7.459,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".context-help",
+      "text": "Buka panduan",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 8.322,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": "label",
+      "text": "Nama makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.385,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": "label",
+      "text": "Foto",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.385,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": "label",
+      "text": "SatuanGram",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.385,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": "label",
+      "text": "Komposisi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.385,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": "#food",
+      "text": "",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 11.281,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": "#food::placeholder",
+      "text": "",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 8.966,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": "#photo",
+      "text": "",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 11.281,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": "#photo::file-selector-button",
+      "text": "",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.283,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": "select",
+      "text": "Gram",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 11.281,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": "textarea::placeholder",
+      "text": "",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 8.966,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".card.page-hero button:not(.secondary)",
+      "text": "Hitung",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.283,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".card.page-hero button.secondary",
+      "text": "Contoh",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 11.281,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".result",
+      "text": "Hasil 250 mg",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 8.928,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".callout",
+      "text": "Perhatikan angka Panduan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".callout",
+      "text": "Perhatikan label",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".callout a",
+      "text": "Panduan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".notice",
+      "text": "Data belum lengkap",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".tag",
+      "text": "Referensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 8.928,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": "th",
+      "text": "Natrium",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.504,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": "td",
+      "text": "250 mgSumber data",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": "td small",
+      "text": "Sumber data",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 7.424,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".advanced summary",
+      "text": "Bantuan opsional",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 10.003,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".guide-intro .label",
+      "text": "Mulai dengan mudah",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.203,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".guide-intro h2",
+      "text": "Panduan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.995,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".guide-intro p",
+      "text": "Pilih kegiatan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.995,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".guide-intro .button",
+      "text": "Periksa makanan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.283,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".guide-intro .button",
+      "text": "Cari makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 11.281,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".guide-sections summary",
+      "text": "Hitung natrium",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.352,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".guide-sections summary",
+      "text": "Periksa foto",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.724,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".guide-steps li",
+      "text": "Pilih makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".guide-example p",
+      "text": "250 mg",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 8.928,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".faq-sections summary",
+      "text": "Apa itu natrium?",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.352,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".faq-sections summary",
+      "text": "Cara menggunakan?",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.724,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".faq-sections details p",
+      "text": "Mineral dalam makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".footer-identity .brand strong",
+      "text": "SARING",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.294,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".footer-identity .brand small",
+      "text": "Bijak garam",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.797,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".developer-credit",
+      "text": "Dikembangkan oleh:Tim SARING",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.797,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".developer-credit b",
+      "text": "Dikembangkan oleh:",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.467,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".footer-grid h2",
+      "text": "Menu SARING",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.467,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".footer-links a",
+      "text": "Panduan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".footer-meta",
+      "text": "Versi uji coba",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.797,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".photo-tile h3",
+      "text": "Periksa makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".photo-tile h3",
+      "text": "Periksa makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".photo-tile h3",
+      "text": "Periksa makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".photo-tile h3",
+      "text": "Periksa makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".photo-tile p",
+      "text": "Foto atau baca label pangan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".photo-tile p",
+      "text": "Foto atau baca label pangan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".photo-tile p",
+      "text": "Foto atau baca label pangan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".photo-tile p",
+      "text": "Foto atau baca label pangan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".photo-tile small",
+      "text": "Fotografer \u00b7 Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".photo-tile small",
+      "text": "Fotografer \u00b7 Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".photo-tile small",
+      "text": "Fotografer \u00b7 Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".photo-tile small",
+      "text": "Fotografer \u00b7 Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".photo-tile small a",
+      "text": "Fotografer",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".photo-tile small a",
+      "text": "Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".photo-tile small a",
+      "text": "Fotografer",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".photo-tile small a",
+      "text": "Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".photo-tile small a",
+      "text": "Fotografer",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".photo-tile small a",
+      "text": "Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".photo-tile small a",
+      "text": "Fotografer",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".photo-tile small a",
+      "text": "Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".photo-frame span",
+      "text": "Foto kegiatan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.422,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".photo-frame span",
+      "text": "Foto kegiatan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 5.133,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".photo-frame span",
+      "text": "Foto kegiatan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.422,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "selector": ".photo-frame span",
+      "text": "Foto kegiatan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 5.133,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".topbar .brand strong",
+      "text": "SARING",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.441,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".topbar .brand small",
+      "text": "Bijak garam",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 7.504,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": "#theme",
+      "text": "Mode terang",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.283,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".sidebar .eyebrow",
+      "text": "PILIH KEGIATAN",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 8.357,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": "#nav [aria-current] .nav-label",
+      "text": "Beranda",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 8.288,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": "#nav [aria-current] .nav-icon",
+      "text": "H",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.283,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": "#nav [data-route=vision] .nav-label",
+      "text": "Periksa foto",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.1,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": "#nav [data-route=vision] .nav-icon",
+      "text": "V",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 4.602,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".hero .label",
+      "text": "Kenali makanan Anda",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 8.283,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".hero h1",
+      "text": "Saring sebelum memilih.Lebih bijak mengonsumsi garam.",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.995,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".hero h1 span",
+      "text": "Lebih bijak mengonsumsi garam.",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.203,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".hero .lead",
+      "text": "Periksa makanan sebelum membeli.",
+      "foreground": "rgb(231, 237, 237)",
+      "min_ratio": 6.226,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".hero .button:not(.secondary)",
+      "text": "Periksa foto",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.283,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".hero .button.secondary",
+      "text": "Cari makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".hero .metric-card h3",
+      "text": "Natrium hari ini",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.486,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".hero .metric-card h3",
+      "text": "Daftar pangan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.486,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".hero .metric-card strong",
+      "text": "0 mg",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.638,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".hero .metric-card strong",
+      "text": "9.810",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.638,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".hero .metric-card .sub",
+      "text": "Catatan belum lengkap",
+      "foreground": "rgb(231, 237, 237)",
+      "min_ratio": 6.663,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".hero .metric-card .sub",
+      "text": "Siap dicari",
+      "foreground": "rgb(231, 237, 237)",
+      "min_ratio": 6.663,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".kicker",
+      "text": "Mulai dari sini",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 9.873,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".info-card .step-number",
+      "text": "01",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.266,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".info-card .step-number",
+      "text": "02",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 5.676,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".info-card .step-number",
+      "text": "03",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.287,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".info-card h3",
+      "text": "Periksa",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.066,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".info-card h3",
+      "text": "Sesuaikan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.401,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".info-card h3",
+      "text": "Pilih",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.09,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".info-card p",
+      "text": "Baca label",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.616,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".info-card p",
+      "text": "Masukkan jumlah",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.088,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".info-card p",
+      "text": "Bandingkan",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.635,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".module strong",
+      "text": "Periksa foto",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.401,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".module strong",
+      "text": "Natrium tersembunyi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.09,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".module strong",
+      "text": "Hitung natrium",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.066,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".module span:not(.module-icon)",
+      "text": "Baca label",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.088,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".module span:not(.module-icon)",
+      "text": "Kenali bahan",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.635,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".module span:not(.module-icon)",
+      "text": "Sesuaikan porsi",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.616,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".module-icon",
+      "text": "V",
+      "foreground": "rgb(23, 50, 60)",
+      "min_ratio": 5.677,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".module-icon",
+      "text": "H",
+      "foreground": "rgb(23, 50, 60)",
+      "min_ratio": 5.677,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".module-icon",
+      "text": "C",
+      "foreground": "rgb(23, 50, 60)",
+      "min_ratio": 5.677,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".card.page-hero .label",
+      "text": "Informasi",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.733,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".card.page-hero h2",
+      "text": "Hitung natrium",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.385,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".card.page-hero .muted",
+      "text": "Periksa satuan",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 7.459,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".context-help",
+      "text": "Buka panduan",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 8.322,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": "label",
+      "text": "Nama makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.385,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": "label",
+      "text": "Foto",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.385,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": "label",
+      "text": "SatuanGram",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.385,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": "label",
+      "text": "Komposisi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.385,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": "#food",
+      "text": "",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 11.281,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": "#food::placeholder",
+      "text": "",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 8.966,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": "#photo",
+      "text": "",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 11.281,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": "#photo::file-selector-button",
+      "text": "",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.283,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": "select",
+      "text": "Gram",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 11.281,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": "textarea::placeholder",
+      "text": "",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 8.966,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".card.page-hero button:not(.secondary)",
+      "text": "Hitung",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.283,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".card.page-hero button.secondary",
+      "text": "Contoh",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 11.281,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".result",
+      "text": "Hasil 250 mg",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 8.928,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".callout",
+      "text": "Perhatikan angka Panduan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".callout",
+      "text": "Perhatikan label",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".callout a",
+      "text": "Panduan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".notice",
+      "text": "Data belum lengkap",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".tag",
+      "text": "Referensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 8.928,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": "th",
+      "text": "Natrium",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.504,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": "td",
+      "text": "250 mgSumber data",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": "td small",
+      "text": "Sumber data",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 7.424,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".advanced summary",
+      "text": "Bantuan opsional",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 10.003,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".guide-intro .label",
+      "text": "Mulai dengan mudah",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.203,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".guide-intro h2",
+      "text": "Panduan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.995,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".guide-intro p",
+      "text": "Pilih kegiatan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.995,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".guide-intro .button",
+      "text": "Periksa makanan",
+      "foreground": "rgb(36, 72, 85)",
+      "min_ratio": 8.283,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".guide-intro .button",
+      "text": "Cari makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 11.281,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".guide-sections summary",
+      "text": "Hitung natrium",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.352,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".guide-sections summary",
+      "text": "Periksa foto",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.724,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".guide-steps li",
+      "text": "Pilih makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".guide-example p",
+      "text": "250 mg",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 8.928,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".faq-sections summary",
+      "text": "Apa itu natrium?",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.352,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".faq-sections summary",
+      "text": "Cara menggunakan?",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.724,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".faq-sections details p",
+      "text": "Mineral dalam makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".footer-identity .brand strong",
+      "text": "SARING",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.294,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".footer-identity .brand small",
+      "text": "Bijak garam",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.797,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".developer-credit",
+      "text": "Dikembangkan oleh:Tim SARING",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.797,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".developer-credit b",
+      "text": "Dikembangkan oleh:",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.467,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".footer-grid h2",
+      "text": "Menu SARING",
+      "foreground": "rgb(251, 233, 208)",
+      "min_ratio": 6.467,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".footer-links a",
+      "text": "Panduan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".footer-meta",
+      "text": "Versi uji coba",
+      "foreground": "rgb(214, 226, 226)",
+      "min_ratio": 5.797,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".photo-tile h3",
+      "text": "Periksa makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".photo-tile h3",
+      "text": "Periksa makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".photo-tile h3",
+      "text": "Periksa makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".photo-tile h3",
+      "text": "Periksa makanan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".photo-tile p",
+      "text": "Foto atau baca label pangan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".photo-tile p",
+      "text": "Foto atau baca label pangan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".photo-tile p",
+      "text": "Foto atau baca label pangan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".photo-tile p",
+      "text": "Foto atau baca label pangan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".photo-tile small",
+      "text": "Fotografer \u00b7 Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".photo-tile small",
+      "text": "Fotografer \u00b7 Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".photo-tile small",
+      "text": "Fotografer \u00b7 Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".photo-tile small",
+      "text": "Fotografer \u00b7 Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".photo-tile small a",
+      "text": "Fotografer",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".photo-tile small a",
+      "text": "Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".photo-tile small a",
+      "text": "Fotografer",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".photo-tile small a",
+      "text": "Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".photo-tile small a",
+      "text": "Fotografer",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".photo-tile small a",
+      "text": "Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 9.341,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".photo-tile small a",
+      "text": "Fotografer",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".photo-tile small a",
+      "text": "Lisensi",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 6.179,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".photo-frame span",
+      "text": "Foto kegiatan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.422,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".photo-frame span",
+      "text": "Foto kegiatan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 5.133,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".photo-frame span",
+      "text": "Foto kegiatan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 7.422,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "selector": ".photo-frame span",
+      "text": "Foto kegiatan",
+      "foreground": "rgb(255, 248, 239)",
+      "min_ratio": 5.133,
+      "status": "PASS"
+    }
+  ]
+}

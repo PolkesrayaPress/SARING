@@ -1,0 +1,62 @@
+[
+  {
+    "source": "Informasi_Nilai_Gizi.jpg",
+    "path": "assets/photos/label-gizi.webp",
+    "source_dimensions": [
+      1536,
+      2048
+    ],
+    "dimensions": [
+      720,
+      960
+    ],
+    "source_bytes": 910069,
+    "bytes": 124020,
+    "sha256": "639ec1b31f42a476018ee95447de5551d7a946e94bbc0bd49c04fa4fa9cc8a56"
+  },
+  {
+    "source": "Spices_for_Indonesian_food.webp",
+    "path": "assets/photos/bumbu-indonesia.webp",
+    "source_dimensions": [
+      2048,
+      1362
+    ],
+    "dimensions": [
+      960,
+      638
+    ],
+    "source_bytes": 201098,
+    "bytes": 81992,
+    "sha256": "da92e662497d4de9838831068e650e1734428b1273f744e394474c7b89004cf6"
+  },
+  {
+    "source": "Supermarket_full_of_goods.webp",
+    "path": "assets/photos/belanja.webp",
+    "source_dimensions": [
+      2048,
+      1450
+    ],
+    "dimensions": [
+      960,
+      680
+    ],
+    "source_bytes": 356038,
+    "bytes": 137608,
+    "sha256": "f4d7e17b38584f4b063230a53bf799589bf7752a70e3bada95d491b7a0114460"
+  },
+  {
+    "source": "Nasi_Sayur_Asam.webp",
+    "path": "assets/photos/catatan-makan.webp",
+    "source_dimensions": [
+      2047,
+      1535
+    ],
+    "dimensions": [
+      960,
+      720
+    ],
+    "source_bytes": 267030,
+    "bytes": 100666,
+    "sha256": "abe5b2b4f071da6b278aaab55f792a0e4f882a6bbc0dbd831b1348865342f6a6"
+  }
+]

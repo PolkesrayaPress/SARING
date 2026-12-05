@@ -1,6 +1,6 @@
-# Foto beranda SARING alpha13
+# Foto beranda SARING alpha15
 
-Foto fotografi nyata dari Wikimedia Commons; tidak menggunakan AI generatif. Foto digunakan sebagai ilustrasi kegiatan, bukan bukti kandungan natrium, rekomendasi merek, atau dukungan fotografer. Pengunduhan ke lingkungan pembangunan gagal karena kendala DNS; file foto tidak dibundel. URL foto digunakan hanya setelah pengguna memilih **Tampilkan foto**. Thumbnail belum berhasil diuji melalui jaringan hosting; bila gagal, kartu dan tautannya tetap tersedia. Tampilan menggunakan pemotongan visual CSS, tanpa mengubah file asli. Atribusi juga ditampilkan langsung pada kartu.
+Empat foto nyata dari unggahan pengguna untuk menggantikan referensi Wikimedia Commons pada alpha13. Tidak menggunakan AI generatif. Foto merupakan ilustrasi kegiatan, bukan bukti kadar natrium, rekomendasi merek, atau dukungan fotografer. Salinan lokal diubah ukurannya (maksimal 960 piksel pada sisi terpanjang), dikompresi ke WebP dan dipotong secara visual dengan CSS. Foto tampil otomatis tanpa permintaan ke Wikimedia. Atribusi serta lisensi foto dipertahankan dari pemeriksaan sumber alpha13. Di alpha15, kredit muncul di atas gambar saat hover atau melalui tombol informasi yang dapat diaktifkan dengan sentuhan/keyboard.
 
 | Kartu | Foto dan sumber | Kredit | Lisensi |
 |---|---|---|---|
@@ -9,4 +9,4 @@ Foto fotografi nyata dari Wikimedia Commons; tidak menggunakan AI generatif. Fot
 | Bijak berbelanja | [Supermarket full of goods.jpg](https://commons.wikimedia.org/wiki/File:Supermarket_full_of_goods.jpg) | Lars Frantzen | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Catat makanan | [Nasi Sayur Asam.jpg](https://commons.wikimedia.org/wiki/File:Nasi_Sayur_Asam.jpg) | Fido Cahya | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 
-Halaman sumber dan lisensi diperiksa pada batch ini. Tiga foto asli dapat dilihat melalui pencarian web; file foto Nasi Sayur Asam hanya terverifikasi melalui halaman metadata/lisensi. Server Wikimedia menerima informasi koneksi standar ketika foto diminta. Permintaan menggunakan no-referrer, tanpa catatan pengguna, barcode, atau hasil analisis. Aset eksternal tidak dimasukkan dalam cache wajib PWA. Jika foto diganti dengan file lokal yang berizin, pertahankan atribusi, lisensi dan catatan perubahan.
+Nama file lokal dan hash terdapat pada [manifest foto](docs/PHOTO_ASSETS_ALPHA14.json). Berkas unggahan cocok secara visual dengan tema sumber yang dipilih; identitas byte terhadap file sumber Wikimedia tidak diverifikasi ulang. Perubahan ukuran/format tidak mengubah lisensi; salinan mengikuti lisensi foto masing-masing.

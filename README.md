@@ -4,13 +4,13 @@
 
 **Aplikasi edukasi gizi preventif untuk membantu masyarakat lebih bijak mengonsumsi garam dan natrium.**
 
-**Versi:** `0.6.0-alpha13` · **Status:** Alpha Candidate · **Akses:** Gratis · **Katalog:** 9.810 referensi pangan + 9.266 entri produk
+**Versi:** `0.6.2-alpha15` · **Status:** Alpha Candidate · **Akses:** Gratis · **Katalog:** 9.810 referensi pangan + 9.266 entri produk
 
 SARING membantu masyarakat memeriksa informasi gizi pada kemasan, mengenali sumber natrium tersembunyi, mencari informasi pangan, menghitung jumlah natrium sesuai porsi, membandingkan pilihan makanan, serta mencoba mengurangi garam dalam masakan. Aplikasi ini gratis, nonkomersial, dan tidak memerlukan akun.
 
 SARING ditujukan untuk masyarakat umum, keluarga, mahasiswa, pendidik, dan pendamping kegiatan literasi gizi. Aplikasi ini bukan alat diagnosis, terapi, atau pengganti penilaian tenaga kesehatan.
 
-> **Status paket:** v0.6.0-alpha13, kandidat uji lokal/terbatas. Seluruh katalog sudah dibundel, tetapi hak redistribusi TKPI, NutriSurvey, AndraFarm dan CSV produk Indonesia belum dipastikan. Jangan memublikasikan paket lengkap melalui repository atau website publik sebelum ketentuan sumber dipenuhi. Status gratis tidak dengan sendirinya memberikan hak redistribusi.
+> **Status paket:** v0.6.2-alpha15, kandidat uji lokal/terbatas. Seluruh katalog sudah dibundel, tetapi hak redistribusi TKPI, NutriSurvey, AndraFarm dan CSV produk Indonesia belum dipastikan. Jangan memublikasikan paket lengkap melalui repository atau website publik sebelum ketentuan sumber dipenuhi. Status gratis tidak dengan sendirinya memberikan hak redistribusi.
 
 ## Isi README
 
@@ -37,12 +37,12 @@ SARING ditujukan untuk masyarakat umum, keluarga, mahasiswa, pendidik, dan penda
 
 Database bawaan dimuat otomatis pada pembukaan website. Pengguna tidak perlu mengimpor sembilan file JSON secara manual. Koneksi internet diperlukan untuk pemuatan awal dari hosting. Penggunaan offline bergantung pada keberhasilan penyimpanan aset oleh service worker; fungsi AI eksternal dan pemuatan font dari internet tidak dijamin tersedia offline.
 
-## Katalog produk dan foto beranda alpha13
+## Katalog produk dan foto beranda alpha15
 
 - Buka **04 Daftar pangan → Cari produk kemasan** (juga tersedia melalui Periksa foto & label serta Bandingkan makanan). Cari nama, merek, kategori atau barcode. Pilih Lihat detail untuk membaca komposisi dan indikasi sumber natrium.
 - 9.266 barcode unik berasal dari CSV pengguna; 8.856 memiliki nama dan 1.551 memiliki komposisi. Semua nilai natrium tetap tidak diketahui. Sebagian entri bukan pangan atau tidak lengkap. Selalu cocokkan produk dengan kemasan aktual.
 - Teruskan nama dan komposisi ke pemeriksaan label atau detektor bahan; masukkan sendiri angka dari label untuk kalkulator dan rencana makan. Pembanding dapat memilih nama produk A dan B berturut-turut, lalu isi kedua angka serta sumber; tidak ada angka yang diisi otomatis.
-- Empat kartu aksi memakai foto fotografi nyata dari Wikimedia Commons. Tekan **Tampilkan foto** untuk memuat foto dari internet. Atribusi dan lisensi ada pada kartu dan [PHOTO_CREDITS.md](PHOTO_CREDITS.md). File foto belum dapat diunduh lokal pada lingkungan pembangunan; foto offline dan akses thumbnail pada hosting belum teruji. Kartu tetap berfungsi tanpa foto.
+- Empat kartu aksi menggunakan foto nyata unggahan pengguna, tersimpan di `assets/photos/` dalam format WebP. Foto tampil otomatis tanpa akses ke Wikimedia. Atribusi dan lisensi tampil sebagai panel di atas foto ketika kursor diarahkan; tombol informasi dapat disentuh atau diaktifkan melalui keyboard. Tidak ada teks teknis atau kredit di bawah foto. Atribusi juga tersedia dan [PHOTO_CREDITS.md](PHOTO_CREDITS.md). Foto masuk daftar cache PWA; uji offline pada hosting masih diperlukan. Kartu tetap berfungsi jika gambar gagal dimuat.
 - Database produk tersedia sebagai sepuluh bagian JSON dengan manifest dan dimuat saat katalog dibuka, bukan pada startup wajib. Converter opsional di `tools/convert_products.py` memerlukan CSV asli pengguna dan Python standar; tidak diperlukan untuk menjalankan aplikasi.
 
 ## Integrasi fungsi alpha12 yang dipertahankan
@@ -55,7 +55,7 @@ Database bawaan dimuat otomatis pada pembukaan website. Pengguna tidak perlu men
 
 ## Dua belas modul
 
-Nama berikut mengikuti menu antarmuka versi alpha13.
+Nama berikut mengikuti menu antarmuka versi alpha15.
 
 | No. | Menu | Kegunaan |
 |---|---|---|
@@ -121,15 +121,15 @@ Baca [DATA_SOURCES.md](DATA_SOURCES.md) untuk atribusi, ketentuan penggunaan, ba
 
 ## Desain dan aksesibilitas
 
-Alpha13 mempertahankan desain aplikasi, navigasi berupa tombol berikon, gradasi, aksen ilustrasi gizi, dan footer tiga kolom dengan kredit pengembang. Perbaikan kontras alpha11 dipertahankan pada kedua tema, khususnya hero, kartu statistik, navigasi, formulir, tabel, hasil, panduan dan FAQ. Warna aktif menandai menu yang sedang dibuka.
+Alpha15 memakai palet charcoal, oranye dan abu-abu dengan gradasi netral pada kedua tema. Kartu modul berwarna seragam dalam setiap baris visual, dengan jumlah kolom yang menyesuaikan lebar area konten. Warna aktif menandai menu yang sedang dibuka. Bentuk logo, navigasi, font dan footer dipertahankan; warna logo dan ikon PWA mengikuti palet baru.
 
 | Warna | Kode HEX | Peran visual |
 |---|---|---|
-| Biru petrol | `#244855` | Identitas utama, panel dan footer |
-| Koral | `#E64833` | Aksen dan penekanan visual |
-| Terakota | `#874F41` | Aksen hangat dan variasi panel |
-| Sage | `#90AEAD` | Warna pendukung dan gradasi |
-| Krem | `#FBE9D0` | Latar terang dan aksen pada panel gelap |
+| Oranye | `#FF5001` | Aksi utama, garis aksen dan status aktif |
+| Abu-abu terang | `#EFEFEF` | Latar terang dan teks pada permukaan gelap |
+| Abu-abu hangat | `#B3AEA8` | Ikon dan pembatas |
+| Abu-abu grafit | `#646368` | Ikon dan garis pembeda |
+| Charcoal | `#231F20` | Identitas, hero, footer dan teks mode terang |
 
 Warna turunan digunakan untuk menjaga keterbacaan. Font utama Montserrat bobot 400–800 dimuat dari Google Fonts; jika tidak tersedia, font sistem menjadi cadangan. Tidak ada file font lokal di paket. Mode gelap merupakan default pengguna baru dan preferensi tema disimpan pada browser.
 
@@ -168,7 +168,7 @@ Pastikan seluruh struktur folder tetap utuh. `index.html`, `app.js`, `catalog.js
 | Cloudflare Pages | Direct Upload atau integrasi GitHub; untuk proyek statis gunakan konfigurasi tanpa framework/build, direktori keluaran berisi root website. |
 | InfinityFree | Ekstrak ZIP lalu unggah isi website ke web root domain, biasanya `htdocs`. Periksa HTTPS, tipe MIME JavaScript/JSON dan batas aset. |
 
-Ketentuan akses dan redistribusi yang sama berlaku pada kedua alternatif. Kompatibilitas aktual ketiga hosting belum diuji pada alpha13. Tidak diperlukan PHP, MySQL, npm, akun pengguna SARING, atau API AI berbayar untuk menjalankan website statis.
+Ketentuan akses dan redistribusi yang sama berlaku pada kedua alternatif. Kompatibilitas aktual ketiga hosting belum diuji pada alpha15. Tidak diperlukan PHP, MySQL, npm, akun pengguna SARING, atau API AI berbayar untuk menjalankan website statis.
 
 ## Struktur repository
 
@@ -191,6 +191,7 @@ Ketentuan akses dan redistribusi yang sama berlaku pada kedua alternatif. Kompat
 │   ├── foods.json             # 33 referensi awal
 │   ├── datasets/              # delapan file JSON tambahan
 │   ├── products/              # manifest dan 10 JSON produk
+│   ├── photos/                # empat foto nyata WebP
 │   ├── icon.svg
 │   ├── icon-192.png
 │   └── icon-512.png
@@ -210,18 +211,19 @@ Paket lengkap memuat seluruh source, katalog, tes dan dokumentasi. Seluruh file 
 
 ## Pengujian dan status rilis
 
-Kerangka POLKESRAYA AI ENGINEERING | Chat Edition v2.0-alpha3. Alpha13 adalah vertical slice katalog produk dan foto beranda, bukan penyelesaian seluruh roadmap.
+Kerangka POLKESRAYA AI ENGINEERING | Chat Edition v2.0-alpha3. Alpha15 adalah revisi palet, kredit foto, deskripsi kartu dan susunan warna per baris di atas alpha14, bukan penyelesaian seluruh roadmap.
 
-| Pemeriksaan | Hasil kandidat alpha13 |
+| Pemeriksaan | Hasil kandidat alpha15 |
 |---|---|
-| Regresi dan tes Node.js | 77/77 PASS (69 regresi, 8 baru) |
-| Chromium DOM fixture | BF01–BF08 dan BP01–BP05 PASS, 17 rute, tidak ada page error |
-| Kontras representatif | 660/660 PASS (516 lama + 144 kartu foto) |
+| Regresi dan tes Node.js | 77/77 PASS (assertion palet, versi dan tata letak disesuaikan dengan perubahan yang diminta) |
+| Chromium DOM fixture | BF01–BF08 dan BP01–BP11 PASS, 17 rute, tidak ada page error; hover, keyboard, sentuh dan warna per baris diuji |
+| Kontras representatif | 690/690 PASS pada fixture komponen, termasuk panel lisensi |
 | Database lama | 9.810 record dipertahankan; katalog produk terpisah 9.266 |
-| Pemuatan foto melalui jaringan hosting, IndexedDB aktual, service worker, hosting dan UAT | NOT_RUN / BLOCKED untuk unduhan foto lokal |
+| Foto lokal | 4/4 tampil dalam fixture Chromium pada desktop dan ponsel, kedua tema; fallback lulus; tidak ada perubahan byte foto |
+| IndexedDB aktual, service worker/offline, hosting dan UAT | NOT_RUN |
 | Akurasi OCR, validasi ilmiah independen dan hak redistribusi | Belum selesai |
 
-Fixture DOM menggunakan HTML/CSS/JS aktual, impor modul data URL dan fetch fixture. Tidak menguji jaringan, IndexedDB aktual atau service worker. Lihat [laporan pengujian](docs/TEST_REPORT.md), [log unit](docs/TEST_OUTPUT_ALPHA13.txt), [DOM fixture](docs/DOM_FIXTURE_ALPHA13.txt), [kontras](docs/CONTRAST_ALPHA13_EXTENDED.json) dan [checkpoint](docs/SARING_PROJECT_STATE.md). Tes pengembang opsional: `node --test tests/*.test.js` dari root.
+Fixture DOM menggunakan HTML/CSS/JS aktual, impor modul data URL dan fetch fixture. Tidak menguji jaringan, IndexedDB aktual atau service worker. Lihat [laporan pengujian](docs/TEST_REPORT.md), [log unit](docs/TEST_OUTPUT_ALPHA15.txt), [DOM fixture](docs/DOM_FIXTURE_ALPHA15.txt), [kontras](docs/CONTRAST_ALPHA15.json) dan [checkpoint](docs/SARING_PROJECT_STATE.md). Tes pengembang opsional: `node --test tests/*.test.js` dari root.
 
 Status **ALPHA CANDIDATE**, bukan STABLE. OCR lengkap, katalog porsi, dashboard kebiasaan dan validasi ilmiah belum selesai. Tidak ada deployment publik.
 
@@ -229,16 +231,16 @@ Status **ALPHA CANDIDATE**, bukan STABLE. OCR lengkap, katalog porsi, dashboard 
 
 1. Buka **Sumber, privasi & cadangan** dan unduh cadangan data sebelum memperbarui website.
 2. Gunakan seluruh isi ZIP kandidat untuk memperbarui lingkungan uji. Pertahankan alamat website yang sama agar penyimpanan lokal tetap dapat diakses.
-3. Tutup seluruh tab SARING pada alamat tersebut, buka kembali, dan muat ulang. Periksa indikator versi `v0.6.0-alpha13` dan jumlah 9.810 record bawaan.
+3. Tutup seluruh tab SARING pada alamat tersebut, buka kembali, dan muat ulang. Periksa indikator versi `v0.6.2-alpha15` dan jumlah 9.810 record bawaan.
 4. Uji mode terang/gelap, menu, input formulir, pencarian pangan, panduan, FAQ, footer, dan catatan lama.
 5. Jika versi lama tetap muncul, periksa cache/service worker. Jangan menghapus seluruh data situs atau IndexedDB tanpa cadangan.
 
-Rollback: kembalikan paket `v0.5.0-alpha12` pada lingkungan uji dan perbarui cache. Pemulihan melalui file cadangan mengganti seluruh catatan lokal setelah konfirmasi. Jangan commit file backup pengguna ke repository.
+Rollback: kembalikan paket `v0.6.0-alpha13` pada lingkungan uji dan perbarui cache. Pemulihan melalui file cadangan mengganti seluruh catatan lokal setelah konfirmasi. Jangan commit file backup pengguna ke repository.
 
 ## Privasi dan batasan
 
 - Catatan konsumsi, target keluarga, skor edukasi dan dataset impor disimpan melalui IndexedDB di perangkat. Data tidak otomatis berpindah antara domain, browser atau perangkat.
-- Foto digunakan sementara selama sesi aplikasi. Jika pengguna mengirimkannya sendiri ke layanan AI eksternal, kebijakan layanan tersebut berlaku.
+- Foto yang diunggah untuk analisis digunakan sementara selama sesi aplikasi. Jika pengguna mengirimkannya sendiri ke layanan AI eksternal, kebijakan layanan tersebut berlaku.
 - Google Fonts dapat menerima metadata jaringan biasa ketika font dimuat. SARING tidak mengirim catatan atau foto ke layanan font.
 - File cadangan JSON tidak otomatis terenkripsi. Hindari memasukkan nama, NIK, diagnosis atau identitas peserta pada modul evaluasi edukasi. Skor kuis bukan instrumen penelitian yang telah diuji validitasnya.
 - Acuan umum WHO untuk dewasa adalah kurang dari 2.000 mg natrium per hari (sekitar 5 g garam), bukan sasaran individual untuk seluruh kelompok umur dan kondisi kesehatan.
@@ -261,4 +263,4 @@ Yetti Wira Citerawati SY, S.Pd., S.Gz., M.Pd. (PLP Ahli Muda)
 
 [Website institusi](https://polkesraya.ac.id) · [Jurusan Gizi](https://gizi.polkesraya.ac.id) · [Perpustakaan](https://bibliotec.polkesraya.ac.id)
 
-*SARING v0.6.0-alpha13 · Saring Sebelum Memilih · 2026*
+*SARING v0.6.2-alpha15 · Saring Sebelum Memilih · 2026*

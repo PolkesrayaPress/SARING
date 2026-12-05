@@ -1,5 +1,17 @@
 # CHANGELOG
 
+## v0.6.2-alpha15
+- Palet #FF5001, #EFEFEF, #B3AEA8, #646368, #231F20 diterapkan pada kedua tema; warna ikon/logo diselaraskan tanpa mengubah bentuk.
+- Hapus penjelasan teknis pemuatan foto dari beranda. Kredit dan lisensi ditampilkan di atas foto melalui hover, keyboard atau sentuhan.
+- Empat deskripsi kegiatan diperpanjang dengan bahasa awam.
+- Warna kartu modul konsisten dalam satu baris pada lebar konten responsif; tidak ada warna acak per tiga modul.
+- PWA, README, pengujian dan dokumentasi diperbarui; katalog, foto, fungsi gizi dan penyimpanan tidak berubah.
+
+## v0.6.1-alpha14
+- Empat foto asli unggahan pengguna dioptimalkan ke WebP lokal dan tampil otomatis pada beranda.
+- Atribusi, lisensi, fallback dan desain dipertahankan. Tidak menggunakan AI generatif.
+- Cache PWA, README, versi dan tes foto diperbarui. Katalog, kalkulasi serta schema data tidak berubah.
+
 ## v0.6.0-alpha13
 - Katalog 9.266 entri produk kemasan terpisah, pencarian nama/merek/kategori/barcode dan deteksi komposisi. Seluruh natrium produk tetap null.
 - Integrasi pilihan produk dengan label, kalkulator, detektor dan pembanding A/B.
