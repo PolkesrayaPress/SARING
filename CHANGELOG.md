@@ -1,5 +1,17 @@
 # CHANGELOG
 
+## v0.6.4-alpha17
+- Hero baru: nasi campur hasil edit yang dipilih pengguna, foto sumber Kandhi Bharata / Pexels.
+- Gambar memenuhi tinggi hero pada desktop, teks tetap di kiri; ponsel menampilkan teks di atas gambar.
+- Kredit sumber dan keterangan penyuntingan AI pada overlay foto; seluruh empat foto kegiatan tetap asli dan tidak diubah.
+- Pembaruan versi, cache dan dokumentasi. Tidak ada perubahan mesin gizi atau database.
+
+## v0.6.3-alpha16
+- Beranda penuh dengan navigasi atas, hero foto lokal, panel natrium harian, dan kisi kartu yang mengikuti konsep Arang Oranye.
+- Memisahkan catatan kosong, angka tidak diketahui, dan kegagalan memuat penyimpanan.
+- Mempertahankan foto, kredit, 12 modul, katalog, palet, logo, footer, dan Montserrat.
+- Memperbarui README dan cache.
+
 ## v0.6.2-alpha15
 - Palet #FF5001, #EFEFEF, #B3AEA8, #646368, #231F20 diterapkan pada kedua tema; warna ikon/logo diselaraskan tanpa mengubah bentuk.
 - Hapus penjelasan teknis pemuatan foto dari beranda. Kredit dan lisensi ditampilkan di atas foto melalui hover, keyboard atau sentuhan.
