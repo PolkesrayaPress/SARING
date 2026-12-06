@@ -1,5 +1,15 @@
 # CHANGELOG
 
+## v0.7.2-alpha20
+
+- Pembingkaian foto potret Catat Makanan yang menjaga mangkuk tetap utuh dan terpusat tanpa mengubah file foto.
+- Menyelaraskan versi HTML, package.json, mesin dan cache.
+
+## v0.7.1-alpha19
+
+- Hotfix tampilan kartu **Catat makanan** dan kartu foto lain di beranda: posisi gambar diubah ke **center** agar subjek utama tidak terpotong ke sisi atas atau bawah.
+- Tidak ada perubahan data, database, atau isi modul.
+
 ## v0.7.0-alpha18
 - Tambah 85 entri pangan lokal Dayak, 68 profil gizi pada daftar umum, 17 identitas tanpa tabel.
 - Tambah 75 contoh resep dari dua edisi, beserta 823 baris bahan, takaran, porsi dan profil gizi.

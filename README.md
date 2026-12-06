@@ -4,13 +4,13 @@
 
 **Aplikasi edukasi gizi preventif untuk membantu masyarakat lebih bijak mengonsumsi garam dan natrium.**
 
-**Versi:** `0.7.0-alpha18` · **Status:** Alpha Candidate · **Akses:** Gratis · **Katalog:** 9.810 referensi pangan awal + 9.266 entri produk + 85 entri pangan Dayak + 75 contoh resep lintas edisi
+**Versi:** `0.7.2-alpha20` · **Status:** Alpha Candidate · **Akses:** Gratis · **Katalog:** 9.810 referensi pangan awal + 9.266 entri produk + 85 entri pangan Dayak + 75 contoh resep lintas edisi
 
 SARING membantu masyarakat memeriksa informasi gizi pada kemasan, mengenali sumber natrium tersembunyi, mencari informasi pangan, menghitung jumlah natrium sesuai porsi, membandingkan pilihan makanan, serta mencoba mengurangi garam dalam masakan. Aplikasi ini gratis, nonkomersial, dan tidak memerlukan akun.
 
 SARING ditujukan untuk masyarakat umum, keluarga, mahasiswa, pendidik, dan pendamping kegiatan literasi gizi. Aplikasi ini bukan alat diagnosis, terapi, atau pengganti penilaian tenaga kesehatan.
 
-> **Status paket:** v0.7.0-alpha18, kandidat uji lokal/terbatas. Seluruh katalog sudah dibundel, tetapi hak redistribusi TKPI, NutriSurvey, AndraFarm dan CSV produk Indonesia, kedua buku pangan Dayak serta foto Catat Makanan baru belum dipastikan. Jangan memublikasikan paket lengkap melalui repository atau website publik sebelum ketentuan sumber dipenuhi. Status gratis tidak dengan sendirinya memberikan hak redistribusi.
+> **Status paket:** v0.7.2-alpha20, kandidat uji lokal/terbatas. Seluruh katalog sudah dibundel, tetapi hak redistribusi TKPI, NutriSurvey, AndraFarm dan CSV produk Indonesia, kedua buku pangan Dayak serta foto Catat Makanan baru belum dipastikan. Jangan memublikasikan paket lengkap melalui repository atau website publik sebelum ketentuan sumber dipenuhi. Status gratis tidak dengan sendirinya memberikan hak redistribusi.
 
 ## Isi README
 
@@ -47,7 +47,9 @@ Data berasal dari dua buku karya Yetti Wira Citerawati SY dan Anisa Silvianti: *
 - Database awal tetap 9.810 dan katalog produk tetap 9.266. Total 19.161 entri pangan/produk lintas sumber termasuk identitas pangan lokal, ditambah 75 contoh resep yang dihitung terpisah. Pencarian umum berisi 9.878 profil (9.810 + 68); identitas tanpa angka tersedia di panel pangan lokal.
 - Paket hanya untuk pengujian lokal/terbatas. Pastikan hak penggunaan data dan foto sebelum publikasi. Pangan liar tidak boleh diidentifikasi untuk konsumsi hanya berdasarkan nama atau foto.
 
-## Katalog produk dan foto beranda alpha18
+## Katalog produk dan foto beranda alpha20
+
+Foto Catat Makanan berformat potret dibingkai secara khusus agar mangkuk tampil utuh di tengah. Area samping memakai warna netral sesuai tema. File foto asli dan hero tidak diubah.
 
 - Buka **04 Daftar pangan → Cari produk kemasan** (juga tersedia melalui Periksa foto & label serta Bandingkan makanan). Cari nama, merek, kategori atau barcode. Pilih Lihat detail untuk membaca komposisi dan indikasi sumber natrium.
 - 9.266 barcode unik berasal dari CSV pengguna; 8.856 memiliki nama dan 1.551 memiliki komposisi. Semua nilai natrium tetap tidak diketahui. Sebagian entri bukan pangan atau tidak lengkap. Selalu cocokkan produk dengan kemasan aktual.
@@ -65,7 +67,7 @@ Data berasal dari dua buku karya Yetti Wira Citerawati SY dan Anisa Silvianti: *
 
 ## Dua belas modul
 
-Nama berikut mengikuti menu antarmuka versi alpha18.
+Nama berikut mengikuti menu antarmuka versi alpha20.
 
 | No. | Menu | Kegunaan |
 |---|---|---|
@@ -178,7 +180,7 @@ Pastikan seluruh struktur folder tetap utuh. `index.html`, `app.js`, `catalog.js
 | Cloudflare Pages | Direct Upload atau integrasi GitHub; untuk proyek statis gunakan konfigurasi tanpa framework/build, direktori keluaran berisi root website. |
 | InfinityFree | Ekstrak ZIP lalu unggah isi website ke web root domain, biasanya `htdocs`. Periksa HTTPS, tipe MIME JavaScript/JSON dan batas aset. |
 
-Ketentuan akses dan redistribusi yang sama berlaku pada kedua alternatif. Kompatibilitas aktual ketiga hosting belum diuji pada alpha18. Tidak diperlukan PHP, MySQL, npm, akun pengguna SARING, atau API AI berbayar untuk menjalankan website statis.
+Ketentuan akses dan redistribusi yang sama berlaku pada kedua alternatif. Kompatibilitas aktual ketiga hosting belum diuji pada alpha20. Tidak diperlukan PHP, MySQL, npm, akun pengguna SARING, atau API AI berbayar untuk menjalankan website statis.
 
 ## Struktur repository
 
@@ -221,9 +223,9 @@ Paket lengkap memuat seluruh source, katalog, tes dan dokumentasi. Seluruh file 
 
 ## Pengujian dan status rilis
 
-Kerangka POLKESRAYA AI ENGINEERING | Chat Edition v2.0-alpha3. Alpha18 menambah pangan dan contoh resep lokal, serta mengganti foto Catat Makanan di atas alpha17. Hero dan desain tetap.
+Kerangka POLKESRAYA AI ENGINEERING | Chat Edition v2.0-alpha3. Alpha18 menambah pangan dan contoh resep lokal, serta mengganti foto Catat Makanan di atas alpha17. Alpha20 memperbaiki pembingkaian foto dan konsistensi versi. Hero dan desain tetap.
 
-Hasil pengujian kandidat alpha18 tersedia di [TEST_REPORT.md](docs/TEST_REPORT.md), [log unit](docs/TEST_OUTPUT_ALPHA18.txt), dan [checkpoint](docs/SARING_PROJECT_STATE.md). Bukti alpha17 dan sebelumnya dipertahankan sebagai riwayat, bukan hasil uji baru. Pengujian Node opsional: `node --test tests/*.test.js` dari root.
+Hasil pengujian kandidat alpha20 tersedia di [TEST_REPORT.md](docs/TEST_REPORT.md), [log unit](docs/TEST_OUTPUT_ALPHA20.txt), dan [checkpoint](docs/SARING_PROJECT_STATE.md). Bukti alpha19 dan sebelumnya dipertahankan sebagai riwayat, bukan hasil uji baru. Pengujian Node opsional: `node --test tests/*.test.js` dari root.
 
 Status **ALPHA CANDIDATE**, bukan STABLE. OCR lengkap, katalog porsi, dashboard kebiasaan dan validasi ilmiah belum selesai. Tidak ada deployment publik.
 
@@ -231,11 +233,11 @@ Status **ALPHA CANDIDATE**, bukan STABLE. OCR lengkap, katalog porsi, dashboard 
 
 1. Buka **Sumber, privasi & cadangan** dan unduh cadangan data sebelum memperbarui website.
 2. Gunakan seluruh isi ZIP kandidat untuk memperbarui lingkungan uji. Pertahankan alamat website yang sama agar penyimpanan lokal tetap dapat diakses.
-3. Tutup seluruh tab SARING pada alamat tersebut, buka kembali, dan muat ulang. Periksa indikator versi `v0.7.0-alpha18` dan jumlah 9.810 record bawaan.
+3. Tutup seluruh tab SARING pada alamat tersebut, buka kembali, dan muat ulang. Periksa indikator versi `v0.7.2-alpha20` dan jumlah 9.810 referensi awal dan katalog tambahan.
 4. Uji mode terang/gelap, menu, input formulir, pencarian pangan, panduan, FAQ, footer, dan catatan lama.
 5. Jika versi lama tetap muncul, periksa cache/service worker. Jangan menghapus seluruh data situs atau IndexedDB tanpa cadangan.
 
-Rollback: kembalikan paket `v0.6.4-alpha17` pada lingkungan uji dan perbarui cache. Pemulihan melalui file cadangan mengganti seluruh catatan lokal setelah konfirmasi. Jangan commit file backup pengguna ke repository.
+Rollback: kembalikan paket `v0.7.1-alpha19` pada lingkungan uji dan perbarui cache. Pemulihan melalui file cadangan mengganti seluruh catatan lokal setelah konfirmasi. Jangan commit file backup pengguna ke repository.
 
 ## Privasi dan batasan
 
@@ -263,4 +265,4 @@ Yetti Wira Citerawati SY, S.Pd., S.Gz., M.Pd. (PLP Ahli Muda)
 
 [Website institusi](https://polkesraya.ac.id) · [Jurusan Gizi](https://gizi.polkesraya.ac.id) · [Perpustakaan](https://bibliotec.polkesraya.ac.id)
 
-*SARING v0.7.0-alpha18 · Saring Sebelum Memilih · 2026*
+*SARING v0.7.2-alpha20 · Saring Sebelum Memilih · 2026*

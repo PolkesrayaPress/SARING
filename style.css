@@ -175,7 +175,7 @@ html[data-theme=light] .card:nth-of-type(2n):not(.module):not(.guide-intro){bord
 .photo-tile p{margin:5px 0 10px}
 .photo-tile small a{text-decoration:underline}
 .photo-frame{aspect-ratio:16/9;background:rgba(255,255,254,.08);border:1px solid rgba(255,255,254,.25);border-radius:12px;display:grid;place-items:center;overflow:hidden;margin-bottom:12px;color:#F9F8F7}
-.photo-frame img{display:none;width:100%;height:100%;object-fit:cover}
+.photo-frame img{display:none;width:100%;height:100%;object-fit:cover;object-position:center center}
 .photo-frame.loaded img{display:block;grid-area:1/1}.photo-frame.loaded span{display:none}
 html[data-theme=light] .photo-tile:nth-child(3){background:#E5E2DF;color:#231F20;border-color:#B3AEA8}
 html[data-theme=light] .photo-tile:nth-child(4){background:#E8E1DB;color:#231F20;border-color:#4B4745}
@@ -263,6 +263,7 @@ html[data-theme=light] .daily-panel{background:linear-gradient(120deg,#FFF4EA,#E
 body[data-route=home] .photo-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:12px 0 30px}
 body[data-route=home] .photo-grid .photo-tile:nth-child(n){padding:0;border-radius:15px;overflow:hidden;background:linear-gradient(145deg,#383435,#282526);border-color:#646368;box-shadow:0 5px 14px #0002}
 body[data-route=home] .photo-grid .photo-media{margin:0}.photo-grid .photo-frame{border:0;border-radius:0;aspect-ratio:16/10}.photo-grid .photo-image-link{border-radius:0}
+body[data-route=home] .photo-grid .photo-frame img{object-position:center center}
 body[data-route=home] .photo-grid .photo-action{padding:14px 16px 16px}.action-icon{display:inline-flex;width:30px;height:30px;align-items:center;justify-content:center;color:#FFB68D;margin-bottom:7px}.photo-action h3{font-size:1.06rem;font-weight:800}.photo-action p{font-size:.84rem;line-height:1.65}.photo-cta{font-size:.8rem}
 html[data-theme=light] body[data-route=home] .photo-grid .photo-tile:nth-child(n){background:linear-gradient(145deg,#FFFAF6,#F0E6DE);border-color:#D2C4B9}html[data-theme=light] .action-icon{color:#873810}
 body[data-route=home] .module-grid .card.module{min-height:140px;padding:16px;border-radius:13px;box-shadow:0 4px 12px #0001;border-left-width:1px}body[data-route=home] .module-grid .module-icon{background:#FFDDC9;color:#732C0A;border-radius:9px}body[data-route=home] .module-grid .module strong{font-size:.95rem;line-height:1.4}body[data-route=home] .module-grid .module>span:not(.module-icon){font-size:.84rem;line-height:1.5}
@@ -297,3 +298,8 @@ html[data-theme=light] .editorial-hero.hero{--hero-base:#FCF9F5;background:var(-
  .editorial-hero .hero-photo img{object-fit:cover;object-position:right center}
  .editorial-hero .hero-photo.loaded::after{display:none}
 }
+
+/* Alpha20: portrait diary image, centered bowl in a fixed landscape frame. */
+body[data-route=home] .photo-grid .photo-image-link[href="#diary"] .photo-frame{position:relative;display:grid;isolation:isolate;background:linear-gradient(120deg,#302C2D,#484345);overflow:hidden}
+html[data-theme=light] body[data-route=home] .photo-grid .photo-image-link[href="#diary"] .photo-frame{background:linear-gradient(120deg,#E0DAD5,#F7F3F0)}
+body[data-route=home] .photo-grid .photo-image-link[href="#diary"] .photo-frame.loaded img{position:absolute;inset:0 auto 0 50%;width:62.5%;height:100%;max-width:none;min-width:0;transform:translateX(-50%);object-fit:cover;object-position:50% 76%;display:block}
