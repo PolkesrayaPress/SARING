@@ -1,5 +1,18 @@
 # CHANGELOG
 
+## v0.7.4-alpha22
+
+- Tambah atlas visual 119 aset, metadata berbasis ID dan pemetaan sumber; tidak mengubah data gizi.
+- Tambah tampilan visual di modul 04, foto resep di modul 06, dan pengelola foto satuan/massal (ZIP) dengan ekspor perubahan.
+- Hak publikasi belum dikonfirmasi; kandidat lokal saja.
+
+## v0.7.3-alpha21
+
+- Filter kelengkapan natrium, variasi ejaan pangan lokal, pencarian resep berdasarkan bahan dan status template.
+- Dua belas rujukan TKPI yang ditelusuri ke halaman dan kode pangan, terpisah dari data buku.
+- Pemilihan sumber per bahan dengan konfirmasi dan angka tetap kosong; perubahan satuan mengosongkan jumlah agar tidak ditafsirkan ulang.
+- Peringatan khusus wadi; data, desain, foto, dan penyimpanan lama tetap.
+
 ## v0.7.2-alpha20
 
 - Pembingkaian foto potret Catat Makanan yang menjaga mangkuk tetap utuh dan terpusat tanpa mengubah file foto.

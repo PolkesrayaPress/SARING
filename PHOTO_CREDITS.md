@@ -22,3 +22,6 @@ Alpha16: foto Nasi Sayur Asam juga digunakan kembali pada hero (crop melingkar C
 
 ## Alpha18: foto Catat Makanan
 Foto unggahan pengguna diubah ukuran dan format kompresinya saja menjadi `assets/photos/catatan-makan.webp`. Tidak ada AI generatif. Foto tampak seperti sajian ikan berkuah; tidak menetapkan nama hidangan secara pasti atau mengklaim kandungan natrium. Kredit Fido Cahya dan lisensi CC BY-SA foto lama tidak diterapkan pada foto pengganti. Tiga foto lainnya dan hero tidak berubah.
+
+## Alpha22: Atlas pangan lokal
+Metadata individual berada di `assets/food-atlas/manifest.json`: 101 gambar berlabel Penulis dari buku 2026 (50 pangan, 51 resep), 18 gambar bab bahan pangan PDF 2025 dengan kredit individual belum diketahui. Semua hak penggunaan `pending`. Inventaris dan keputusan penahanan di `docs/ATLAS_SOURCE_INVENTORY.json`. Foto diubah ukuran dan format tanpa AI generatif. Tidak ada klaim verifikasi spesies/fotografer atau izin terbit. Buku 2025 memuat gambar resep bergaya ilustrasi; 24 gambar resep tersebut tidak dimasukkan.

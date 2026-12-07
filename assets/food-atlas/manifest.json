@@ -1,0 +1,1192 @@
+[
+  {
+    "record_id": "dayak-2026-table-1",
+    "path": "assets/food-atlas/dayak-2026-table-1.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.1 Singkong",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "7c5f7511267f18554b8c15ce3a8eb8d3f79309c909fbb0092503ef4546bdaedc"
+  },
+  {
+    "record_id": "dayak-2026-fig-3",
+    "path": "assets/food-atlas/dayak-2026-fig-3.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.3 Kenta",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "b9643255d742c9233fcef358f860ae3ccb126c28b6cedd55eb9f9cc808d20aa8"
+  },
+  {
+    "record_id": "dayak-2026-table-5",
+    "path": "assets/food-atlas/dayak-2026-table-5.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.4 Ikan Jelawat",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "cefd4733757099fdad368076e42b2c4ff84e85f5edd787fc7d07319071858514"
+  },
+  {
+    "record_id": "dayak-2026-table-6",
+    "path": "assets/food-atlas/dayak-2026-table-6.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.5 Ikan Patin",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "3fd358d24b934bcf9a45d16e0bd5ae87f7e8aea2f94149d1c0a169a94f678549"
+  },
+  {
+    "record_id": "dayak-2026-table-8",
+    "path": "assets/food-atlas/dayak-2026-table-8.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.7 Ikan Lais",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "bd26834647ddffd6062ac5636c07d3f93ee4af26261d7bf0d3b1ec9823ec8ca8"
+  },
+  {
+    "record_id": "dayak-2026-table-9",
+    "path": "assets/food-atlas/dayak-2026-table-9.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.8 Ikan Baung",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "82c1c0ec2624f1cb53770c405a31e757f8fcd229ffa961df923c36cf7d41e2a1"
+  },
+  {
+    "record_id": "dayak-2026-table-10",
+    "path": "assets/food-atlas/dayak-2026-table-10.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.9 Ikan Saluang",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "1b6eb223c6e1c4c17fc45735ad1980c5ab04edf33af926b1b75f8146e1f7ddc4"
+  },
+  {
+    "record_id": "dayak-2026-table-11",
+    "path": "assets/food-atlas/dayak-2026-table-11.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.10 Ikan Gabus",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "e801884ab3b27a2b45ebaefd23052595bccae11e592305f645adfac117b25aa1"
+  },
+  {
+    "record_id": "dayak-2026-table-13",
+    "path": "assets/food-atlas/dayak-2026-table-13.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.12 Ikan Asin Sepat Kering",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "79bcd6552e1918b0b68c845a636c5c6b865b72b3877039757f93648b70813878"
+  },
+  {
+    "record_id": "dayak-2026-table-15",
+    "path": "assets/food-atlas/dayak-2026-table-15.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.13 Ikan Asin Gabus",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "0473c27497baf5f1cee3ec007a7cd4af833aab329b662945747134d2edb75609"
+  },
+  {
+    "record_id": "dayak-2026-table-17",
+    "path": "assets/food-atlas/dayak-2026-table-17.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.14 Udang",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "956785ba20bbb5f810f702e07d27d3065f166a4889bde1052950e95fdbd28756"
+  },
+  {
+    "record_id": "dayak-2026-table-18",
+    "path": "assets/food-atlas/dayak-2026-table-18.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.15 Telur Ikan",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "8fb70fbd7868d44d4d5cd711d07b4b832195715f81907ac758a22b0f678d166b"
+  },
+  {
+    "record_id": "dayak-2026-table-19",
+    "path": "assets/food-atlas/dayak-2026-table-19.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.16 Udang Rebon",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "bb6c8232395bd838d973c914d441fb6e9e52a1cc9c2db143e31ab1f6933aeb68"
+  },
+  {
+    "record_id": "dayak-2026-table-20",
+    "path": "assets/food-atlas/dayak-2026-table-20.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.17 Daun Singkong",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "b9865cbe9ba8deae847ff8694cc7adf662702961b8e47fee4f099fb6940239ce"
+  },
+  {
+    "record_id": "dayak-2026-fig-18",
+    "path": "assets/food-atlas/dayak-2026-fig-18.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.18 Daun Singkong Tumbuk",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "da673d002934dbcea5b2e2f84c1bd033aa6af42f90dfe35c29c8b94120164670"
+  },
+  {
+    "record_id": "dayak-2026-table-21",
+    "path": "assets/food-atlas/dayak-2026-table-21.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.19 Daun Pare",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "145b8f122c24b5ea0df343333f0e5ce9e148b3d169f7cc28e8f5b7713bf467ab"
+  },
+  {
+    "record_id": "dayak-2026-table-22",
+    "path": "assets/food-atlas/dayak-2026-table-22.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.20 Daun Waluh",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "7e47d879c6e5090a084ce15b012d719718c3339c9ec02162ac4de93cf9b6912e"
+  },
+  {
+    "record_id": "dayak-2026-table-23",
+    "path": "assets/food-atlas/dayak-2026-table-23.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.21 Genjer",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "1c2345a53d07a75cef249c3cf6876bc2a5fd6097c06e00dd24fd0a87a42ef666"
+  },
+  {
+    "record_id": "dayak-2026-table-24",
+    "path": "assets/food-atlas/dayak-2026-table-24.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.22 Sayur Bajei",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "0156d3a252c0bd42e5e58c5e45b0c1e90428bd4b5976f8411c4f2991a5014ed0"
+  },
+  {
+    "record_id": "dayak-2026-table-25",
+    "path": "assets/food-atlas/dayak-2026-table-25.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.23 Sayur Kalakai",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "baf6f137599c36e8a9b25a616ce87bb87ad85c260d65ec88987d8cf2a44634b4"
+  },
+  {
+    "record_id": "dayak-2026-fig-24",
+    "path": "assets/food-atlas/dayak-2026-fig-24.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.24 Sayur Kanjat",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "aa1e0e488cddf4cba1ad5108144b9a4761f9f98a06d4ee6934ad8fe506d4743d"
+  },
+  {
+    "record_id": "dayak-2026-table-26",
+    "path": "assets/food-atlas/dayak-2026-table-26.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.25 Labu Bligo",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "9dc29b1c83cc6c6bbaaca798e0d632e3848ae0c07e2486d4717bc7f03e98f927"
+  },
+  {
+    "record_id": "dayak-2026-table-27",
+    "path": "assets/food-atlas/dayak-2026-table-27.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.26 Labu air",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "75b684b3166bec2671f131abe255afbb3a292453c32d064482629ff3fb14c023"
+  },
+  {
+    "record_id": "dayak-2026-table-28",
+    "path": "assets/food-atlas/dayak-2026-table-28.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.27 Jantung Pisang",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "39f27c155adfb8179e42306c6fb9dc919a7acb2045989a50777d493c1fcba919"
+  },
+  {
+    "record_id": "dayak-2026-table-29",
+    "path": "assets/food-atlas/dayak-2026-table-29.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.28 Putri Malu",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "23ba05b5a3842e9fc9440fa6ee172f84b598874193a8f13a975b3d2cc94584bb"
+  },
+  {
+    "record_id": "dayak-2026-table-30",
+    "path": "assets/food-atlas/dayak-2026-table-30.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.29 Sawi Dayak",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "54592e7c7d29c679c7feb86de4295690a41e005c8472fbb75d0cc1c47b1ceea2"
+  },
+  {
+    "record_id": "dayak-2026-table-32",
+    "path": "assets/food-atlas/dayak-2026-table-32.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.31 Labu Kuning",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "de6c8a1dfe968d7466c3e75ce31833fb9c78463b5df8b9e68030e601c83c11fc"
+  },
+  {
+    "record_id": "dayak-2026-table-33",
+    "path": "assets/food-atlas/dayak-2026-table-33.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.32 Bawang Suna",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "7b2aca5149d55d9f9623a6aad0dbf5d17d9b9b88396b466f5e00e7faa3f8a350"
+  },
+  {
+    "record_id": "dayak-2026-table-34",
+    "path": "assets/food-atlas/dayak-2026-table-34.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.33 Terong Asam",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "b6026e2404bef8d68df01dbf5fcabe78f5ee9b09bc327c300e91e7fa63bdf2c2"
+  },
+  {
+    "record_id": "dayak-2026-table-35",
+    "path": "assets/food-atlas/dayak-2026-table-35.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.34 Kecombrang",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "6f37e58a95f6d6a1ad34e2f74908e8261159c7e1b2f2e170559e28f0e1d41986"
+  },
+  {
+    "record_id": "dayak-2026-table-36",
+    "path": "assets/food-atlas/dayak-2026-table-36.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.35 Umbut Rotan",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "960f951bc326690df8a6330e175ea41b02b11c5d6f0939aa9765f1870d517240"
+  },
+  {
+    "record_id": "dayak-2026-table-37",
+    "path": "assets/food-atlas/dayak-2026-table-37.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.36 Tekokak",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "e720c5c07d4162a9bec559145ceb3337d963b0bc8b59882e3fbca58cf2e2159a"
+  },
+  {
+    "record_id": "dayak-2026-table-38",
+    "path": "assets/food-atlas/dayak-2026-table-38.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.37 Rebung",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "fbd32e68ce632a9db4567aa52eff249b1a80cb3f88f0f7e1c0d0b84596d6ab3a"
+  },
+  {
+    "record_id": "dayak-2026-table-39",
+    "path": "assets/food-atlas/dayak-2026-table-39.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.38 Bayam",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "f0aec0e73c5b84d9903d1aa1763399e1cfbcef7e2e9c0679799ba0e832b28f5f"
+  },
+  {
+    "record_id": "dayak-2026-table-40",
+    "path": "assets/food-atlas/dayak-2026-table-40.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.39 Kangkung Air",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "cb353f2d299f6fdf117558a5ffa649416a60b865935af5f2428fec5011d716c2"
+  },
+  {
+    "record_id": "dayak-2026-fig-40",
+    "path": "assets/food-atlas/dayak-2026-fig-40.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.40 Kulat Kritip",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "4534a6035f3c110a264cab7ae7f0e389e14b7477cc58669f28e8296a4b5089b4"
+  },
+  {
+    "record_id": "dayak-2026-fig-42",
+    "path": "assets/food-atlas/dayak-2026-fig-42.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.42 Daun Lampinak",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "ccf57deeb422190c6749857137662297836d8b59904e9ceedb8641063aec5d68"
+  },
+  {
+    "record_id": "dayak-2026-table-42",
+    "path": "assets/food-atlas/dayak-2026-table-42.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.43 Gambas",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "a2864d0c86443b8525ef2637ec9693f7f842fce08bec7cb5caf9b8198f49185d"
+  },
+  {
+    "record_id": "dayak-2026-fig-44",
+    "path": "assets/food-atlas/dayak-2026-fig-44.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.44 Bunga Kunyit",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "df68ebebd3214f48fffcf02567134e1fa159421e54c1c511dabb67c148779850"
+  },
+  {
+    "record_id": "dayak-2026-fig-45",
+    "path": "assets/food-atlas/dayak-2026-fig-45.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.45 Jagung Belanda",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "46b4eb1e2548d3a4f0788c545e3d26751a902bf6e167cee094c3198f7be25275"
+  },
+  {
+    "record_id": "dayak-2026-fig-46",
+    "path": "assets/food-atlas/dayak-2026-fig-46.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.46 Tabantal",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "b4bc10f35e4abab79427437dd31c531a7bd6964e978cd10bd4e2efe06a8edc87"
+  },
+  {
+    "record_id": "dayak-2026-fig-47",
+    "path": "assets/food-atlas/dayak-2026-fig-47.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.47 Sulur Keladi",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "56b6e3d30aea2d121ef3a11927b1451fae532718146474f1b439ea28e392d408"
+  },
+  {
+    "record_id": "dayak-2026-table-43",
+    "path": "assets/food-atlas/dayak-2026-table-43.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.48 Timun",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "8aa494c5ddb771118b4e0b47df52fbe3a7159ed90087b9b6aefda07ea95c0b50"
+  },
+  {
+    "record_id": "dayak-2026-table-44",
+    "path": "assets/food-atlas/dayak-2026-table-44.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.49 Buah Cempedak",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "d103c014be845baad94dd049aa83026fc5c320c56a1da9a9fd9f818689c81661"
+  },
+  {
+    "record_id": "dayak-2026-fig-50",
+    "path": "assets/food-atlas/dayak-2026-fig-50.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.50 Mandai",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "c884e2e7db6e7af00264c2da16d01df40c2ea3aa065e9080a66a19e5a91e65df"
+  },
+  {
+    "record_id": "dayak-2026-table-45",
+    "path": "assets/food-atlas/dayak-2026-table-45.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.51 Buah Pisang Kepok",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "5014b49e5db4bee6e16e44d66c8625eaada2c41a5d39372ecddd2ee85c7ff9eb"
+  },
+  {
+    "record_id": "dayak-2026-fig-52",
+    "path": "assets/food-atlas/dayak-2026-fig-52.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.52 Pisang Kapas",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "08db99951ae39f6ed4f06149a95466e442c2bbbd0a5d5cb0958775fef65f97d8"
+  },
+  {
+    "record_id": "dayak-2026-table-46",
+    "path": "assets/food-atlas/dayak-2026-table-46.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.53 Buah Durian",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "6f5ddd25a81856639a0f081b2b45d0c4819da66edaec3e3486501df893e3e015"
+  },
+  {
+    "record_id": "dayak-2026-table-47",
+    "path": "assets/food-atlas/dayak-2026-table-47.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.54 Tempoyak",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "dfb751c776cfb337f6e061f19305a48dc3362923cc72af43fd3316b097390a1b"
+  },
+  {
+    "record_id": "dayak-2026-fig-55",
+    "path": "assets/food-atlas/dayak-2026-fig-55.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 3.55 Wadi",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "033fe5cf48ee2978a17a4b8ea2ab43784a3bfdb4ebf6f3c73647ea3d0e44a483"
+  },
+  {
+    "record_id": "dayak-recipe-2026-1",
+    "path": "assets/food-atlas/dayak-recipe-2026-1.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.1 Nasi Sanga Pundang Sapat (Nasi Goreng Ikan Asin Sepat)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "4709bf6c76c7defa3a955f66b1019f210a77ca87b01cf9e59018ae2b4c8cd5f8"
+  },
+  {
+    "record_id": "dayak-recipe-2026-2",
+    "path": "assets/food-atlas/dayak-recipe-2026-2.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.2 Pulut Inti Enyuh (Nasi Ketan Inti Kelapa)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "598b87267e7f9ca62fcee9ede8ad9fe0a8affb9fee745af9f9b6d8bc4de730ef"
+  },
+  {
+    "record_id": "dayak-recipe-2026-3",
+    "path": "assets/food-atlas/dayak-recipe-2026-3.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.3 Kenta",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "846096180d61b28fa959d6e3a3b572e239fb05761fe208ed194c92c87c5544b8"
+  },
+  {
+    "record_id": "dayak-recipe-2026-4",
+    "path": "assets/food-atlas/dayak-recipe-2026-4.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.4 Juhu Singkah Uwei (Sayur Umbut Rotan)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "ad196ddda1d8393a82527e91e15935dc6a75f2489f13f36f9ea73dd2900e6fd7"
+  },
+  {
+    "record_id": "dayak-recipe-2026-5",
+    "path": "assets/food-atlas/dayak-recipe-2026-5.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.5 Juhu Asem Tampuyak Lauk Patin (Sayur Asam Tempoyak Ikan Patin)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "2227d2ce5a67f60fa015008a6753f58df7b9e1bf0571392c4c4a04c7e7449728"
+  },
+  {
+    "record_id": "dayak-recipe-2026-6",
+    "path": "assets/food-atlas/dayak-recipe-2026-6.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.6 Sangan Saluang (Goreng Ikan Saluang)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "024fa02977f465b0c20080bcf11c4f035f18ddc4fae4c7a749b10005c6648761"
+  },
+  {
+    "record_id": "dayak-recipe-2026-7",
+    "path": "assets/food-atlas/dayak-recipe-2026-7.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.7 Tuup Lauk Saluang (Ungkep Ikan Saluang)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "657ba0da66ad75b790f5a481108eba5faea1d2e0e855d8447ca55027880d9b1f"
+  },
+  {
+    "record_id": "dayak-recipe-2026-8",
+    "path": "assets/food-atlas/dayak-recipe-2026-8.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.8 Sangan Wadi Lauk Patin (Goreng Wadi Ikan Patin)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "2bf52109e5527060e7b5877c6efab98f81916e82cd64520eff1789fe17cf6962"
+  },
+  {
+    "record_id": "dayak-recipe-2026-9",
+    "path": "assets/food-atlas/dayak-recipe-2026-9.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.9 Sangan Lauk Lais (Goreng Ikan Lais)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "44a80b84d192168c41f2979e2dcf5b164dc3dab13bb506ef0f6ef40043e1336d"
+  },
+  {
+    "record_id": "dayak-recipe-2026-10",
+    "path": "assets/food-atlas/dayak-recipe-2026-10.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.10 Burup Lauk Lais (Tanak Ikan Lais)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "d4cb54010af944d1e8e8aa4ff54a119d75ae3ccc04a00d6a21428e116beac3c4"
+  },
+  {
+    "record_id": "dayak-recipe-2026-11",
+    "path": "assets/food-atlas/dayak-recipe-2026-11.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.11 Juhu Lauk Lais (Sayur Lauk Lais)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "6e6831e75d89062fba175362682a98a5ecfabc11f8d152fa02a7613bb0dd7501"
+  },
+  {
+    "record_id": "dayak-recipe-2026-12",
+    "path": "assets/food-atlas/dayak-recipe-2026-12.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.12 Hampap Kujang Pundang Haruan (Sayur Santan Keladi Ikan Asin Gabus)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "6a4b9011b9eeaf7fcdea44612e033744f2951cf73ed975182d7de05bf37fe803"
+  },
+  {
+    "record_id": "dayak-recipe-2026-13",
+    "path": "assets/food-atlas/dayak-recipe-2026-13.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.13 Hampap Kujang Pundang Telang (Sayur Santan Keladi Ikan Asin Telang)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "f010900c333c94178f41cd90a037a92f4014d5c8c7738da693e0265d773d4650"
+  },
+  {
+    "record_id": "dayak-recipe-2026-14",
+    "path": "assets/food-atlas/dayak-recipe-2026-14.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.14 Tumis Bajei Lauk Wadi (Tumis Pakis Ikan Wadi)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "c82b36be580cc9e5b94692fcc43000f2200205952453ed77366271aa8525faa6"
+  },
+  {
+    "record_id": "dayak-recipe-2026-15",
+    "path": "assets/food-atlas/dayak-recipe-2026-15.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.15 Juhu Keruh Kujang (Sayur Karuh Keladi)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "dc8da1fbecb056b8cbbc39c490daddc3b08b7d043d7703d245e0c8382e793cd7"
+  },
+  {
+    "record_id": "dayak-recipe-2026-16",
+    "path": "assets/food-atlas/dayak-recipe-2026-16.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.16 Juhu Ujau Dahuyan Lauk Baung (Sayur Rebung Durian Ikan Baung)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "52e71e11893370f0b964e36a4a0d3519086d2d2c564655b985503cac203b5bff"
+  },
+  {
+    "record_id": "dayak-recipe-2026-17",
+    "path": "assets/food-atlas/dayak-recipe-2026-17.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.17 Juhu Kocok Korok (Sayur Campursari)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "24e524a7bff04d73e10cf5b4e67a222ef214b3054644ab7637a568c745191f62"
+  },
+  {
+    "record_id": "dayak-recipe-2026-18",
+    "path": "assets/food-atlas/dayak-recipe-2026-18.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.18 Juhu Dawen Baluh Basantan (Sayur Santan Daun Labu Kuning)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "5bf1c4e2c5ea63ee34859f192fef5d8e27069133ab72d2b943dc514806110b87"
+  },
+  {
+    "record_id": "dayak-recipe-2026-19",
+    "path": "assets/food-atlas/dayak-recipe-2026-19.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.19 Tumis Dawen Baluh (Tumis Daun Labu Kuning)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "8dd7ca21bd8224d62a961bf8f179e084ef5aa2ba428d9eabc72cf56464fd4e46"
+  },
+  {
+    "record_id": "dayak-recipe-2026-20",
+    "path": "assets/food-atlas/dayak-recipe-2026-20.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.20 Juhu Sahang Botong Pundang Haruan (Sayur Labu Bligo Ikan Asin Gabus)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "ce4a9e0be0b62e6d0bd12c26881f47ba4936d40a17a7a0ec281b526529cefe55"
+  },
+  {
+    "record_id": "dayak-recipe-2026-21",
+    "path": "assets/food-atlas/dayak-recipe-2026-21.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.21 Sop Takuluk Jelawat (Sop Kepala Jelawat)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "b35ebc06c273d17939d78f03c5190ed42c2f6e5bee7fd3bda4bdf7edbc5fb7ba"
+  },
+  {
+    "record_id": "dayak-recipe-2026-22",
+    "path": "assets/food-atlas/dayak-recipe-2026-22.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.22 Sayur Santan Umbut Nange",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "8f3696c2b8f55799489d4f5ae2b45f530dbaed122e0b9c367d39eb3cacac6d87"
+  },
+  {
+    "record_id": "dayak-recipe-2026-23",
+    "path": "assets/food-atlas/dayak-recipe-2026-23.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.23 Sayur Asem Segau Takuluk Jelawat (Sayur Asam Sawi Kepala Jelawat)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "2a65cca2f5191c701c6de003d93847a59613ff26546436ceeb7f23a328dc8c7f"
+  },
+  {
+    "record_id": "dayak-recipe-2026-24",
+    "path": "assets/food-atlas/dayak-recipe-2026-24.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.24 Kalampis Lauk Jelawat (Pepes Ikan Jelawat)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "4a1125ee8c1d0b9e5d5faccbae03689e6760bea0c216252b12cfd6f9deb8377f"
+  },
+  {
+    "record_id": "dayak-recipe-2026-25",
+    "path": "assets/food-atlas/dayak-recipe-2026-25.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.25 Baung Bakar",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "f38ca77a347dfcb976bd6884a12dfac82d2028baf01bc678533681383cf88315"
+  },
+  {
+    "record_id": "dayak-recipe-2026-26",
+    "path": "assets/food-atlas/dayak-recipe-2026-26.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.26 Juhu Bahenda Manuk Kampung (Ayam Kampung Kuah Kuning)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "32a4ba107ad45126da9874079f9a0a99932b3b3b3cfd73883a7dbc13995ddd81"
+  },
+  {
+    "record_id": "dayak-recipe-2026-27",
+    "path": "assets/food-atlas/dayak-recipe-2026-27.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.27 Luntuh Manuk Kampung (Rebus Ayam Kampung)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "73d0888b6383705202b5d449632414239f374babcc94f1504a31ddccefda44cf"
+  },
+  {
+    "record_id": "dayak-recipe-2026-28",
+    "path": "assets/food-atlas/dayak-recipe-2026-28.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.28 Empal Lauk Belida (Empal Ikan Pipih)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "f115369961c8eb40f004d89f3220a46cdec4b8aeddca6a0354c8d097a26ca220"
+  },
+  {
+    "record_id": "dayak-recipe-2026-29",
+    "path": "assets/food-atlas/dayak-recipe-2026-29.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.29 Juhu Tanteluh Lauk (Sayur Telur Ikan)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "7a5313780334da759f62e5cde7b2b8ee5fd50f43220075d5b26074036c239f29"
+  },
+  {
+    "record_id": "dayak-recipe-2026-30",
+    "path": "assets/food-atlas/dayak-recipe-2026-30.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.30 Ampal Undang Papai (Empal Udang Rebon )",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "d6e0541009a6d21f4a1495d4eaa093d13b0c2d2d55e345e7cd81ea3f05c56b28"
+  },
+  {
+    "record_id": "dayak-recipe-2026-31",
+    "path": "assets/food-atlas/dayak-recipe-2026-31.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.31 Tumis Kalakai",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "9ebb5ac97466655302167741d04ad576c28a08a69474c74012523254d7366ee4"
+  },
+  {
+    "record_id": "dayak-recipe-2026-32",
+    "path": "assets/food-atlas/dayak-recipe-2026-32.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.32 Juhu Kalakai",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "7177e3d9c97d986e7b2355a7d12fff50c3c7ccde870129f0b196d9a8e0a8f3f5"
+  },
+  {
+    "record_id": "dayak-recipe-2026-33",
+    "path": "assets/food-atlas/dayak-recipe-2026-33.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.33 Tepen Dawen Jawau Rimbang Pipit (Singkong Tumbuk Tekokak)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "873dfdbcf4124d3d35b804f60fc20ee02b7f9182abe4d82a583b2868d4d12ced"
+  },
+  {
+    "record_id": "dayak-recipe-2026-34",
+    "path": "assets/food-atlas/dayak-recipe-2026-34.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.34 Tepen Dawen Jawau Singkah Potok (Daung Singkong Tumbuk Kecombrang)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "b42cde524301856a4a6bcab7e711d8c588f58841d5e21bf3a69c76e38c76f0d8"
+  },
+  {
+    "record_id": "dayak-recipe-2026-35",
+    "path": "assets/food-atlas/dayak-recipe-2026-35.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.35 Tumis Kanjat",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "b1c27b3870330df229d6ba953dc97a48138f01323a9a0a415cf758c56c575363"
+  },
+  {
+    "record_id": "dayak-recipe-2026-36",
+    "path": "assets/food-atlas/dayak-recipe-2026-36.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.36 Tumis Kulat Kritip (Tumis Jamur Kritip)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "4340ea45f7c1991c26baab713cbb7fd21c41aa0aa34acee8004575a3829e40d9"
+  },
+  {
+    "record_id": "dayak-recipe-2026-37",
+    "path": "assets/food-atlas/dayak-recipe-2026-37.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.37 Oseng Sulur Keladi",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "0dba37a759492db5602cdf4e1bad32484a88920e868c85e57ba697c8d1afff6a"
+  },
+  {
+    "record_id": "dayak-recipe-2026-38",
+    "path": "assets/food-atlas/dayak-recipe-2026-38.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.38 Oseng Sulur Terong Pipit",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "67f12ba468f5796103e210c4b157277d5795881317d89bf3d3a073ef42419407"
+  },
+  {
+    "record_id": "dayak-recipe-2026-39",
+    "path": "assets/food-atlas/dayak-recipe-2026-39.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.39 Juhu Sulur Keladi Basantan (Sayur Santan Sulur)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "f2f7f217256c8e870cfc2aacf8d18338a8274e792233263b4f90ee52eb35fcfe"
+  },
+  {
+    "record_id": "dayak-recipe-2026-40",
+    "path": "assets/food-atlas/dayak-recipe-2026-40.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.40 Oseng Genjer",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "82ba1ef06d491c852f36d20cc18cfcb5abe1067a84be9283c95e7b439e409711"
+  },
+  {
+    "record_id": "dayak-recipe-2026-41",
+    "path": "assets/food-atlas/dayak-recipe-2026-41.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.41 Tumis Garut Bilungka (Tumis Timun)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "dca8ea946cb870e874876dd52eb381719fe9a4674831ab97773b910ceb21015e"
+  },
+  {
+    "record_id": "dayak-recipe-2026-42",
+    "path": "assets/food-atlas/dayak-recipe-2026-42.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.42 Oseng Tabantal",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "5a1366ab831bf8dde0ff5ad1c312987c5fcc7d0b1a65849bffd33f194a363f48"
+  },
+  {
+    "record_id": "dayak-recipe-2026-43",
+    "path": "assets/food-atlas/dayak-recipe-2026-43.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.43 Sangan Tampuyak (Goreng Tempoyak)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "8dd56f8a93c43e14f483f3ef40a6257f04a67ebeb25a931116f2fcbf26a68229"
+  },
+  {
+    "record_id": "dayak-recipe-2026-44",
+    "path": "assets/food-atlas/dayak-recipe-2026-44.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.44 Juhu Bajei (Sayur Pakis)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "f56f6a74caa862f59ba87d3661c55b29c8f1accc8441b4405bfa2869b055e1bc"
+  },
+  {
+    "record_id": "dayak-recipe-2026-45",
+    "path": "assets/food-atlas/dayak-recipe-2026-45.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.45 Oseng Ujau (Oseng Rebung)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "924319995f7ccd395e712d1b52a842415108fdaf94d73f513037b4175a18b9b9"
+  },
+  {
+    "record_id": "dayak-recipe-2026-46",
+    "path": "assets/food-atlas/dayak-recipe-2026-46.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.46 Sangan Mandai (Goreng Mandai)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "c80f4a089c4c7c4dd6aa526a90f43e0a4f73023980561676901f6367abdf4352"
+  },
+  {
+    "record_id": "dayak-recipe-2026-47",
+    "path": "assets/food-atlas/dayak-recipe-2026-47.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.47 Oseng Mandai",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "75298c2b9db8e8cee6dc4e81aa8b321d756c4d726cd608e92990af67159436af"
+  },
+  {
+    "record_id": "dayak-recipe-2026-48",
+    "path": "assets/food-atlas/dayak-recipe-2026-48.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.48 Kandas Sarai",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "21fc55e6ceeaf84f3d50a87c595dfea193ae07016ce71499ffbe195af88c6abe"
+  },
+  {
+    "record_id": "dayak-recipe-2026-49",
+    "path": "assets/food-atlas/dayak-recipe-2026-49.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.49 Sambal Suna",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "a794ea97b77f0d555778b2ebc501d561e07aa335497d3b992d5705fedac091de"
+  },
+  {
+    "record_id": "dayak-recipe-2026-50",
+    "path": "assets/food-atlas/dayak-recipe-2026-50.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.50 Sambal Kambang Henda (Sambal Bunga Kunyit)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "1cb1d3d8da91cf7579b3f2c6009db3e4b52d571e682badb5ba7c7b2412647bfb"
+  },
+  {
+    "record_id": "dayak-recipe-2026-51",
+    "path": "assets/food-atlas/dayak-recipe-2026-51.webp",
+    "credit": "Penulis (sesuai keterangan buku)",
+    "source": "Warisan Pangan Dayak Kalimantan Tengah (2026)",
+    "ref": "Gambar 4.51 Sambal Rimbang (Sambal Terong Asam)",
+    "rights": "pending",
+    "kind": "recipe",
+    "sha256": "f21875abd3c1540a9c1e277159855e20ede3dda33c3a19bec4aa74b20aa9646b"
+  },
+  {
+    "record_id": "dayak-2025-food-3",
+    "path": "assets/food-atlas/dayak-2025-food-3.webp",
+    "credit": "Kredit individual belum diketahui",
+    "source": "Dari Huma ke Dapur (2025)",
+    "ref": "PDF halaman 82, cetak 70",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "1d70387fab37f224f7bd1aebe0cb2406996e33762888ec668ea170f003895e67"
+  },
+  {
+    "record_id": "dayak-2025-food-4",
+    "path": "assets/food-atlas/dayak-2025-food-4.webp",
+    "credit": "Kredit individual belum diketahui",
+    "source": "Dari Huma ke Dapur (2025)",
+    "ref": "PDF halaman 84, cetak 72",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "f72945999d91f1d17ed8ca42ae65a1383be45b03539e2f5c5a643c02432ddc80"
+  },
+  {
+    "record_id": "dayak-2025-food-5",
+    "path": "assets/food-atlas/dayak-2025-food-5.webp",
+    "credit": "Kredit individual belum diketahui",
+    "source": "Dari Huma ke Dapur (2025)",
+    "ref": "PDF halaman 86, cetak 74",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "4643fafe4c86b9bee7db548da758bca915c74747e90cca7d1246870b2984ae30"
+  },
+  {
+    "record_id": "dayak-2025-food-6",
+    "path": "assets/food-atlas/dayak-2025-food-6.webp",
+    "credit": "Kredit individual belum diketahui",
+    "source": "Dari Huma ke Dapur (2025)",
+    "ref": "PDF halaman 90, cetak 78",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "93fcf65fbbb5f20e5c9d5f1970ad2d8b3e728683e66aa65e138615ee87408b2b"
+  },
+  {
+    "record_id": "dayak-2025-food-7",
+    "path": "assets/food-atlas/dayak-2025-food-7.webp",
+    "credit": "Kredit individual belum diketahui",
+    "source": "Dari Huma ke Dapur (2025)",
+    "ref": "PDF halaman 92, cetak 80",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "17e3dd3c5cea3752a22f1d6e5a7f5e54fe8b77c1689d10a129e4bcfdc68ab828"
+  },
+  {
+    "record_id": "dayak-2025-food-8",
+    "path": "assets/food-atlas/dayak-2025-food-8.webp",
+    "credit": "Kredit individual belum diketahui",
+    "source": "Dari Huma ke Dapur (2025)",
+    "ref": "PDF halaman 94, cetak 82",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "299f0cdc4fd0901198e1198079da6f81a7ad229d658928ac33dc4cc9e84b8afb"
+  },
+  {
+    "record_id": "dayak-2025-food-9",
+    "path": "assets/food-atlas/dayak-2025-food-9.webp",
+    "credit": "Kredit individual belum diketahui",
+    "source": "Dari Huma ke Dapur (2025)",
+    "ref": "PDF halaman 97, cetak 85",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "57249008a5fe9cf8cf24e93072e0656014727796e5a789390b0e729b0aec0346"
+  },
+  {
+    "record_id": "dayak-2025-food-12",
+    "path": "assets/food-atlas/dayak-2025-food-12.webp",
+    "credit": "Kredit individual belum diketahui",
+    "source": "Dari Huma ke Dapur (2025)",
+    "ref": "PDF halaman 104, cetak 92",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "8295b7e5c5325b8d5a00364ab5cc9f6f4b0abb5d6fee9d05e0365dde60fb3e79"
+  },
+  {
+    "record_id": "dayak-2025-food-14",
+    "path": "assets/food-atlas/dayak-2025-food-14.webp",
+    "credit": "Kredit individual belum diketahui",
+    "source": "Dari Huma ke Dapur (2025)",
+    "ref": "PDF halaman 106, cetak 94",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "4b112c4babbccfc0fc6688deaede646fe551d26b5c608da1f3f5da4345acc0a3"
+  },
+  {
+    "record_id": "dayak-2025-food-17",
+    "path": "assets/food-atlas/dayak-2025-food-17.webp",
+    "credit": "Kredit individual belum diketahui",
+    "source": "Dari Huma ke Dapur (2025)",
+    "ref": "PDF halaman 112, cetak 100",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "694b2d5d88def3f78de378537ab04e72a4a974c72db64789bb5e718ddf027327"
+  },
+  {
+    "record_id": "dayak-2025-food-18",
+    "path": "assets/food-atlas/dayak-2025-food-18.webp",
+    "credit": "Kredit individual belum diketahui",
+    "source": "Dari Huma ke Dapur (2025)",
+    "ref": "PDF halaman 115, cetak 103",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "7a32932feec3a8492e233423e36af64a750eedad8d633eaaf47cc3b914acf6ff"
+  },
+  {
+    "record_id": "dayak-2025-food-19",
+    "path": "assets/food-atlas/dayak-2025-food-19.webp",
+    "credit": "Kredit individual belum diketahui",
+    "source": "Dari Huma ke Dapur (2025)",
+    "ref": "PDF halaman 117, cetak 105",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "61ef6de074b271e6cd17b700401178513561a28247d5b2f700339df94caa1046"
+  },
+  {
+    "record_id": "dayak-2025-food-20",
+    "path": "assets/food-atlas/dayak-2025-food-20.webp",
+    "credit": "Kredit individual belum diketahui",
+    "source": "Dari Huma ke Dapur (2025)",
+    "ref": "PDF halaman 119, cetak 107",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "8433a8ff7d1a078b0aea985ef60d1d167f57caaa7110dcb084b711f673c08714"
+  },
+  {
+    "record_id": "dayak-2025-food-21",
+    "path": "assets/food-atlas/dayak-2025-food-21.webp",
+    "credit": "Kredit individual belum diketahui",
+    "source": "Dari Huma ke Dapur (2025)",
+    "ref": "PDF halaman 122, cetak 110",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "f3d07689205b7fbf3b93f838c24d9146dced5ec376fd470fb786cb9a8bfd07e8"
+  },
+  {
+    "record_id": "dayak-2025-food-22",
+    "path": "assets/food-atlas/dayak-2025-food-22.webp",
+    "credit": "Kredit individual belum diketahui",
+    "source": "Dari Huma ke Dapur (2025)",
+    "ref": "PDF halaman 125, cetak 113",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "ed917e4606de34134490e592d89d332b37cf9dcc160b49fbcd70e0bd6caefaf6"
+  },
+  {
+    "record_id": "dayak-2025-food-23",
+    "path": "assets/food-atlas/dayak-2025-food-23.webp",
+    "credit": "Kredit individual belum diketahui",
+    "source": "Dari Huma ke Dapur (2025)",
+    "ref": "PDF halaman 127, cetak 115",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "54b621ef07a89c2e6a51142d1265f37ead6919196bf9f89ed686afd1de81befc"
+  },
+  {
+    "record_id": "dayak-2025-food-24",
+    "path": "assets/food-atlas/dayak-2025-food-24.webp",
+    "credit": "Kredit individual belum diketahui",
+    "source": "Dari Huma ke Dapur (2025)",
+    "ref": "PDF halaman 131, cetak 119",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "544d8261215af20035fc6ed1996c5b0020b5f0018ab1239294761ee42e5f89bc"
+  },
+  {
+    "record_id": "dayak-2025-food-25",
+    "path": "assets/food-atlas/dayak-2025-food-25.webp",
+    "credit": "Kredit individual belum diketahui",
+    "source": "Dari Huma ke Dapur (2025)",
+    "ref": "PDF halaman 134, cetak 122",
+    "rights": "pending",
+    "kind": "food",
+    "sha256": "da0f042f4bcf8737d214d42337ef481b98567cd94f0433d86501006281b02097"
+  }
+]

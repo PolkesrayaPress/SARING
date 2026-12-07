@@ -35,3 +35,9 @@ Sumber: `produk_indonesia.csv`, unggahan pengguna. 9.266 baris dengan barcode un
 - Warisan Pangan Dayak Kalimantan Tengah: 51 Resep dan Profil Gizi (Yetti Wira Citerawati SY dan Anisa Silvianti, naskah 2026), Bab III–IV.
 - Dari Huma ke Dapur: Filosofi dan Cita Rasa Masakan Khas Dayak Kalimantan Tengah (penulis sama, Polkesraya Press, 2025, E-ISBN 978-623-89899-0-4), Bab resep dan bahan lokal.
 - 85 entri pangan (68 profil, 17 identitas); 75 entri contoh resep; varian edisi disimpan terpisah. Tabel/halaman dan basis sumber disimpan pada record. Nilai gizi adalah angka yang dilaporkan sumber, tidak diverifikasi ilmiah; padanan dan data kosong dipertahankan. Tidak menyalin narasi buku atau mengimpor dokumen asli ke aplikasi. Izin redistribusi belum dikonfirmasi.
+
+## Alpha21: indeks rujukan TKPI terpilih
+`local-intelligence.js` memuat 12 baris yang disalin dari PDF unggahan `TKPI Final 30April2018 Katalog.pdf`, diperiksa terhadap kolom NATRIUM (mg per 100 g BDD) pada hasil render halaman. Tidak dimasukkan kembali ke katalog utama untuk menghindari duplikasi, tidak mengganti angka buku, tidak dipakai otomatis. Lihat `docs/AUDIT_PANGAN_LOKAL_ALPHA21.md`. Hak redistribusi masih perlu dipastikan.
+
+## Alpha22: Metadata atlas visual
+Foto hanya aset edukasi terpisah. Tidak menambah atau mengubah nilai natrium maupun profil gizi; identitas berdasarkan judul/keterangan dokumen. Hak publikasi belum dikonfirmasi.
