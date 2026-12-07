@@ -1,0 +1,7 @@
+B21-01 local search, status, source code PASS
+B21-02 recipe filters, blocked recipes, manual source and unit protection PASS
+B21-03 layout PASS 1440 light
+B21-03 layout PASS 1440 dark
+B21-03 layout PASS 390 light
+B21-03 layout PASS 390 dark
+PAGE ERRORS []

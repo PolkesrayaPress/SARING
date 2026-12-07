@@ -1,0 +1,306 @@
+{
+  "excluded": [
+    {
+      "ref": "Gambar 3.6 Ikan Belida",
+      "credit": "Sumber Foto: https://www.mascota.eu.org/2020/08/jenis-ikan-belida.html",
+      "reason": "Sumber pihak ketiga atau pemetaan belum pasti"
+    },
+    {
+      "ref": "Gambar 3.11 Ikan Sepat",
+      "credit": "Sumber Foto: https://rri.co.id/pekanbaru/berita-lain/1528427/kandungan-istimewa-ikan-sepat-rawa",
+      "reason": "Sumber pihak ketiga atau pemetaan belum pasti"
+    },
+    {
+      "ref": "Gambar 3.30 Belimbing Wuluh",
+      "credit": "Sumber Foto: https://www.astronauts.id/",
+      "reason": "Sumber pihak ketiga atau pemetaan belum pasti"
+    },
+    {
+      "ref": "Gambar 3.41 Jamur kuping",
+      "credit": "Sumber Foto: https://hellosehat.com/nutrisi/fakta-gizi/manfaat-jamur-kuping/",
+      "reason": "Sumber pihak ketiga atau pemetaan belum pasti"
+    },
+    {
+      "ref": "PDF 77",
+      "record_id": "dayak-2025-food-1",
+      "reason": "Lebih dari satu gambar atau tidak ada gambar"
+    },
+    {
+      "record_id": "dayak-2026-table-2",
+      "ref": "Gambar 3.2 Talas",
+      "reason": "Foto memperlihatkan tangkai, bukan umbi yang dapat dikonfirmasi"
+    }
+  ],
+  "pdf_candidates": [
+    {
+      "record_id": "dayak-recipe-2025-1",
+      "page": 28,
+      "xref": 139,
+      "decision": "hold: provenance/representation not confirmed"
+    },
+    {
+      "record_id": "dayak-recipe-2025-2",
+      "page": 30,
+      "xref": 145,
+      "decision": "hold: provenance/representation not confirmed"
+    },
+    {
+      "record_id": "dayak-recipe-2025-3",
+      "page": 32,
+      "xref": 151,
+      "decision": "hold: provenance/representation not confirmed"
+    },
+    {
+      "record_id": "dayak-recipe-2025-4",
+      "page": 34,
+      "xref": 162,
+      "decision": "hold: provenance/representation not confirmed"
+    },
+    {
+      "record_id": "dayak-recipe-2025-5",
+      "page": 36,
+      "xref": 172,
+      "decision": "hold: provenance/representation not confirmed"
+    },
+    {
+      "record_id": "dayak-recipe-2025-6",
+      "page": 38,
+      "xref": 178,
+      "decision": "hold: provenance/representation not confirmed"
+    },
+    {
+      "record_id": "dayak-recipe-2025-7",
+      "page": 40,
+      "xref": 184,
+      "decision": "hold: provenance/representation not confirmed"
+    },
+    {
+      "record_id": "dayak-recipe-2025-8",
+      "page": 42,
+      "xref": 190,
+      "decision": "hold: provenance/representation not confirmed"
+    },
+    {
+      "record_id": "dayak-recipe-2025-9",
+      "page": 44,
+      "xref": 196,
+      "decision": "hold: provenance/representation not confirmed"
+    },
+    {
+      "record_id": "dayak-recipe-2025-10",
+      "page": 46,
+      "xref": 202,
+      "decision": "hold: provenance/representation not confirmed"
+    },
+    {
+      "record_id": "dayak-recipe-2025-11",
+      "page": 48,
+      "xref": 208,
+      "decision": "hold: provenance/representation not confirmed"
+    },
+    {
+      "record_id": "dayak-recipe-2025-12",
+      "page": 50,
+      "xref": 214,
+      "decision": "hold: provenance/representation not confirmed"
+    },
+    {
+      "record_id": "dayak-recipe-2025-13",
+      "page": 52,
+      "xref": 220,
+      "decision": "hold: provenance/representation not confirmed"
+    },
+    {
+      "record_id": "dayak-recipe-2025-14",
+      "page": 54,
+      "xref": 226,
+      "decision": "hold: provenance/representation not confirmed"
+    },
+    {
+      "record_id": "dayak-recipe-2025-15",
+      "page": 56,
+      "xref": 232,
+      "decision": "hold: provenance/representation not confirmed"
+    },
+    {
+      "record_id": "dayak-recipe-2025-16",
+      "page": 58,
+      "xref": 238,
+      "decision": "hold: provenance/representation not confirmed"
+    },
+    {
+      "record_id": "dayak-recipe-2025-17",
+      "page": 60,
+      "xref": 244,
+      "decision": "hold: provenance/representation not confirmed"
+    },
+    {
+      "record_id": "dayak-recipe-2025-18",
+      "page": 62,
+      "xref": 250,
+      "decision": "hold: provenance/representation not confirmed"
+    },
+    {
+      "record_id": "dayak-recipe-2025-19",
+      "page": 64,
+      "xref": 256,
+      "decision": "hold: provenance/representation not confirmed"
+    },
+    {
+      "record_id": "dayak-recipe-2025-20",
+      "page": 66,
+      "xref": 262,
+      "decision": "hold: provenance/representation not confirmed"
+    },
+    {
+      "record_id": "dayak-recipe-2025-21",
+      "page": 68,
+      "xref": 268,
+      "decision": "hold: provenance/representation not confirmed"
+    },
+    {
+      "record_id": "dayak-recipe-2025-22",
+      "page": 70,
+      "xref": 274,
+      "decision": "hold: provenance/representation not confirmed"
+    },
+    {
+      "record_id": "dayak-recipe-2025-23",
+      "page": 72,
+      "xref": 280,
+      "decision": "hold: provenance/representation not confirmed"
+    },
+    {
+      "record_id": "dayak-recipe-2025-24",
+      "page": 74,
+      "xref": 286,
+      "decision": "hold: provenance/representation not confirmed"
+    },
+    {
+      "record_id": "dayak-2025-food-3",
+      "page": 82,
+      "xref": 312,
+      "decision": "local review only: matched page title; origin unverified"
+    },
+    {
+      "record_id": "dayak-2025-food-4",
+      "page": 84,
+      "xref": 317,
+      "decision": "local review only: matched page title; origin unverified"
+    },
+    {
+      "record_id": "dayak-2025-food-5",
+      "page": 86,
+      "xref": 322,
+      "decision": "local review only: matched page title; origin unverified"
+    },
+    {
+      "record_id": "dayak-2025-food-6",
+      "page": 90,
+      "xref": 331,
+      "decision": "local review only: matched page title; origin unverified"
+    },
+    {
+      "record_id": "dayak-2025-food-7",
+      "page": 92,
+      "xref": 336,
+      "decision": "local review only: matched page title; origin unverified"
+    },
+    {
+      "record_id": "dayak-2025-food-8",
+      "page": 94,
+      "xref": 341,
+      "decision": "local review only: matched page title; origin unverified"
+    },
+    {
+      "record_id": "dayak-2025-food-9",
+      "page": 97,
+      "xref": 348,
+      "decision": "local review only: matched page title; origin unverified"
+    },
+    {
+      "record_id": "dayak-2025-food-11",
+      "page": 99,
+      "xref": 353,
+      "decision": "hold: provenance/representation not confirmed"
+    },
+    {
+      "record_id": "dayak-2025-food-12",
+      "page": 104,
+      "xref": 365,
+      "decision": "local review only: matched page title; origin unverified"
+    },
+    {
+      "record_id": "dayak-2025-food-13",
+      "page": 102,
+      "xref": 360,
+      "decision": "hold: provenance/representation not confirmed"
+    },
+    {
+      "record_id": "dayak-2025-food-14",
+      "page": 106,
+      "xref": 370,
+      "decision": "local review only: matched page title; origin unverified"
+    },
+    {
+      "record_id": "dayak-2025-food-16",
+      "page": 110,
+      "xref": 381,
+      "decision": "hold: provenance/representation not confirmed"
+    },
+    {
+      "record_id": "dayak-2025-food-17",
+      "page": 112,
+      "xref": 386,
+      "decision": "local review only: matched page title; origin unverified"
+    },
+    {
+      "record_id": "dayak-2025-food-18",
+      "page": 115,
+      "xref": 393,
+      "decision": "local review only: matched page title; origin unverified"
+    },
+    {
+      "record_id": "dayak-2025-food-19",
+      "page": 117,
+      "xref": 398,
+      "decision": "local review only: matched page title; origin unverified"
+    },
+    {
+      "record_id": "dayak-2025-food-20",
+      "page": 119,
+      "xref": 403,
+      "decision": "local review only: matched page title; origin unverified"
+    },
+    {
+      "record_id": "dayak-2025-food-21",
+      "page": 122,
+      "xref": 410,
+      "decision": "local review only: matched page title; origin unverified"
+    },
+    {
+      "record_id": "dayak-2025-food-22",
+      "page": 125,
+      "xref": 417,
+      "decision": "local review only: matched page title; origin unverified"
+    },
+    {
+      "record_id": "dayak-2025-food-23",
+      "page": 127,
+      "xref": 422,
+      "decision": "local review only: matched page title; origin unverified"
+    },
+    {
+      "record_id": "dayak-2025-food-24",
+      "page": 131,
+      "xref": 431,
+      "decision": "local review only: matched page title; origin unverified"
+    },
+    {
+      "record_id": "dayak-2025-food-25",
+      "page": 134,
+      "xref": 438,
+      "decision": "local review only: matched page title; origin unverified"
+    }
+  ]
+}
