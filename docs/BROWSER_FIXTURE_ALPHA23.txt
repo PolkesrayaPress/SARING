@@ -1,0 +1,13 @@
+B23-01 layout 1440 light PASS
+B23-01 layout 1440 dark PASS
+B23-01 layout 1100 light PASS
+B23-01 layout 1100 dark PASS
+B23-01 layout 768 light PASS
+B23-01 layout 768 dark PASS
+B23-01 layout 390 light PASS
+B23-01 layout 390 dark PASS
+B23-02 contribution trace and percentage PASS
+B23-03 stale result and unknown handling PASS
+B23-04 manual unit and basis guard PASS
+B23-05 local recipe ID, sources and blocked template PASS
+PAGE ERRORS []

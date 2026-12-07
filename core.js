@@ -1,5 +1,5 @@
-/* SARING deterministic engine, v0.7.4-alpha22 */
-export const VERSION='0.7.4-alpha22', LIMIT=2000;
+/* SARING deterministic engine, v0.7.5-alpha23 */
+export const VERSION='0.7.5-alpha23', LIMIT=2000;
 export const modes=['Pangan kemasan','Minuman kemasan','Makanan siap konsumsi','Bahan mentah','Bumbu dan penyedap','Resep lengkap'];
 export const num=(v,{positive=false,max=1e9}={})=>{if(v===null||v===undefined||(typeof v==='string'&&!v.trim()))return null;if(typeof v!=='number'&&typeof v!=='string')throw Error('Tipe angka tidak valid');if(typeof v==='string'&&!/^\d+(\.\d+)?$/.test(v.trim()))throw Error('Gunakan angka desimal dengan titik tanpa pemisah ribuan');let n=Number(v);if(!Number.isFinite(n)||n<0||(positive&&n<=0)||n>max)throw Error('Angka di luar batas');return n};
 export const required=(v,opts)=>{let n=num(v,opts);if(n===null)throw Error('Angka wajib diisi');return n};
@@ -8,6 +8,14 @@ export function total(rows){let known=0,missing=0;for(const v of rows){if(v===nu
 export function projection(previous,planned){return total([num(previous),num(planned)])}
 function recipeSodium(r,q){q=required(q,{max:100000});if(q===0){sodium(r.value,r.basis,1,r.unit);return 0}return sodium(r.value,r.basis,q,r.unit)}
 export function reformulate(rows,portions){let p=required(portions,{positive:true,max:10000});let before=total(rows.map(r=>recipeSodium(r,r.before)));let after=total(rows.map(r=>recipeSodium(r,r.after)));return {before,after,perBefore:before.total===null?null:before.total/p,perAfter:after.total===null?null:after.total/p,reduction:before.total===null||after.total===null?null:before.total-after.total}}
+// Per-ingredient explanation uses the same calculation path as the recipe totals.
+export function recipeInsights(rows,portions){
+ if(!Array.isArray(rows)||!rows.length)throw Error('Tambahkan bahan');
+ const lines=rows.map(r=>{if(typeof r.name!=='string'||!r.name.trim()||typeof r.source!=='string'||!r.source.trim())throw Error('Isi nama dan sumber angka setiap bahan.');const beforeMg=recipeSodium(r,r.before),afterMg=recipeSodium(r,r.after);return {name:r.name,source:r.source,basis:r.basis,unit:r.unit,value:r.value,before:r.before,after:r.after,beforeMg,afterMg,reductionMg:beforeMg===null||afterMg===null?null:beforeMg-afterMg};});
+ const summary=reformulate(rows,portions);
+ return {summary,lines,percentReduction:summary.reduction===null||summary.before.total===0?null:summary.reduction/summary.before.total*100};
+}
+
 export const dict=[['Garam / salt / NaCl','garam|salt|nacl|natrium klorida|sodium chloride'],['MSG / INS 621','msg|micin|monosodium glutamat[e]?|mononatrium glutamat|(?:ins|e)\\s*621'],['Dinatrium inosinat / INS 631','dinatrium inosinat|disodium inosinate|(?:ins|e)\\s*631'],['Dinatrium guanilat / INS 627','dinatrium guanilat|disodium guanylate|(?:ins|e)\\s*627'],['Natrium benzoat / INS 211','natrium benzoat|sodium benzoate|(?:ins|e)\\s*211'],['Natrium bikarbonat / INS 500(ii)','natrium bikarbonat|sodium bicarbonate|baking soda|(?:ins|e)\\s*500\\s*\\(ii\\)'],['Natrium sitrat / INS 331','natrium sitrat|sodium citrate|(?:ins|e)\\s*331'],['Natrium nitrit / INS 250','natrium nitrit|sodium nitrite|(?:ins|e)\\s*250'],['Natrium fosfat / INS 339','natrium fosfat|sodium phosphate|(?:ins|e)\\s*339'],['Kecap / saus / kaldu','kecap|soy sauce|saus|oyster sauce|kaldu|stock powder|bouillon'],['Pangan asin / fermentasi','ikan asin|terasi|wadi|mandai|salted fish'],['Senyawa natrium lain (periksa)','natrium|sodium']];
 export function detect(s){return dict.filter(([_,p])=>new RegExp('(?:^|[^\\p{L}\\p{N}])(?:'+p+')(?![\\p{L}\\p{N}])','iu').test(String(s))).map(([name])=>name)}
 export function parseLabel(text){const lines=String(text).split(/\r?\n/);let candidates=[];for(let l of lines){if(!/\b(?:natrium|sodium)\b/i.test(l))continue;let matches=[...l.matchAll(/\b(\d+(?:[.,]\d+)?)\s*mg\b/gi)];for(let m of matches){if(/[.,]/.test(m[1]))continue;let n=Number(m[1]);if(n<=100000)candidates.push(n)}}return {candidates:[...new Set(candidates)],sodium_mg:candidates.length===1?candidates[0]:null};}

@@ -2,19 +2,22 @@
 
 # SARING | Saring Sebelum Memilih
 
+**Sistem Analisis dan Rekomendasi Interaktif tentang Natrium dan Garam**
+
 **Aplikasi edukasi gizi preventif untuk membantu masyarakat lebih bijak mengonsumsi garam dan natrium.**
 
-**Versi:** `0.7.4-alpha22` · **Status:** Alpha Candidate · **Akses:** Gratis · **Katalog:** 9.810 referensi pangan awal + 9.266 entri produk + 85 entri pangan Dayak + 75 contoh resep lintas edisi
+**Versi:** `0.7.5-alpha23` · **Status:** Alpha Candidate · **Akses:** Gratis · **Katalog:** 9.810 referensi pangan awal + 9.266 entri produk + 85 entri pangan Dayak + 75 contoh resep lintas edisi
 
 SARING membantu masyarakat memeriksa informasi gizi pada kemasan, mengenali sumber natrium tersembunyi, mencari informasi pangan, menghitung jumlah natrium sesuai porsi, membandingkan pilihan makanan, serta mencoba mengurangi garam dalam masakan. Aplikasi ini gratis, nonkomersial, dan tidak memerlukan akun.
 
 SARING ditujukan untuk masyarakat umum, keluarga, mahasiswa, pendidik, dan pendamping kegiatan literasi gizi. Aplikasi ini bukan alat diagnosis, terapi, atau pengganti penilaian tenaga kesehatan.
 
-> **Status paket:** v0.7.4-alpha22, kandidat uji lokal/terbatas. Seluruh katalog sudah dibundel, tetapi hak redistribusi TKPI, NutriSurvey, AndraFarm dan CSV produk Indonesia, kedua buku pangan Dayak serta foto Catat Makanan baru belum dipastikan. Jangan memublikasikan paket lengkap melalui repository atau website publik sebelum ketentuan sumber dipenuhi. Status gratis tidak dengan sendirinya memberikan hak redistribusi.
+> **Status paket:** v0.7.5-alpha23, kandidat uji lokal/terbatas. Seluruh katalog sudah dibundel, tetapi hak redistribusi TKPI, NutriSurvey, AndraFarm dan CSV produk Indonesia, kedua buku pangan Dayak serta foto Catat Makanan baru belum dipastikan. Jangan memublikasikan paket lengkap melalui repository atau website publik sebelum ketentuan sumber dipenuhi. Status gratis tidak dengan sendirinya memberikan hak redistribusi.
 
 ## Isi README
 
 - [Mulai menggunakan SARING](#mulai-menggunakan-saring)
+- [Dayak Smart Kitchen (alpha23)](#dayak-smart-kitchen-alpha23)
 - [Dua belas modul](#dua-belas-modul)
 - [Analisis foto dan label](#analisis-foto-dan-label)
 - [Database pangan bawaan](#database-pangan-bawaan)
@@ -36,6 +39,10 @@ SARING ditujukan untuk masyarakat umum, keluarga, mahasiswa, pendidik, dan penda
 5. Simpan catatan bila diperlukan. Gunakan menu **Panduan penggunaan** untuk petunjuk langkah demi langkah.
 
 Database bawaan dimuat otomatis pada pembukaan website. Pengguna tidak perlu mengimpor sembilan file JSON secara manual. Koneksi internet diperlukan untuk pemuatan awal dari hosting. Penggunaan offline bergantung pada keberhasilan penyimpanan aset oleh service worker; fungsi AI eksternal dan pemuatan font dari internet tidak dijamin tersedia offline.
+
+## Dayak Smart Kitchen (alpha23)
+
+Di modul 06, pilih contoh resep lokal, periksa edisi, lengkapi sumber angka natrium dan takaran, lalu hitung perubahan. Hasil merinci kontribusi natrium setiap bahan sebelum dan sesudah, beserta sumber dan basis angka. Persentase hanya ditampilkan apabila kedua total lengkap dan total awal positif. Perubahan input membatalkan hasil lama. Resep pengawetan tetap tidak dapat dimuat otomatis. Tidak ada angka gizi baru atau substitusi bumbu otomatis.
 
 ## Dayak Visual Food Atlas (alpha22)
 
@@ -82,7 +89,7 @@ Foto Catat Makanan berformat potret dibingkai secara khusus agar mangkuk tampil 
 
 ## Dua belas modul
 
-Nama berikut mengikuti menu antarmuka versi alpha22.
+Nama berikut mengikuti menu antarmuka versi alpha23.
 
 | No. | Menu | Kegunaan |
 |---|---|---|
@@ -195,7 +202,7 @@ Pastikan seluruh struktur folder tetap utuh. `index.html`, `app.js`, `catalog.js
 | Cloudflare Pages | Direct Upload atau integrasi GitHub; untuk proyek statis gunakan konfigurasi tanpa framework/build, direktori keluaran berisi root website. |
 | InfinityFree | Ekstrak ZIP lalu unggah isi website ke web root domain, biasanya `htdocs`. Periksa HTTPS, tipe MIME JavaScript/JSON dan batas aset. |
 
-Ketentuan akses dan redistribusi yang sama berlaku pada kedua alternatif. Kompatibilitas aktual ketiga hosting belum diuji pada alpha22. Tidak diperlukan PHP, MySQL, npm, akun pengguna SARING, atau API AI berbayar untuk menjalankan website statis.
+Ketentuan akses dan redistribusi yang sama berlaku pada kedua alternatif. Kompatibilitas aktual ketiga hosting belum diuji pada alpha23. Tidak diperlukan PHP, MySQL, npm, akun pengguna SARING, atau API AI berbayar untuk menjalankan website statis.
 
 ## Struktur repository
 
@@ -238,9 +245,9 @@ Paket lengkap memuat seluruh source, katalog, tes dan dokumentasi. Seluruh file 
 
 ## Pengujian dan status rilis
 
-Kerangka POLKESRAYA AI ENGINEERING | Chat Edition v2.0-alpha3. Alpha18 menambah pangan dan contoh resep lokal, serta mengganti foto Catat Makanan di atas alpha17. Alpha20 memperbaiki pembingkaian foto dan konsistensi versi. Alpha21 menambah audit data lokal, pencarian berdasarkan bahan, 12 rujukan tabel TKPI, dan pilihan sumber pada baris resep. Hero dan desain tetap.
+Kerangka POLKESRAYA AI ENGINEERING | Chat Edition v2.1-alpha1. Alpha18 menambah pangan dan contoh resep lokal, serta mengganti foto Catat Makanan di atas alpha17. Alpha20 memperbaiki pembingkaian foto dan konsistensi versi. Alpha21 menambah audit data lokal, pencarian berdasarkan bahan, 12 rujukan tabel TKPI, dan pilihan sumber pada baris resep. Hero dan desain tetap.
 
-Hasil pengujian kandidat alpha22 tersedia di [TEST_REPORT.md](docs/TEST_REPORT.md), [log unit](docs/TEST_OUTPUT_ALPHA22.txt), dan [checkpoint](docs/SARING_PROJECT_STATE.md). Bukti alpha21 dan sebelumnya dipertahankan sebagai riwayat, bukan hasil uji baru. Pengujian Node opsional: `node --test tests/*.test.js` dari root.
+Hasil pengujian kandidat alpha23 tersedia di [TEST_REPORT.md](docs/TEST_REPORT.md), [log unit](docs/TEST_OUTPUT_ALPHA23.txt), dan [checkpoint](docs/SARING_PROJECT_STATE.md). Bukti alpha22 dan sebelumnya dipertahankan sebagai riwayat, bukan hasil uji baru. Pengujian Node opsional: `node --test tests/*.test.js` dari root.
 
 Status **ALPHA CANDIDATE**, bukan STABLE. OCR lengkap, katalog porsi, dashboard kebiasaan dan validasi ilmiah belum selesai. Tidak ada deployment publik.
 
@@ -248,11 +255,11 @@ Status **ALPHA CANDIDATE**, bukan STABLE. OCR lengkap, katalog porsi, dashboard 
 
 1. Buka **Sumber, privasi & cadangan** dan unduh cadangan data sebelum memperbarui website.
 2. Gunakan seluruh isi ZIP kandidat untuk memperbarui lingkungan uji. Pertahankan alamat website yang sama agar penyimpanan lokal tetap dapat diakses.
-3. Tutup seluruh tab SARING pada alamat tersebut, buka kembali, dan muat ulang. Periksa indikator versi `v0.7.4-alpha22` dan jumlah 9.810 referensi awal dan katalog tambahan.
+3. Tutup seluruh tab SARING pada alamat tersebut, buka kembali, dan muat ulang. Periksa indikator versi `v0.7.5-alpha23` dan jumlah 9.810 referensi awal dan katalog tambahan.
 4. Uji mode terang/gelap, menu, input formulir, pencarian pangan, panduan, FAQ, footer, dan catatan lama.
 5. Jika versi lama tetap muncul, periksa cache/service worker. Jangan menghapus seluruh data situs atau IndexedDB tanpa cadangan.
 
-Rollback: kembalikan paket `v0.7.2-alpha20` pada lingkungan uji dan perbarui cache. Pemulihan melalui file cadangan mengganti seluruh catatan lokal setelah konfirmasi. Jangan commit file backup pengguna ke repository.
+Rollback: kembalikan paket `v0.7.4-alpha22` pada lingkungan uji dan perbarui cache. Pemulihan melalui file cadangan mengganti seluruh catatan lokal setelah konfirmasi. Jangan commit file backup pengguna ke repository.
 
 ## Privasi dan batasan
 
@@ -280,4 +287,4 @@ Yetti Wira Citerawati SY, S.Pd., S.Gz., M.Pd. (PLP Ahli Muda)
 
 [Website institusi](https://polkesraya.ac.id) · [Jurusan Gizi](https://gizi.polkesraya.ac.id) · [Perpustakaan](https://bibliotec.polkesraya.ac.id)
 
-*SARING v0.7.4-alpha22 · Saring Sebelum Memilih · 2026*
+*SARING v0.7.5-alpha23 · Saring Sebelum Memilih · 2026*

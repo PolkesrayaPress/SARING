@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## v0.7.5-alpha23
+- Kepanjangan SARING ditampilkan secara konsisten: Sistem Analisis dan Rekomendasi Interaktif tentang Natrium dan Garam. Slogan tetap.
+- Modul resep menampilkan kontribusi natrium per bahan, sumber, basis angka dan perubahan awal/baru. Persentase tidak ditampilkan jika total tidak lengkap atau awal nol.
+- Identitas resep sumber dipertahankan pada contoh dan draf; perubahan masukan membatalkan hasil lama. Perubahan nama/basis mengosongkan angka dan sumber; perubahan satuan mengosongkan takaran.
+- Tidak ada perubahan database, foto, rumus dasar, desain palet atau skema penyimpanan. Pembatasan resep pengawetan tetap.
+- Paket untuk uji lokal/terbatas, hak redistribusi dan validasi ilmiah belum selesai.
+
 ## v0.7.4-alpha22
 
 - Tambah atlas visual 119 aset, metadata berbasis ID dan pemetaan sumber; tidak mengubah data gizi.

@@ -1,0 +1,71 @@
+TAP version 13
+# Subtest: K23-01 trace preserves contributions, source and basis, reconciles totals
+not ok 1 - K23-01 trace preserves contributions, source and basis, reconciles totals
+  ---
+  duration_ms: 1.067981
+  type: 'test'
+  location: '/mnt/data/saring23work/tests/smart-kitchen.test.js:3:1'
+  failureType: 'testCodeFailure'
+  error: 'core.recipeInsights is not a function'
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/saring23work/tests/smart-kitchen.test.js:3:100)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: K23-02 unknown contributes null, never false total or percent
+not ok 2 - K23-02 unknown contributes null, never false total or percent
+  ---
+  duration_ms: 0.246338
+  type: 'test'
+  location: '/mnt/data/saring23work/tests/smart-kitchen.test.js:4:1'
+  failureType: 'testCodeFailure'
+  error: 'core.recipeInsights is not a function'
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/saring23work/tests/smart-kitchen.test.js:4:88)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: K23-03 zero quantity vs unknown and zero denominator
+not ok 3 - K23-03 zero quantity vs unknown and zero denominator
+  ---
+  duration_ms: 2.27399
+  type: 'test'
+  location: '/mnt/data/saring23work/tests/smart-kitchen.test.js:5:1'
+  failureType: 'testCodeFailure'
+  error: 'core.recipeInsights is not a function'
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/saring23work/tests/smart-kitchen.test.js:5:79)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: K23-04 invalid inputs or missing source are rejected
+ok 4 - K23-04 invalid inputs or missing source are rejected
+  ---
+  duration_ms: 0.549778
+  type: 'test'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 1
+# fail 3
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 126.484968

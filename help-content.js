@@ -94,7 +94,7 @@ export const GUIDE = [
       "Isi nama, jumlah natrium dan dasar angka, satuan, jumlah awal serta jumlah baru. Isi juga sumber angka. Jika bahan tidak diubah, isi jumlah awal dan jumlah baru sama.",
       "Isi jumlah porsi hidangan. Pastikan jumlah porsi awal dan baru sama agar perbandingannya adil.",
       "Centang kotak konfirmasi jika sumber, jumlah dan satuan sudah diperiksa. Aplikasi mengasumsikan seluruh natrium bahan masuk ke masakan. Tekan Hitung perubahan.",
-      "Bandingkan total awal dan baru serta natrium per porsi. Ulangi dengan perubahan kecil pada bahan. Gunakan ide rempah dan cicipi secara wajar. Tombol Rencanakan sebelum makan atau Siapkan catatan makan membawa hasil resep baru untuk satu porsi; sesuaikan jika jumlah yang dimakan berbeda.",
+      "Bandingkan total awal dan baru serta natrium per porsi. Baca rincian natrium setiap bahan beserta sumbernya. Jika sebagian angka belum diketahui, jangan anggap subtotal sebagai total. Ulangi dengan perubahan kecil pada bahan. Gunakan ide rempah dan cicipi secara wajar. Tombol Rencanakan sebelum makan atau Siapkan catatan makan membawa hasil resep baru untuk satu porsi; sesuaikan jika jumlah yang dimakan berbeda.",
       "Untuk latihan, pilih Contoh resep untuk memakai ilustrasi Bijak Garam, atau pilih Contoh resep khas Kalimantan Tengah. Baca bahan dan takaran dari buku, tekan Gunakan daftar bahan, lalu lengkapi sumber angka natrium, berat dan jumlah porsi. Anda juga dapat mencari resep berdasarkan nama bahan, misalnya kalakai. Jika tersedia, buka Rujukan natrium untuk diperiksa pada baris bahan, periksa nama serta bentuk pangan, lalu pilih sumber. Angka natrium tetap kosong sampai Anda mengisinya sendiri. Jika satuan berubah, isi ulang jumlah awal dan baru. Beberapa resep pengawetan atau pilihan bumbu tidak dapat dimuat langsung."
     ],
     "example": "Contoh bawaan: 2 g garam menjadi 1 g garam + 1 g MSG, bahan lain tetap 1.470 mg natrium. Total berubah dari 2.256 menjadi 1.986 mg untuk empat porsi, atau dari 564 menjadi sekitar 496,5 mg per porsi.",
@@ -214,7 +214,7 @@ export const GUIDE = [
 export const FAQ = [
   [
     "Apa kegunaan SARING?",
-    "Membantu Anda mengenali natrium pada makanan dan minuman, menghitung porsi, membandingkan produk dan mencoba mengurangi garam dalam masakan. SARING tidak memberikan diagnosis atau pengobatan."
+    "SARING adalah Sistem Analisis dan Rekomendasi Interaktif tentang Natrium dan Garam. Aplikasi ini membantu Anda mengenali natrium pada makanan dan minuman, menghitung porsi, membandingkan produk dan mencoba mengurangi garam dalam masakan. SARING tidak memberikan diagnosis atau pengobatan."
   ],
   [
     "Apa bedanya garam dan natrium?",
