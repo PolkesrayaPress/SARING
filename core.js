@@ -1,5 +1,5 @@
-/* SARING deterministic engine, v0.7.5-alpha23 */
-export const VERSION='0.7.5-alpha23', LIMIT=2000;
+/* SARING deterministic engine, v0.7.6-alpha24 */
+export const VERSION='0.7.6-alpha24', LIMIT=2000;
 export const modes=['Pangan kemasan','Minuman kemasan','Makanan siap konsumsi','Bahan mentah','Bumbu dan penyedap','Resep lengkap'];
 export const num=(v,{positive=false,max=1e9}={})=>{if(v===null||v===undefined||(typeof v==='string'&&!v.trim()))return null;if(typeof v!=='number'&&typeof v!=='string')throw Error('Tipe angka tidak valid');if(typeof v==='string'&&!/^\d+(\.\d+)?$/.test(v.trim()))throw Error('Gunakan angka desimal dengan titik tanpa pemisah ribuan');let n=Number(v);if(!Number.isFinite(n)||n<0||(positive&&n<=0)||n>max)throw Error('Angka di luar batas');return n};
 export const required=(v,opts)=>{let n=num(v,opts);if(n===null)throw Error('Angka wajib diisi');return n};
@@ -26,4 +26,12 @@ export function aiRecord(x){if(!x||x.schema_version!=='1.0'||!Number.isInteger(x
 export function diaryRecord(x){if(!x||!/^\d{4}-\d{2}-\d{2}$/.test(x.date))throw Error('Tanggal tidak valid');return {name:str(x.name,200),date:x.date,sodium_mg:num(x.sodium_mg,{max:1e7}),source:str(x.source,300)}}
 export function goalRecord(x){return {goal:str(x.goal,300),done:x.done===true}}
 export function researchRecord(x){return {code:str(x.code,40),pre:required(x.pre,{max:100}),post:required(x.post,{max:100})}}
-export function backupRecord(x){if(!x||x.schema_version!=='1.0')throw Error('Versi backup salah');for(let k of ['diary','goals','research','foods'])if(!Array.isArray(x[k])||x[k].length>20000)throw Error('Backup tidak valid');return {schema_version:'1.0',diary:x.diary.map(diaryRecord),goals:x.goals.map(goalRecord),research:x.research.map(researchRecord),foods:dataset(x.foods)}}
+// Personal portion records: measured edible mass, never sodium or image inference.
+export function portionRecord(x){
+ if(!x||x.confirmed!==true)throw Error('Konfirmasi penimbangan berat bersih terlebih dahulu.');
+ const date=str(x.date,10);if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||!Number.isFinite(Date.parse(date))||new Date(date).toISOString().slice(0,10)!==date)throw Error('Tanggal tidak valid');
+ const photo=x.photo??null;if(photo!==null&&(typeof photo!=='string'||photo.length>120000||!/^data:image\/jpeg;base64,\/9j\/[A-Za-z0-9+/]+={0,2}$/.test(photo)))throw Error('Foto porsi tidak valid atau terlalu besar');
+ return {id:str(x.id,100),name:str(x.name,200),preparation:str(x.preparation,200),grams:required(x.grams,{positive:true,max:100000}),date,confirmed:true,photo};
+}
+export function portionAmount(record,name,unit,confirmed){const r=portionRecord(record);if(confirmed!==true||unit!=='g'||typeof name!=='string'||name.trim().normalize('NFC').toLocaleLowerCase('id-ID')!==r.name.normalize('NFC').toLocaleLowerCase('id-ID'))throw Error('Cocokkan nama, bentuk pangan, berat bersih dan satuan gram terlebih dahulu.');return r.grams;}
+export function backupRecord(x){if(!x||x.schema_version!=='1.0')throw Error('Versi backup salah');for(let k of ['diary','goals','research','foods'])if(!Array.isArray(x[k])||x[k].length>20000)throw Error('Backup tidak valid');const out={schema_version:'1.0',diary:x.diary.map(diaryRecord),goals:x.goals.map(goalRecord),research:x.research.map(researchRecord),foods:dataset(x.foods)};if(Object.hasOwn(x,'portions')){if(!Array.isArray(x.portions)||x.portions.length>30)throw Error('Maksimal 30 catatan porsi');out.portions=x.portions.map(portionRecord);if(new Set(out.portions.map(r=>r.id)).size!==out.portions.length)throw Error('ID duplikat');}return out}

@@ -1,0 +1,12 @@
+B24-01 actual save, confirmation, canvas and storage fixture PASS
+B24-02 route revisit and calculate, no sodium inference PASS
+B24-03 mismatched name rejection PASS
+B24-04 layout 1440 light PASS
+B24-04 layout 1440 dark PASS
+B24-04 layout 768 light PASS
+B24-04 layout 768 dark PASS
+B24-04 layout 390 light PASS
+B24-04 layout 390 dark PASS
+B24-05 recipe new weight only PASS
+B24-06 backup, delete and restore storage fixture PASS
+PAGE ERRORS []

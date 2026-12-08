@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## v0.7.6-alpha24
+- Visual Portion Intelligence: contoh berat bersih yang ditimbang sendiri, kondisi pangan, tanggal, foto pribadi opsional, simpan/hapus/cadangan lokal.
+- Kalkulator dan resep menggunakan contoh gram hanya dengan nama cocok dan konfirmasi; berat lama ditandai sebagai perkiraan untuk porsi baru. Tidak mengisi natrium dari foto, tidak mengubah takaran awal resep.
+- Skema cadangan 1.0 menerima field portions opsional, maksimal 30 catatan; peringatan rollback karena versi lama mengabaikan field ini.
+- Data, atlas, desain, identitas, rumus dan 12 modul lama dipertahankan. Pengujian native IndexedDB/hosting belum terverifikasi.
+
 ## v0.7.5-alpha23
 - Kepanjangan SARING ditampilkan secara konsisten: Sistem Analisis dan Rekomendasi Interaktif tentang Natrium dan Garam. Slogan tetap.
 - Modul resep menampilkan kontribusi natrium per bahan, sumber, basis angka dan perubahan awal/baru. Persentase tidak ditampilkan jika total tidak lengkap atau awal nol.

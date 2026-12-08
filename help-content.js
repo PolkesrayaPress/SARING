@@ -36,6 +36,7 @@ export const GUIDE = [
       "Pilih Masukkan sendiri jika memakai label. Bila ingin memakai referensi pangan, pilih nama makanan yang cocok pada daftar. Perhatikan apakah bahan mentah atau sudah dimasak.",
       "Isi angka natrium dalam mg. Untuk angka 380 mg per sajian, pilih Per sajian. Untuk 250 mg per 100 g, pilih Per 100 g. Jangan tertukar antara gram garam dan miligram natrium.",
       "Isi jumlah yang dimakan dan satuannya. Untuk angka per 100 g, gunakan Gram. Untuk angka per 100 mL, gunakan mL. Untuk angka per sajian, gunakan Sajian.",
+      "Jika ingin menyimpan contoh berat, buka Porsi yang pernah ditimbang. Timbang bagian yang dimakan tanpa wadah atau bagian yang dibuang, isi nama dan kondisi pangan, konfirmasi dan simpan. Foto opsional. Untuk porsi berikutnya, pilih catatan dengan nama dan kondisi yang sama. Berat contoh hanya perkiraan sampai ditimbang kembali. Foto dan berat tidak menghasilkan angka natrium.",
       "Tulis sumber angka, misalnya label produk atau nama tabel pangan. Centang konfirmasi setelah memeriksa semuanya, lalu tekan Hitung.",
       "Baca hasil dalam mg natrium. Jika belum diketahui, jangan menambahkan angka rekaan. Isi nama makanan sebelum menghitung bila ingin membawa hasil ke Rencanakan sebelum makan atau Siapkan catatan makan. Bila jumlah atau sumber berubah, hitung dan konfirmasi ulang."
     ],
@@ -92,6 +93,7 @@ export const GUIDE = [
     "steps": [
       "Buka modul resep. Tekan Tambah bahan untuk setiap bahan yang mengandung natrium, termasuk bahan utama. Anda bisa memilih referensi atau mengisi angka dari label secara manual.",
       "Isi nama, jumlah natrium dan dasar angka, satuan, jumlah awal serta jumlah baru. Isi juga sumber angka. Jika bahan tidak diubah, isi jumlah awal dan jumlah baru sama.",
+      "Pada baris bahan, Anda dapat menggunakan contoh porsi pribadi yang pernah ditimbang untuk jumlah baru dalam gram. Cocokkan nama dan cara olah; takaran awal dan angka natrium tidak berubah. Ini perkiraan untuk bahan baru, bukan penimbangan baru.",
       "Isi jumlah porsi hidangan. Pastikan jumlah porsi awal dan baru sama agar perbandingannya adil.",
       "Centang kotak konfirmasi jika sumber, jumlah dan satuan sudah diperiksa. Aplikasi mengasumsikan seluruh natrium bahan masuk ke masakan. Tekan Hitung perubahan.",
       "Bandingkan total awal dan baru serta natrium per porsi. Baca rincian natrium setiap bahan beserta sumbernya. Jika sebagian angka belum diketahui, jangan anggap subtotal sebagai total. Ulangi dengan perubahan kecil pada bahan. Gunakan ide rempah dan cicipi secara wajar. Tombol Rencanakan sebelum makan atau Siapkan catatan makan membawa hasil resep baru untuk satu porsi; sesuaikan jika jumlah yang dimakan berbeda.",
