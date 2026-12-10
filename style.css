@@ -299,9 +299,11 @@ html[data-theme=light] .editorial-hero.hero{--hero-base:#FCF9F5;background:var(-
  .editorial-hero .hero-photo.loaded::after{display:none}
 }
 /* Fill each card edge to edge. Crop only the visible viewport, not the source file. */
-body[data-route=home] .photo-grid .photo-frame{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:4/3;background:linear-gradient(120deg,#302C2D,#484345)}
+body[data-route=home] .photo-grid .photo-frame{position:relative;display:block;width:100%;isolation:isolate;overflow:hidden;aspect-ratio:4/3;background:linear-gradient(120deg,#302C2D,#484345)}
 html[data-theme=light] body[data-route=home] .photo-grid .photo-frame{background:linear-gradient(120deg,#E0DAD5,#F7F3F0)}
 body[data-route=home] .photo-grid .photo-frame img{position:absolute;inset:0;width:100%;height:100%;max-width:none;min-width:0;object-fit:cover;object-position:center}
+/* Alpha32: loaded card photos occupy the entire frame; scoped, no hero or atlas override. */
+body[data-route=home] .photo-grid .photo-image-link > .photo-frame.loaded > img{display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;grid-area:auto;object-fit:cover}
 body[data-route=home] .photo-grid .photo-tile:nth-child(1) img{object-position:50% 47%}
 body[data-route=home] .photo-grid .photo-tile:nth-child(2) img{object-position:50% 45%}
 body[data-route=home] .photo-grid .photo-tile:nth-child(3) img{object-position:50% 48%}

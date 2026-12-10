@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## v0.8.4-alpha32
+- Hotfix thumbnail beranda: frame blok, cover eksplisit pada gambar loaded, CSS URL berversi dan precache URL yang sama. Seluruh foto, hero, domain dan penyimpanan tetap.
+
 ## v0.8.3-alpha31
 
 - Revisi khusus gambar beranda sesuai referensi pemilik: empat thumbnail full-bleed 4:3 dengan cover dan titik fokus, hero transparan diperbesar secara proporsional menggunakan foto asli. Identitas, susunan panel, teks, modul, kredit dan data tetap.

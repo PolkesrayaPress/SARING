@@ -6,13 +6,13 @@
 
 **Aplikasi edukasi gizi preventif untuk membantu masyarakat lebih bijak mengonsumsi garam dan natrium.**
 
-**Versi:** `0.8.3-alpha31` · **Status:** Alpha Candidate · **Akses:** Gratis · **Katalog:** 9.810 referensi pangan awal + 9.266 entri produk + 85 entri pangan Dayak + 75 contoh resep lintas edisi
+**Versi:** `0.8.4-alpha32` · **Status:** Alpha Candidate · **Akses:** Gratis · **Katalog:** 9.810 referensi pangan awal + 9.266 entri produk + 85 entri pangan Dayak + 75 contoh resep lintas edisi
 
 SARING membantu masyarakat memeriksa informasi gizi pada kemasan, mengenali sumber natrium tersembunyi, mencari informasi pangan, menghitung jumlah natrium sesuai porsi, membandingkan pilihan makanan, serta mencoba mengurangi garam dalam masakan. Aplikasi ini gratis, nonkomersial, dan tidak memerlukan akun.
 
 SARING ditujukan untuk masyarakat umum, keluarga, mahasiswa, pendidik, dan pendamping kegiatan literasi gizi. Aplikasi ini bukan alat diagnosis, terapi, atau pengganti penilaian tenaga kesehatan.
 
-> **Status paket:** v0.8.3-alpha31, kandidat uji lokal/terbatas. Seluruh katalog sudah dibundel, tetapi hak redistribusi TKPI, NutriSurvey, AndraFarm dan CSV produk Indonesia, kedua buku pangan Dayak dan hak publikasi dokumentasi foto belum dipastikan secara independen. Jangan memublikasikan paket lengkap melalui repository atau website publik sebelum ketentuan sumber dipenuhi. Status gratis tidak dengan sendirinya memberikan hak redistribusi.
+> **Status paket:** v0.8.4-alpha32, kandidat uji lokal/terbatas. Seluruh katalog sudah dibundel, tetapi hak redistribusi TKPI, NutriSurvey, AndraFarm dan CSV produk Indonesia, kedua buku pangan Dayak dan hak publikasi dokumentasi foto belum dipastikan secara independen. Jangan memublikasikan paket lengkap melalui repository atau website publik sebelum ketentuan sumber dipenuhi. Status gratis tidak dengan sendirinya memberikan hak redistribusi.
 
 ## Isi README
 
@@ -288,7 +288,7 @@ Paket lengkap memuat seluruh source, katalog, tes dan dokumentasi. Seluruh file 
 
 Kerangka POLKESRAYA AI ENGINEERING | Chat Edition v2.1-alpha1. Alpha18 menambah pangan dan contoh resep lokal, serta mengganti foto Catat Makanan di atas alpha17. Alpha20 memperbaiki pembingkaian foto dan konsistensi versi. Alpha21 menambah audit data lokal, pencarian berdasarkan bahan, 12 rujukan tabel TKPI, dan pilihan sumber pada baris resep. Hero dan desain tetap.
 
-Hasil pengujian kandidat alpha31 tersedia di [TEST_REPORT.md](docs/TEST_REPORT.md), [log unit](docs/TEST_OUTPUT_ALPHA31.txt), dan [checkpoint](docs/SARING_PROJECT_STATE.md). Bukti alpha29 dan sebelumnya adalah riwayat. Pengujian Node: `node --test tests/*.test.js`.
+Hasil pengujian kandidat alpha32 tersedia di [TEST_REPORT.md](docs/TEST_REPORT.md), [log unit](docs/TEST_OUTPUT_ALPHA32.txt), dan [checkpoint](docs/SARING_PROJECT_STATE.md). Bukti alpha29 dan sebelumnya adalah riwayat. Pengujian Node: `node --test tests/*.test.js`.
 
 Status **ALPHA CANDIDATE**, bukan STABLE. OCR lengkap, atlas porsi standar terkalibrasi, validasi ilmiah dan pengujian native belum selesai. Tidak ada deployment publik.
 
@@ -296,9 +296,9 @@ Status **ALPHA CANDIDATE**, bukan STABLE. OCR lengkap, atlas porsi standar terka
 
 1. Buka **Sumber, privasi & cadangan** dan unduh cadangan data sebelum memperbarui website.
 2. Gunakan seluruh isi ZIP kandidat untuk memperbarui lingkungan uji. Pertahankan alamat website yang sama agar penyimpanan lokal tetap dapat diakses.
-3. Tutup seluruh tab SARING pada alamat tersebut, buka kembali, dan muat ulang. Periksa indikator versi `v0.8.3-alpha31` dan jumlah 9.810 referensi awal dan katalog tambahan.
+3. Tutup seluruh tab SARING pada alamat tersebut, buka kembali, dan muat ulang. Periksa indikator versi `v0.8.4-alpha32` dan jumlah 9.810 referensi awal dan katalog tambahan.
 4. Uji mode terang/gelap, menu, input formulir, pencarian pangan, panduan, FAQ, footer, dan catatan lama.
-5. Jika versi lama tetap muncul, periksa cache/service worker. Jangan menghapus seluruh data situs atau IndexedDB tanpa cadangan.
+5. Jika versi lama tetap muncul, pastikan deployment uji sudah selesai. Tutup semua tab dan PWA SARING, lalu buka kembali. Periksa footer v0.8.4-alpha32. Pada Chrome/Edge DevTools > Application > Service Workers, pilih Update atau Unregister jika masih lama; muat ulang dengan Ctrl+Shift+R saat online. Jangan pilih Clear site data atau hapus IndexedDB. CSS index kini menggunakan URL berversi. Rollback: pulihkan paket alpha31 dan perbarui cache setelah backup.
 
 Rollback alpha28 ke alpha27: ekspor cadangan alpha28 dan simpan terpisah. Alpha27 mengabaikan field challenge sehingga penulisan ulang pada versi lama dapat menghilangkan kemajuan tantangan. Pulihkan paket alpha27 dan cache pada lingkungan uji; jangan hapus IndexedDB tanpa backup. Rollback alpha27 ke alpha26: ekspor cadangan terlebih dahulu; pulihkan paket alpha26 dan cache pada lingkungan uji. Skema tidak berubah. Rollback alpha26 ke alpha25: ekspor cadangan dahulu; skema sama. Pulihkan paket asli alpha25 pada lingkungan uji dan perbarui cache. Jika kembali ke alpha24, ekspor cadangan alpha25 dan simpan terpisah karena alpha24 mengabaikan field menuPlans; perubahan lokal di alpha24 dapat menghilangkan rencana menu. Kembalikan paket `v0.7.6-alpha24` pada lingkungan uji dan perbarui cache. Jika kembali lebih jauh ke alpha23, catatan porsi juga berisiko hilang. Pemulihan melalui file cadangan mengganti seluruh catatan lokal setelah konfirmasi. Jangan commit file backup pengguna ke repository.
 
@@ -328,4 +328,4 @@ Yetti Wira Citerawati SY, S.Pd., S.Gz., M.Pd. (PLP Ahli Muda)
 
 [Website institusi](https://polkesraya.ac.id) · [Jurusan Gizi](https://gizi.polkesraya.ac.id) · [Perpustakaan](https://bibliotec.polkesraya.ac.id)
 
-*SARING v0.8.3-alpha31 · Saring Sebelum Memilih · 2026*
+*SARING v0.8.4-alpha32 · Saring Sebelum Memilih · 2026*
