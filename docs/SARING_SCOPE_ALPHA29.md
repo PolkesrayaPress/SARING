@@ -1,0 +1,7 @@
+# SARING alpha29 | STANDARD runtime hardening
+Baseline v0.8.0-alpha28 SHA256 36f4e085abe39833689f2e07fc05d18d6c2aca9fae4d03a1bb9c8fdc36bb3e23; 378 files. Framework v2.1-alpha1.
+AC01: prevent stale-tab and overlapping writes by checking stored snapshot in same readwrite transaction; no automatic merge or schema migration; commit UI state only on complete; blocked open/abort reported. Backup reads fresh state, refuses unavailable/corrupt state instead of exporting false empty data.
+AC02: versioned precache reload; cache only explicit runtime URLs; no arbitrary navigation fallback; atlas cache on demand only after matching manifest SHA256; no unknown URL cached; offline missing photo remains unavailable. No change to photos or numeric data.
+AC03: bounded native text detection and optional local OCR startup/recognition/termination; user confirmation and per-photo separation retained; do not claim an OCR engine is bundled or real OCR accuracy. Manual fallback retained.
+AC04: preserve 12 modules, existing design, assets and backup schema, document risks and rollback; fresh regression, negative tests, package hashes and <=90 file upload batches. Native browser/PWA, source rights, independent domain review and real label OCR remain gates. No publication.
+Permitted runtime: app.js, new storage.js, sw.js, scan.js, help-content.js, version metadata; tests/docs. P01/P02/P03/P05/P07; P06 only if UI touched. No changes to layout or CSS.

@@ -1,0 +1,8 @@
+# Scope alpha28 | SARING | STANDARD
+Baseline v0.7.9-alpha27, SHA256 f12e7362a820ec32aaa796e03bc49b41a132a9db4c374bd20eae486f79b3bcbe. Framework v2.1-alpha1.
+AC01: diary dashboard 7/30 calendar days ending local today; no entries and unknown-only remain null, explicit zero distinct; partial totals marked as known subtotal, never infer complete daily intake. Plan subtotal separate, no inferred adherence or remaining allowance. Top recorded food names based on known values, not clinical ranking. Invalid dates excluded and reported.
+AC02: challenge 30 fixed educational actions, one cycle per device, current day only confirmation/undo, no automatic marks, missed days not failures, future dates not counted, start/reset explicit; no clinical outcome claims.
+AC03: backup preserves new optional challenge field; old backup accepted; rollback warning; no changes to diary/menu schema. Clear all covers challenge. No new route or external service.
+AC04: preserve 12 modules, brand, photos, source data, parser, recipe, menu, design and URLs; targeted UI both themes, accessible labels and table. No OCR expansion, source redistribution or deployment.
+AC05: fresh unit regression, browser fixture if available, archive CRC, exact update reconstruction, upload parts <=90, documentation and checkpoint. Native storage/hosting, domain reviewer and rights remain release gates.
+Allowed runtime changes core.js, app.js, style.css, help-content.js, version metadata, cache; tests and docs. Existing test version assertions only updated for version. P02/P03/P05/P06/P07; scoped impact map core backup -> save/init/restore; diary/family -> dashboard/challenge; version/cache -> UI/manifest. No exhaustive graph claim.

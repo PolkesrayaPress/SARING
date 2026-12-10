@@ -1,0 +1,34 @@
+record_id,name,catalog_basis,source_location,source_mg,catalog_mg,numeric_match,scientific_review
+dayak-2026-table-13,Ikan Sepat Kering,100g,Tabel 3.13,780,780.0,MATCH,PENDING
+dayak-2026-table-14,Ikan Sepat Kering dalam Satu Satuan Penukar,serving,Tabel 3.14,117,117.0,MATCH,PENDING
+dayak-2026-table-15,Ikan Asin Gabus,100g,Tabel 3.15,2893,2893.0,MATCH,PENDING
+dayak-2026-table-16,Ikan Asin Gabus dalam Satu Satuan Penukar,serving,Tabel 3.16,433.9,433.9,MATCH,PENDING
+dayak-2026-table-47,Tempoyak,100g,Tabel 3.47,597,597.0,MATCH,PENDING
+dayak-2026-table-48,Wadi Ikan Betok,100g,Tabel 3.48,69,69.0,MATCH,PENDING
+dayak-2025-food-2,Ikan Baung,100g,PDF 81,32,32.0,MATCH,PENDING
+dayak-2025-food-3,Ikan Patin,100g,PDF 83,77,77.0,MATCH,PENDING
+dayak-2025-food-5,Ikan Saluang,100g,PDF 89,51,51.0,MATCH,PENDING
+dayak-2025-food-17,Kalakai,100g,PDF 114,7,7.0,MATCH,PENDING
+dayak-2025-food-18,Bajei,100g,PDF 116,20,20.0,MATCH,PENDING
+dayak-2025-food-19,Bawang Suna,100g,PDF 118,22,22.0,MATCH,PENDING
+dayak-2025-food-20,Kanjat,100g,PDF 120,23,23.0,MATCH,PENDING
+dayak-2025-food-21,Kecombrang,100g,PDF 124,47,47.0,MATCH,PENDING
+dayak-2025-food-24,Tempoyak,100g,PDF 133,597,597.0,MATCH,PENDING
+dayak-2025-food-26,Buah Cempedak,100g,PDF 135,26,26.0,MATCH,PENDING
+dayak-recipe-2026-8,Sangan Wadi Lauk Patin (Goreng Wadi Ikan Patin),per_porsi,Tabel 4.22,1500,1500.0,MATCH,PENDING
+dayak-recipe-2026-44,Juhu Bajei (Sayur Pakis),per_porsi,Tabel 4.125,20.6,20.6,MATCH,PENDING
+dayak-recipe-2025-6,Baung Bakar,per_porsi,PDF 38,154.76,154.76,MATCH,PENDING
+dayak-recipe-2025-7,Sangan Wadi Lauk Patin (Goreng Wadi Ikan Patin),per_porsi,PDF 40,1500,1500.0,MATCH,PENDING
+dayak-recipe-2025-17,Juhu Bajei,per_porsi,PDF 60,20.6,20.6,MATCH,PENDING
+DR099,TKPI reference,100g BDD,PDF 39,7,7,MATCH,PENDING
+DR105,TKPI reference,100g BDD,PDF 39,47,47,MATCH,PENDING
+DR138,TKPI reference,100g BDD,PDF 40,3,3,MATCH,PENDING
+DR152,TKPI reference,100g BDD,PDF 41,3,3,MATCH,PENDING
+DR155,TKPI reference,100g BDD,PDF 41,3,3,MATCH,PENDING
+DR165,TKPI reference,100g BDD,PDF 41,8,8,MATCH,PENDING
+DP055,TKPI reference,100g BDD,PDF 44,256,256,MATCH,PENDING
+GR011,TKPI reference,100g BDD,PDF 57,32,32,MATCH,PENDING
+GR013,TKPI reference,100g BDD,PDF 57,41,41,MATCH,PENDING
+GR053,TKPI reference,100g BDD,PDF 59,77,77,MATCH,PENDING
+GR056,TKPI reference,100g BDD,PDF 59,51,51,MATCH,PENDING
+GP055,TKPI reference,100g BDD,PDF 62,69,69,MATCH,PENDING

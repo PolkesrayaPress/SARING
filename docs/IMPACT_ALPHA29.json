@@ -1,0 +1,210 @@
+{
+  "project_id": "SARING",
+  "baseline": "0.8.0-alpha28",
+  "candidate": "0.8.1-alpha29",
+  "coverage": {
+    "scoped": 9,
+    "inspected": 9,
+    "excluded": "other files; scoped dependency graph, not exhaustive"
+  },
+  "files": [
+    {
+      "path": "app.js",
+      "sha256": "abe9bf3cb8b1008bb563c6a545c44c94eb932f7e99008af4a4ad7422115c813d"
+    },
+    {
+      "path": "storage.js",
+      "sha256": "69fd180ceb21f38ed51f8c8acc1ca5f4cba93daf5ae2cadff9fa4cf5df1a6fd1"
+    },
+    {
+      "path": "core.js",
+      "sha256": "665a7e81630629d9af710e5ede18776e6e61ae0f7d6f3e54b80c95fe50d52629"
+    },
+    {
+      "path": "scan.js",
+      "sha256": "c0deaa9dc0c8665f72263e63edccc923259aecb9ef5429fbc0b2f77f20aaab7e"
+    },
+    {
+      "path": "sw.js",
+      "sha256": "2f1fa57df22d1d8de430e15faf65fc04003f57cbb4b9000a64445895e7e300bc"
+    },
+    {
+      "path": "atlas.js",
+      "sha256": "4e26ee9871f37d0ac65c410cf2f8fee7e2d45a809bb1508057ee75c8ee37f0b8"
+    },
+    {
+      "path": "assets/food-atlas/manifest.json",
+      "sha256": "c23af67fc88fc7004a7b078426080cc0340419716ca5dae4a8bf6909ddcebcbc"
+    },
+    {
+      "path": "index.html",
+      "sha256": "394282c99e0c47f156dc9293b824251e38bb59677c4a9abedd549489a81f02c9"
+    },
+    {
+      "path": "help-content.js",
+      "sha256": "8d285055d917e909cf2195338374e6201912e4280b26561a22872ca7a3a7b98c"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "app.js",
+      "label": "app.js",
+      "type": "file",
+      "path": "app.js"
+    },
+    {
+      "id": "storage.js",
+      "label": "storage.js",
+      "type": "file",
+      "path": "storage.js"
+    },
+    {
+      "id": "core.js",
+      "label": "core.js",
+      "type": "file",
+      "path": "core.js"
+    },
+    {
+      "id": "scan.js",
+      "label": "scan.js",
+      "type": "file",
+      "path": "scan.js"
+    },
+    {
+      "id": "sw.js",
+      "label": "sw.js",
+      "type": "file",
+      "path": "sw.js"
+    },
+    {
+      "id": "atlas.js",
+      "label": "atlas.js",
+      "type": "file",
+      "path": "atlas.js"
+    },
+    {
+      "id": "assets/food-atlas/manifest.json",
+      "label": "assets/food-atlas/manifest.json",
+      "type": "file",
+      "path": "assets/food-atlas/manifest.json"
+    },
+    {
+      "id": "index.html",
+      "label": "index.html",
+      "type": "file",
+      "path": "index.html"
+    },
+    {
+      "id": "help-content.js",
+      "label": "help-content.js",
+      "type": "file",
+      "path": "help-content.js"
+    }
+  ],
+  "edges": [
+    {
+      "from": "index.html",
+      "to": "app.js",
+      "kind": "module entry",
+      "confidence": "EXTRACTED",
+      "path": "index.html",
+      "line": 73,
+      "evidence": "src=\"./app.js\""
+    },
+    {
+      "from": "app.js",
+      "to": "storage.js",
+      "kind": "state open/read/write",
+      "confidence": "EXTRACTED",
+      "path": "app.js",
+      "line": 1,
+      "evidence": "import {openStore"
+    },
+    {
+      "from": "app.js",
+      "to": "core.js",
+      "kind": "backup and domain validation",
+      "confidence": "EXTRACTED",
+      "path": "app.js",
+      "line": 13,
+      "evidence": "backupRecord,portionRecord"
+    },
+    {
+      "from": "app.js",
+      "to": "scan.js",
+      "kind": "photo reader",
+      "confidence": "EXTRACTED",
+      "path": "app.js",
+      "line": 2,
+      "evidence": "import {scanPhoto"
+    },
+    {
+      "from": "app.js",
+      "to": "atlas.js",
+      "kind": "photo metadata",
+      "confidence": "EXTRACTED",
+      "path": "app.js",
+      "line": 3,
+      "evidence": "import {loadAtlas}"
+    },
+    {
+      "from": "app.js",
+      "to": "sw.js",
+      "kind": "registration",
+      "confidence": "EXTRACTED",
+      "path": "app.js",
+      "line": 145,
+      "evidence": "serviceWorker.register('./sw.js')"
+    },
+    {
+      "from": "sw.js",
+      "to": "storage.js",
+      "kind": "precache",
+      "confidence": "EXTRACTED",
+      "path": "sw.js",
+      "line": 1,
+      "evidence": "'./storage.js'"
+    },
+    {
+      "from": "sw.js",
+      "to": "scan.js",
+      "kind": "precache",
+      "confidence": "EXTRACTED",
+      "path": "sw.js",
+      "line": 1,
+      "evidence": "'./scan.js'"
+    },
+    {
+      "from": "sw.js",
+      "to": "assets/food-atlas/manifest.json",
+      "kind": "cached hash reference",
+      "confidence": "EXTRACTED",
+      "path": "sw.js",
+      "line": 7,
+      "evidence": "const MANIFEST="
+    },
+    {
+      "from": "atlas.js",
+      "to": "assets/food-atlas/manifest.json",
+      "kind": "load and validate",
+      "confidence": "EXTRACTED",
+      "path": "atlas.js",
+      "line": 2,
+      "evidence": "export const ATLAS_MANIFEST"
+    },
+    {
+      "from": "app.js",
+      "to": "help-content.js",
+      "kind": "guide and FAQ",
+      "confidence": "EXTRACTED",
+      "path": "app.js",
+      "line": 8,
+      "evidence": "import {GUIDE,FAQ}"
+    }
+  ],
+  "gaps": [
+    "Native runtime not observed",
+    "Dynamic event callers not exhaustively enumerated",
+    "No full dependency/security graph"
+  ]
+}
