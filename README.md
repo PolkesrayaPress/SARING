@@ -6,17 +6,18 @@
 
 **Aplikasi edukasi gizi preventif untuk membantu masyarakat lebih bijak mengonsumsi garam dan natrium.**
 
-**Versi:** `0.7.6-alpha24` · **Status:** Alpha Candidate · **Akses:** Gratis · **Katalog:** 9.810 referensi pangan awal + 9.266 entri produk + 85 entri pangan Dayak + 75 contoh resep lintas edisi
+**Versi:** `0.8.1-alpha29` · **Status:** Alpha Candidate · **Akses:** Gratis · **Katalog:** 9.810 referensi pangan awal + 9.266 entri produk + 85 entri pangan Dayak + 75 contoh resep lintas edisi
 
 SARING membantu masyarakat memeriksa informasi gizi pada kemasan, mengenali sumber natrium tersembunyi, mencari informasi pangan, menghitung jumlah natrium sesuai porsi, membandingkan pilihan makanan, serta mencoba mengurangi garam dalam masakan. Aplikasi ini gratis, nonkomersial, dan tidak memerlukan akun.
 
 SARING ditujukan untuk masyarakat umum, keluarga, mahasiswa, pendidik, dan pendamping kegiatan literasi gizi. Aplikasi ini bukan alat diagnosis, terapi, atau pengganti penilaian tenaga kesehatan.
 
-> **Status paket:** v0.7.6-alpha24, kandidat uji lokal/terbatas. Seluruh katalog sudah dibundel, tetapi hak redistribusi TKPI, NutriSurvey, AndraFarm dan CSV produk Indonesia, kedua buku pangan Dayak serta foto Catat Makanan baru belum dipastikan. Jangan memublikasikan paket lengkap melalui repository atau website publik sebelum ketentuan sumber dipenuhi. Status gratis tidak dengan sendirinya memberikan hak redistribusi.
+> **Status paket:** v0.8.1-alpha29, kandidat uji lokal/terbatas. Seluruh katalog sudah dibundel, tetapi hak redistribusi TKPI, NutriSurvey, AndraFarm dan CSV produk Indonesia, kedua buku pangan Dayak serta foto Catat Makanan baru belum dipastikan. Jangan memublikasikan paket lengkap melalui repository atau website publik sebelum ketentuan sumber dipenuhi. Status gratis tidak dengan sendirinya memberikan hak redistribusi.
 
 ## Isi README
 
 - [Mulai menggunakan SARING](#mulai-menggunakan-saring)
+- [Local Menu Planner (alpha25)](#local-menu-planner-alpha25)
 - [Visual Portion Intelligence (alpha24)](#visual-portion-intelligence-alpha24)
 - [Dayak Smart Kitchen (alpha23)](#dayak-smart-kitchen-alpha23)
 - [Dua belas modul](#dua-belas-modul)
@@ -40,6 +41,39 @@ SARING ditujukan untuk masyarakat umum, keluarga, mahasiswa, pendidik, dan penda
 5. Simpan catatan bila diperlukan. Gunakan menu **Panduan penggunaan** untuk petunjuk langkah demi langkah.
 
 Database bawaan dimuat otomatis pada pembukaan website. Pengguna tidak perlu mengimpor sembilan file JSON secara manual. Koneksi internet diperlukan untuk pemuatan awal dari hosting. Penggunaan offline bergantung pada keberhasilan penyimpanan aset oleh service worker; fungsi AI eksternal dan pemuatan font dari internet tidak dijamin tersedia offline.
+
+## Runtime Hardening (alpha29)
+- Penyimpanan memeriksa snapshot data tersimpan di transaksi IndexedDB readwrite yang sama. Jika tab lain menyimpan terlebih dahulu, penulisan lama ditolak; salin isian yang belum disimpan, muat ulang, periksa perubahan, lalu ulangi. Gunakan satu tab; alpha28 yang masih terbuka tidak memiliki perlindungan ini. Tidak ada penggabungan otomatis atau perubahan schema.
+- Cadangan membaca record tersimpan terbaru; bila penyimpanan gagal dibaca atau tidak valid, aplikasi menolak ekspor kosong palsu. Cadangan JSON tidak terenkripsi, jangan commit ke GitHub. Batas impor 20 MB tetap berlaku; file cadangan yang sangat besar mungkin perlu bantuan pengelola, tanpa mengubah data asli.
+- Precache meminta ulang HTTP cache saat pemasangan SW. Foto atlas dimuat saat dibutuhkan, dicocokkan SHA-256 dengan manifest versi cache, lalu disimpan jika ruang mencukupi. Foto yang belum dimuat tidak dijamin offline. URL lain tidak dikendalikan oleh SW. Cache alpha29 dipisahkan menurut scope website; cache versi lama tanpa scope dibiarkan agar tidak menghapus cache aplikasi lain pada origin yang sama. Jangan memublikasikan pembaruan sebagian; tutup tab versi lama setelah paket lengkap tersedia. Kontrol versi cache bukan bukti deployment atomik.
+- OCR native dibatasi waktu 15 detik per deteksi; startup Tesseract opsional 30 detik, pengenalan 45 detik per foto, penghentian 5 detik. Ini bukan batas total batch dan bukan jaminan pembatalan proses native. Library Tesseract tetap tidak tersedia; DNS registry gagal. Input manual dan pemeriksaan label asli tetap wajib. Tidak ada OCR baru yang diklaim bekerja.
+- Rollback alpha29 ke alpha28: simpan backup di luar repository, tutup semua tab, pulihkan paket/cache alpha28 pada lingkungan uji. Schema sama; alpha28 tidak melindungi penulisan stale-tab. Pengujian IndexedDB/PWA native pada hosting belum berhasil dijalankan; hak sumber dan review ahli tetap terbuka.
+
+## Dashboard & Tantangan Bijak Garam (alpha28)
+
+- **09 Catatan makan → Tren natrium tercatat:** pilih 7 atau 30 hari hingga hari ini. Ringkasan mencakup hari dengan catatan, hari dengan angka, subtotal yang diketahui, entri tanpa angka, dan hingga lima nama pangan dengan subtotal tercatat terbesar. Hari tanpa catatan dan hari yang seluruh angkanya kosong tidak dianggap nol. Rencana menu ditampilkan terpisah; tidak ada klaim kepatuhan, total asupan lengkap, atau sisa jatah. Batang berskala sama dalam periode terpilih.
+- **11 Kebiasaan sehat keluarga → Tantangan Bijak Garam 30 Hari:** mulai hari ini, lakukan kegiatan edukasi, lalu tandai secara manual. Tanda hari ini bisa dibatalkan. Hari terlewat tidak dihitung sebagai kegagalan; tidak bisa menandai hari lain. Mulai ulang memerlukan konfirmasi dan hanya mengganti catatan tantangan. Kemajuan tidak membuktikan perubahan konsumsi atau kesehatan.
+- Satu siklus tantangan per perangkat; tanggal mengikuti jam perangkat. Cadangan JSON memuat field opsional `challenge`. Cadangan lama tetap dapat diterima. Catatan lokal belum terenkripsi; jangan unggah cadangan ke repository.
+
+## Smart Barcode & Label Review (alpha27)
+
+- Menu 04 Daftar Pangan > Cari produk kemasan > Foto barcode (opsional): pilih foto atau gunakan pilihan kamera bila perangkat menyediakan. Tekan Baca barcode, cocokkan digit dengan kemasan, kemudian Gunakan kode untuk mencari. Tidak ada kamera video kontinu. Cari kode secara tepat (termasuk pasangan UPC-A/EAN-13 dengan nol di depan); kode ganda perlu diperiksa, tanpa pengisian natrium. Kode tidak dikenal tetap dapat diperiksa lewat label manual.
+- Pemindaian menggunakan BarcodeDetector bila tersedia, ditambah decoder lokal EAN-13/EAN-8/UPC-A untuk gambar lurus, terang dan tajam dengan ruang putih di kiri-kanan. Decoder bukan pengenal universal; foto miring, kabur, format lain dan kegagalan pembacaan memerlukan input manual. Batas 10 MB per foto; resolusi yang telah didekode maksimal 24 MP. Uji sintetis tidak membuktikan akurasi kamera nyata.
+- Menu 01 Periksa foto dan label: pilih foto, tekan Baca teks foto jika OCR didukung; pilih satu hasil foto, periksa, tekan Gunakan teks foto terpilih; perbaiki teks di kolom label dan tekan Cari angka natrium. Konfirmasi label, satuan dan basis sebelum menghitung. Hasil foto tidak dicampur, tidak otomatis mengisi natrium dan tidak disimpan sebagai data baru. Input manual dan bantuan AI opsional tetap ada.
+- OCR TextDetector eksperimental atau Tesseract.js yang dipasang lokal secara terpisah. Dependensi Tesseract belum dibundel: unduhan registry gagal DNS dalam lingkungan pembangunan. Tidak ada integrasi CDN atau API berbayar baru. Uji OCR memakai detektor simulasi, bukan akurasi pengenalan tulisan asli. Pada browser tanpa mesin OCR, ketik label sendiri. Fitur penuh lintas-browser dan native kamera/PWA masih perlu UAT.
+- Rujukan teknis: https://developer.mozilla.org/en-US/docs/Web/API/BarcodeDetector dan https://github.com/naptha/tesseract.js/blob/master/docs/local-installation.md .
+
+## Scientific Validation & Research (alpha26)
+
+Audit teknis katalog dan pencocokan 21 nilai natrium dari dua buku serta 12 baris TKPI. Bukan validasi ilmiah independen. Parser petunjuk label menolak angka bertanda, pemisah ribuan, desimal dan rentang yang ambigu; periksa label asli dan isi manual. Tidak ada perubahan nilai gizi atau foto. Lihat [audit](docs/AUDIT_SCIENTIFIC_ALPHA26.md), [instrumen telaah dan UAT](docs/INSTRUMEN_VALIDASI_ALPHA26.md), [test report](docs/TEST_REPORT.md).
+
+## Local Menu Planner (alpha25)
+
+Buka 07 Rencana natrium harian, lalu Susun menu harian. Pilih tanggal dan kelompok waktu makan (sarapan, siang, malam, selingan/minuman) serta kategori pangan. Cari pangan lokal, resep lokal lintas edisi, rujukan TKPI terpilih, atau daftar pangan umum. Pilih rujukan untuk melihat identitas dan sumber; tombol Gunakan nama dan sumber tidak mengisi angka natrium. Isi jumlah, satuan yang cocok dengan basis, angka dari sumber yang telah diperiksa (kosong jika belum diketahui), lalu konfirmasi dan simpan. Jangan hitung hidangan utuh sekaligus bahan yang sudah tercakup. Edit atau hapus komponen bila rencana berubah.
+
+Hasil kalkulator/resep yang dikirim ke modul 07 dapat menjadi draf komponen; gunakan satu sajian bila angka sudah merupakan jumlah yang dihitung. Tidak ada penyimpanan otomatis. Subtotal per waktu makan dan nilai yang belum diketahui ditampilkan. Total sehari dan selisih acuan dewasa hanya tersedia jika semua nilai diketahui, menu tidak kosong, dan pengguna mengonfirmasi kelengkapan; acuan bukan target pribadi atau evaluasi kecukupan gizi. Tidak ada penggabungan otomatis dengan Catatan makan. Catat konsumsi hanya setelah benar-benar makan.
+
+Maksimal 200 komponen lintas tanggal; tersimpan dalam field opsional menuPlans pada cadangan JSON versi 1.0, tanpa perubahan skema IndexedDB. Cadangan lama tetap dapat dibaca. Konfirmasi kelengkapan diulang setiap kali menu berubah atau tanggal dipilih. Tidak ada menu diet otomatis atau nilai gizi baru. Simpan cadangan alpha25 sebelum rollback: alpha24 belum mengenali menuPlans dan dapat membuang field ini saat menyimpan ulang. Jangan mengunggah cadangan pribadi ke GitHub.
 
 ## Visual Portion Intelligence (alpha24)
 
@@ -91,12 +125,12 @@ Foto Catat Makanan berformat potret dibingkai secara khusus agar mangkuk tampil 
 - Dari **Periksa foto & label**, **Hitung natrium**, **Hitung bahan dan porsi**, atau **Kurangi garam resep**, tekan **Rencanakan sebelum makan** untuk membawa hasil perhitungan ke rencana harian, atau **Siapkan catatan makan** untuk draf catatan. Draf berada di memori sesi dan tidak tersimpan tanpa tindakan pengguna. Nilai dari resep adalah untuk satu porsi. Jika angka sudah mewakili jumlah yang akan dimakan, gunakan jumlah sajian 1. Sumber pada draf gabungan diringkas sesuai batas kolom catatan lama (300 karakter).
 - Periksa hasil, jumlah dan sumber. Perubahan input mewajibkan perhitungan ulang. Simpan catatan hanya setelah konsumsi aktual dikonfirmasi. Nilai tidak diketahui tetap kosong.
 - Pencarian daftar pangan dan Hitung bahan dan porsi menerima istilah Indonesia terpilih (ayam/chicken, nasi/rice, kecap/soy sauce) dan toleransi satu edit pada kata tunggal jika tidak ada hasil langsung/alias. Nama asli, ID, sumber dan tanda telaah tidak diubah. Ini bantuan pencarian, bukan pencocokan otomatis atau terjemahan seluruh katalog.
-- Pencarian teks label dapat menyarankan takaran saji gram/mL dan jumlah sajian per kemasan bila tertulis secara jelas. Pengguna tetap memilih dasar nilai natrium dan memeriksa label. OCR mandiri belum ditambahkan.
+- Pencarian teks label dapat menyarankan takaran saji gram/mL dan jumlah sajian per kemasan bila tertulis secara jelas. Pengguna tetap memilih dasar nilai natrium dan memeriksa label. OCR mandiri lintas-browser belum dibundel; alpha27 menambahkan telaah hasil foto terpisah.
 - Rencana harian tidak menganggap hari tanpa catatan sebagai konsumsi nol. Proyeksi total dan selisih hanya diberikan jika data lengkap dikonfirmasi; simulasi separuh porsi dan pengurangan seperempat porsi menunjukkan perubahan natrium. Tidak ada diagnosis atau jaminan kesehatan.
 
 ## Dua belas modul
 
-Nama berikut mengikuti menu antarmuka versi alpha24.
+Nama berikut mengikuti menu antarmuka versi alpha29.
 
 | No. | Menu | Kegunaan |
 |---|---|---|
@@ -124,7 +158,7 @@ Jika label mencantumkan 500 mg natrium per 100 gram, maka 50 gram pangan mengand
 Menu Periksa foto & label menyediakan enam pilihan: pangan kemasan, minuman kemasan, makanan siap konsumsi, bahan mentah, bumbu dan penyedap, serta resep lengkap. Pengguna dapat memilih maksimal enam foto JPG, PNG atau WebP, masing-masing maksimal 10 MB.
 
 - **Input langsung:** ketik informasi label atau daftar bahan, cari angka natrium dari teks, kemudian periksa dan konfirmasi hasilnya.
-- **Pembacaan teks foto (OCR):** tersedia jika browser mendukung `TextDetector` atau aset Tesseract lokal yang kompatibel sudah disediakan. Paket ini hanya menyertakan [catatan vendor OCR](vendor/README.txt), bukan library, worker, WASM atau data bahasa Tesseract. OCR belum teruji sebagai fitur siap pakai lintas perangkat.
+- **Pembacaan teks foto (OCR):** tersedia jika browser mendukung `TextDetector` atau aset Tesseract lokal yang kompatibel sudah disediakan. Paket ini hanya menyertakan [catatan vendor OCR](vendor/README.txt), bukan library, worker, WASM atau data bahasa Tesseract. OCR belum teruji sebagai fitur siap pakai lintas perangkat. Pilih satu hasil foto, gunakan teks tersebut, koreksi lalu cari angka natrium; tidak ada pengisian angka otomatis dari OCR.
 - **Bantuan AI opsional:** salin instruksi AI dari aplikasi, gunakan layanan AI pilihan pengguna secara terpisah, dan masukkan hasil JSON sesuai kontrak SARING atau `santap-label-2`. Periksa seluruh hasil sebelum digunakan. Tidak ada API AI berbayar yang wajib dihubungkan ke SARING.
 
 Foto hidangan tidak cukup untuk menentukan kadar natrium, berat porsi atau bumbu tersembunyi secara pasti. SARING belum memiliki model pengenal hidangan otomatis yang berjalan mandiri di browser. Gunakan data label, pencocokan pangan dan porsi yang dikonfirmasi pengguna.
@@ -209,7 +243,7 @@ Pastikan seluruh struktur folder tetap utuh. `index.html`, `app.js`, `catalog.js
 | Cloudflare Pages | Direct Upload atau integrasi GitHub; untuk proyek statis gunakan konfigurasi tanpa framework/build, direktori keluaran berisi root website. |
 | InfinityFree | Ekstrak ZIP lalu unggah isi website ke web root domain, biasanya `htdocs`. Periksa HTTPS, tipe MIME JavaScript/JSON dan batas aset. |
 
-Ketentuan akses dan redistribusi yang sama berlaku pada kedua alternatif. Kompatibilitas aktual ketiga hosting belum diuji pada alpha24. Tidak diperlukan PHP, MySQL, npm, akun pengguna SARING, atau API AI berbayar untuk menjalankan website statis.
+Ketentuan akses dan redistribusi yang sama berlaku pada kedua alternatif. Kompatibilitas aktual ketiga hosting belum diuji pada alpha29. Tidak diperlukan PHP, MySQL, npm, akun pengguna SARING, atau API AI berbayar untuk menjalankan website statis.
 
 ## Struktur repository
 
@@ -254,23 +288,23 @@ Paket lengkap memuat seluruh source, katalog, tes dan dokumentasi. Seluruh file 
 
 Kerangka POLKESRAYA AI ENGINEERING | Chat Edition v2.1-alpha1. Alpha18 menambah pangan dan contoh resep lokal, serta mengganti foto Catat Makanan di atas alpha17. Alpha20 memperbaiki pembingkaian foto dan konsistensi versi. Alpha21 menambah audit data lokal, pencarian berdasarkan bahan, 12 rujukan tabel TKPI, dan pilihan sumber pada baris resep. Hero dan desain tetap.
 
-Hasil pengujian kandidat alpha24 tersedia di [TEST_REPORT.md](docs/TEST_REPORT.md), [log unit](docs/TEST_OUTPUT_ALPHA24.txt), dan [checkpoint](docs/SARING_PROJECT_STATE.md). Bukti alpha23 dan sebelumnya dipertahankan sebagai riwayat, bukan hasil uji baru. Pengujian Node opsional: `node --test tests/*.test.js` dari root.
+Hasil pengujian kandidat alpha29 tersedia di [TEST_REPORT.md](docs/TEST_REPORT.md), [log unit](docs/TEST_OUTPUT_ALPHA29.txt), dan [checkpoint](docs/SARING_PROJECT_STATE.md). Bukti alpha28 dan sebelumnya dipertahankan sebagai riwayat, bukan hasil uji baru. Pengujian Node opsional: `node --test tests/*.test.js` dari root.
 
-Status **ALPHA CANDIDATE**, bukan STABLE. OCR lengkap, atlas porsi standar terkalibrasi, dashboard kebiasaan dan validasi ilmiah belum selesai. Tidak ada deployment publik.
+Status **ALPHA CANDIDATE**, bukan STABLE. OCR lengkap, atlas porsi standar terkalibrasi, validasi ilmiah dan pengujian native belum selesai. Tidak ada deployment publik.
 
 ## Pembaruan dan pemulihan
 
 1. Buka **Sumber, privasi & cadangan** dan unduh cadangan data sebelum memperbarui website.
 2. Gunakan seluruh isi ZIP kandidat untuk memperbarui lingkungan uji. Pertahankan alamat website yang sama agar penyimpanan lokal tetap dapat diakses.
-3. Tutup seluruh tab SARING pada alamat tersebut, buka kembali, dan muat ulang. Periksa indikator versi `v0.7.6-alpha24` dan jumlah 9.810 referensi awal dan katalog tambahan.
+3. Tutup seluruh tab SARING pada alamat tersebut, buka kembali, dan muat ulang. Periksa indikator versi `v0.8.1-alpha29` dan jumlah 9.810 referensi awal dan katalog tambahan.
 4. Uji mode terang/gelap, menu, input formulir, pencarian pangan, panduan, FAQ, footer, dan catatan lama.
 5. Jika versi lama tetap muncul, periksa cache/service worker. Jangan menghapus seluruh data situs atau IndexedDB tanpa cadangan.
 
-Rollback: sebelum kembali, ekspor cadangan alpha24 dan simpan terpisah karena alpha23 mengabaikan field portions; perubahan lokal di alpha23 dapat menghilangkan catatan porsi. Kembalikan paket `v0.7.5-alpha23` pada lingkungan uji dan perbarui cache. Pemulihan melalui file cadangan mengganti seluruh catatan lokal setelah konfirmasi. Jangan commit file backup pengguna ke repository.
+Rollback alpha28 ke alpha27: ekspor cadangan alpha28 dan simpan terpisah. Alpha27 mengabaikan field challenge sehingga penulisan ulang pada versi lama dapat menghilangkan kemajuan tantangan. Pulihkan paket alpha27 dan cache pada lingkungan uji; jangan hapus IndexedDB tanpa backup. Rollback alpha27 ke alpha26: ekspor cadangan terlebih dahulu; pulihkan paket alpha26 dan cache pada lingkungan uji. Skema tidak berubah. Rollback alpha26 ke alpha25: ekspor cadangan dahulu; skema sama. Pulihkan paket asli alpha25 pada lingkungan uji dan perbarui cache. Jika kembali ke alpha24, ekspor cadangan alpha25 dan simpan terpisah karena alpha24 mengabaikan field menuPlans; perubahan lokal di alpha24 dapat menghilangkan rencana menu. Kembalikan paket `v0.7.6-alpha24` pada lingkungan uji dan perbarui cache. Jika kembali lebih jauh ke alpha23, catatan porsi juga berisiko hilang. Pemulihan melalui file cadangan mengganti seluruh catatan lokal setelah konfirmasi. Jangan commit file backup pengguna ke repository.
 
 ## Privasi dan batasan
 
-- Catatan konsumsi, contoh porsi pribadi (termasuk foto opsional), target keluarga, skor edukasi dan dataset impor disimpan melalui IndexedDB di perangkat. Data tidak otomatis berpindah antara domain, browser atau perangkat.
+- Catatan konsumsi, contoh porsi pribadi (termasuk foto opsional), target keluarga, kemajuan tantangan, rencana menu, skor edukasi dan dataset impor disimpan melalui IndexedDB di perangkat. Data tidak otomatis berpindah antara domain, browser atau perangkat.
 - Foto yang diunggah untuk analisis digunakan sementara selama sesi aplikasi. Jika pengguna mengirimkannya sendiri ke layanan AI eksternal, kebijakan layanan tersebut berlaku.
 - Google Fonts dapat menerima metadata jaringan biasa ketika font dimuat. SARING tidak mengirim catatan atau foto ke layanan font.
 - File cadangan JSON tidak otomatis terenkripsi. Hindari memasukkan nama, NIK, diagnosis atau identitas peserta pada modul evaluasi edukasi. Skor kuis bukan instrumen penelitian yang telah diuji validitasnya.
@@ -294,4 +328,4 @@ Yetti Wira Citerawati SY, S.Pd., S.Gz., M.Pd. (PLP Ahli Muda)
 
 [Website institusi](https://polkesraya.ac.id) · [Jurusan Gizi](https://gizi.polkesraya.ac.id) · [Perpustakaan](https://bibliotec.polkesraya.ac.id)
 
-*SARING v0.7.6-alpha24 · Saring Sebelum Memilih · 2026*
+*SARING v0.8.1-alpha29 · Saring Sebelum Memilih · 2026*

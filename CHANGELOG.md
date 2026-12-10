@@ -1,5 +1,32 @@
 # CHANGELOG
 
+## v0.8.1-alpha29
+
+- Runtime hardening: penolakan penulisan snapshot lama di transaksi IndexedDB; ekspor membaca catatan tersimpan terbaru.
+- Precache reload, pembatasan URL cache, pemeriksaan hash foto atlas dan cache bertahap; tidak ada fallback beranda untuk halaman tak dikenal.
+- Batas waktu deteksi OCR opsional dan cleanup. Tesseract belum dibundel. Tidak ada perubahan database, foto, tema, atau 12 modul.
+
+## v0.8.0-alpha28
+- Tren natrium tercatat 7/30 hari pada Catatan makan: subtotal aktual, kelengkapan, rencana terpisah, kontributor berdasarkan nama, hari kosong bukan nol.
+- Tantangan Bijak Garam 30 Hari pada Kebiasaan sehat keluarga: konfirmasi tindakan hari ini, batal tanda, mulai ulang dengan konfirmasi, field cadangan opsional. Tidak ada klaim hasil klinis.
+- Pertahankan 12 modul, data, foto, desain dan mesin OCR sebelumnya. Kandidat uji lokal, tanpa deployment.
+
+## v0.7.9-alpha27
+- Smart Barcode: foto galeri/kamera (jika tersedia), BarcodeDetector opsional dan decoder lokal EAN-13/EAN-8/UPC-A untuk foto jelas, validasi checksum, pencarian tepat dengan konfirmasi serta fallback manual.
+- Label review: pisahkan hasil OCR tiap foto; pilih teks sebelum ekstraksi, jangan langsung mengisi natrium; tahan hasil lama setelah foto/route berubah. Tesseract mandiri belum dibundel, native OCR dan kamera belum diuji nyata.
+- Pertahankan katalog, foto, desain, 12 modul dan skema; sinkronisasi versi/cache, bukti uji dan distribusi. Kandidat uji lokal, bukan izin publikasi.
+
+## v0.7.8-alpha26
+- Audit struktur katalog, pencocokan 21 nilai natrium lokal dan 12 rujukan TKPI terhadap sumber, delapan kelompok kasus uji ilmiah sintetis dan instrumen telaah/UAT.
+- Perbaikan parser petunjuk label: jangan mengambil bagian angka bertanda, berkelompok, desimal atau rentang ambigu; angka eksplisit termasuk 0 mg tetap memerlukan konfirmasi.
+- Tidak ada data baru, perubahan desain, schema atau deployment; validasi ahli, hak sumber dan runtime native tetap terbuka.
+
+## v0.7.7-alpha25
+- Local Menu Planner dalam modul 07: menu lintas tanggal, waktu makan, kategori pangan, basis/jumlah, sumber dan konfirmasi; edit/hapus dan ringkasan per waktu makan.
+- Cari pangan/resep Dayak dan rujukan TKPI/umum; salin nama serta sumber tanpa mengisi otomatis nilai natrium. Draf hasil perhitungan dapat disalin ke form tanpa penyimpanan otomatis.
+- Total sehari hanya jika menu tidak kosong, semua nilai diketahui dan pengguna mengonfirmasi kelengkapan. Tidak menggabungkan rencana dengan konsumsi aktual.
+- Field cadangan opsional menuPlans, maksimal 200 komponen. Cadangan lama diterima. Ekspor terpisah sebelum rollback. Tidak ada perubahan nilai gizi, foto, desain atau jumlah modul.
+
 ## v0.7.6-alpha24
 - Visual Portion Intelligence: contoh berat bersih yang ditimbang sendiri, kondisi pangan, tanggal, foto pribadi opsional, simpan/hapus/cadangan lokal.
 - Kalkulator dan resep menggunakan contoh gram hanya dengan nama cocok dan konfirmasi; berat lama ditandai sebagai perkiraan untuk porsi baru. Tidak mengisi natrium dari foto, tidak mengubah takaran awal resep.

@@ -7,7 +7,7 @@ export const GUIDE = [
     "steps": [
       "Pilih jenis makanan: makanan kemasan, minuman kemasan, makanan siap makan, bahan mentah, bumbu, atau resep lengkap. Pilihan ini menentukan cara aplikasi menangani angka natrium.",
       "Jika ada kemasan, foto bagian Informasi Nilai Gizi dan daftar komposisi. Pastikan angka, satuan mg, dan takaran saji terlihat jelas. Anda boleh memilih beberapa foto (maksimal 6, masing-masing 10 MB).",
-      "Tekan Baca teks foto bila tersedia. Jika tidak berhasil, ketik sendiri baris natrium, takaran saji dan jumlah sajian per kemasan seperti tertulis pada label, lalu tekan Cari angka natrium. SARING menyarankan angka yang jelas terbaca; periksa kembali semua isian dan pilih sendiri apakah angka berlaku per sajian atau per 100 g/mL. Masukkan komposisi pada kolom bahan.",
+      "Tekan Baca teks foto bila tersedia, pilih satu hasil foto dan tekan Gunakan teks foto terpilih. Koreksi teks terlebih dahulu. Jika tidak berhasil, ketik sendiri baris natrium, takaran saji dan jumlah sajian per kemasan seperti tertulis pada label, lalu tekan Cari angka natrium. SARING menyarankan angka yang jelas terbaca; periksa kembali semua isian dan pilih sendiri apakah angka berlaku per sajian atau per 100 g/mL. Masukkan komposisi pada kolom bahan.",
       "Bila ingin bantuan AI, tekan Salin instruksi AI. Buka layanan AI pilihan Anda, unggah foto tanpa informasi pribadi, tempel instruksi, lalu salin jawaban berbentuk JSON (teks data berformat khusus) ke kolom hasil AI pada bagian Bantuan AI (opsional) di SARING, lalu tekan Periksa data AI. Langkah ini opsional.",
       "Periksa nama produk, angka natrium, apakah angka tersebut per sajian atau per 100 g/mL, serta jumlah yang benar-benar akan dimakan. Isi kolom tambahan jika datanya tersedia. Jangan mengisi 0 jika angka tidak diketahui.",
       "Centang kotak konfirmasi setelah cocok dengan label, lalu tekan Hitung dan tampilkan hasil. Pilih Rencanakan sebelum makan untuk membawa jumlah natrium ke rencana harian, atau Siapkan catatan makan bila sudah dikonsumsi. Periksa kembali sebelum menyimpan. Gunakan Periksa natrium tersembunyi untuk membaca bahan. Untuk hidangan gunakan Hitung bahan dan porsi."
@@ -55,7 +55,7 @@ export const GUIDE = [
       "Untuk menghitung porsi yang Anda makan, tekan Hitung bahan dan porsi. Jika pencarian kosong, coba nama yang lebih umum atau bahasa lain."
     ],
     "example": "Cari nasi di TKPI dan rice di USDA. Pilih jenis nasi yang benar-benar mendekati makanan Anda, bukan sekadar angka paling rendah.",
-    "note": "Ini adalah daftar referensi, bukan hasil pemeriksaan laboratorium makanan Anda. Jumlah 9.810 mencakup data dari berbagai sumber, termasuk pangan yang mungkin sama. Untuk produk kemasan, tekan Cari produk kemasan, ketik nama atau barcode, buka detail, lalu cocokkan dengan label asli. Angka natrium tidak tersedia di katalog produk. Fitur tambah data lanjutan hanya diperlukan oleh pengelola data."
+    "note": "Ini adalah daftar referensi, bukan hasil pemeriksaan laboratorium makanan Anda. Jumlah 9.810 mencakup data dari berbagai sumber, termasuk pangan yang mungkin sama. Untuk produk kemasan, tekan Cari produk kemasan, ketik nama atau barcode, atau pilih Foto barcode (opsional), baca dan cocokkan kodenya sebelum mencari. Buka detail lalu cocokkan dengan label asli. Angka natrium tidak tersedia di katalog produk. Fitur tambah data lanjutan hanya diperlukan oleh pengelola data."
   },
   {
     "route": "intelligence",
@@ -111,7 +111,9 @@ export const GUIDE = [
       "Isi jumlah natrium yang sudah dikonsumsi hari ini dalam mg. Angka dari catatan dapat muncul jika seluruh nilai yang dicatat diketahui, tetapi belum tentu seluruh makanan sudah tercatat. Centang pernyataan kelengkapan hanya jika semua konsumsi sebelum rencana sudah diperhitungkan. Isi nol hanya jika benar-benar belum mengonsumsi natrium.",
       "Isi natrium per sajian makanan berikutnya dan jumlah sajian yang direncanakan. Jika datang dari hasil sebelumnya, jumlah yang sudah dihitung akan terisi; gunakan 1 agar tidak dikalikan dua kali. Jika informasi berasal dari per 100 g, hitung dahulu sesuai porsi.",
       "Tekan Hitung rencana. Perhatikan tambahan natrium, subtotal yang diketahui, dan perkiraan total serta selisih terhadap acuan hanya bila data lengkap. Lihat juga simulasi jika porsi dikurangi menjadi separuh atau dikurangi seperempat. Ini pilihan edukatif, bukan target pribadi.",
-      "Jika mendekati atau melebihi acuan, pertimbangkan porsi lain atau bandingkan makanan sejenis. Jika ada angka yang tidak diketahui, jangan mengisi nol untuk membuat total terlihat lebih kecil."
+      "Jika mendekati atau melebihi acuan, pertimbangkan porsi lain atau bandingkan makanan sejenis. Jika ada angka yang tidak diketahui, jangan mengisi nol untuk membuat total terlihat lebih kecil.",
+      "Pada bagian Susun menu harian, pilih tanggal dan cari pangan atau resep dari buku atau daftar pangan. Salin nama dan sumber, kemudian isi sendiri angka yang sudah diperiksa, dasar nilai serta jumlah. Pilih waktu makan dan kelompok pangan, centang konfirmasi lalu simpan. Gunakan Edit atau Hapus jika rencana berubah.",
+      "Periksa subtotal setiap waktu makan dan total sehari. Centang kelengkapan hanya jika seluruh makanan, minuman dan bumbu sudah masuk tanpa penghitungan ganda. Rencana bukan konsumsi aktual; gunakan Catatan makan hanya setelah benar-benar makan. Cadangkan rencana sebelum memperbarui aplikasi."
     ],
     "example": "Sudah tercatat 850 mg, rencana makan satu sajian berisi 760 mg. Perkiraan total 1.610 mg, selisih 390 mg terhadap acuan 2.000 mg.",
     "note": "WHO menganjurkan kurang dari 2.000 mg natrium per hari untuk dewasa. Ini bukan jatah yang wajib dihabiskan dan bukan target pribadi bagi anak atau orang dengan kondisi medis tertentu."
@@ -138,7 +140,7 @@ export const GUIDE = [
       "Isi sumber angka, misalnya label atau hasil hitung. Jika angka tidak tersedia, biarkan kosong agar catatan tidak dianggap nol.",
       "Tekan Simpan catatan setelah makanan benar-benar dikonsumsi. Jika membuka dari tombol Siapkan catatan makan, nama, jumlah dan sumber sudah dibawa sebagai draf. Periksa jumlah sebenarnya, centang konfirmasi, lalu tekan Simpan catatan. Draf tidak langsung tersimpan.",
       "Pada Riwayat, pilih tanggal untuk melihat jumlah yang tercatat dan daftar makanannya. Jangan menganggap hari tanpa catatan berarti tidak mengonsumsi natrium.",
-      "Jika salah memasukkan catatan, hapus catatan yang salah dengan konfirmasi, lalu masukkan yang benar. Simpan cadangan secara berkala."
+      "Jika salah memasukkan catatan, hapus catatan yang salah dengan konfirmasi, lalu masukkan yang benar. Simpan cadangan secara berkala. Gunakan satu tab. Jika data berubah di tab lain, salin isian yang belum tersimpan, muat ulang, lalu periksa kembali. Pada Tren natrium tercatat, pilih 7 atau 30 hari. Subtotal aktual dan rencana terpisah; hari kosong dan angka belum diketahui bukan nol."
     ],
     "example": "Setelah minum satu sajian produk dengan natrium 80 mg, tulis nama minuman, 80 mg, dan sumber label. Hindari mencatat lagi jika sudah disimpan dari NutriVision.",
     "note": "Catatan hanya disimpan di browser yang dipakai dan bukan rekam medis. Data dapat hilang jika data situs dihapus."
@@ -165,7 +167,7 @@ export const GUIDE = [
       "Pilih satu kebiasaan yang ingin diperbaiki. Tulis tindakan yang jelas, misalnya mengukur kecap sebelum memasak, membaca label sebelum membeli, atau menyiapkan rempah agar tidak menambah garam tanpa takaran.",
       "Tekan Tambah target. Bahas dengan keluarga kapan dan bagaimana tindakan tersebut akan dilakukan.",
       "Setelah benar-benar terlaksana, centang target. Jika belum, biarkan belum dicentang. Anda bisa melihat jumlah target yang telah diselesaikan.",
-      "Hapus target yang tidak lagi relevan setelah konfirmasi. Tambah target berikutnya secara bertahap."
+      "Hapus target yang tidak lagi relevan setelah konfirmasi. Tambah target berikutnya secara bertahap. Buka Tantangan Bijak Garam 30 Hari, mulai pada hari ini, lalu tandai kegiatan hanya setelah benar-benar dilakukan. Hari terlewat tidak perlu diisi ulang. Cadangkan kemajuan sebelum pembaruan."
     ],
     "example": "Minggu ini: ukur kecap setiap membuat tumisan; bandingkan natrium dua jenis mi instan saat belanja.",
     "note": "Tidak perlu menuliskan nama, penyakit, atau kondisi kesehatan anggota keluarga. Daftar ini adalah pengingat kebiasaan, bukan pemantauan klinis."
@@ -276,7 +278,7 @@ export const FAQ = [
   ],
   [
     "Bisakah dipakai tanpa internet?",
-    "Sebagian fungsi dirancang untuk digunakan tanpa internet setelah semua file aplikasi tersimpan di perangkat. Kunjungan pertama memerlukan internet. Bantuan AI luar dan font Montserrat mungkin memerlukan koneksi. Kemampuan offline kandidat ini masih perlu diuji."
+    "Sebagian fungsi dirancang untuk digunakan tanpa internet setelah semua file aplikasi tersimpan di perangkat. Kunjungan pertama memerlukan internet. Bantuan AI luar dan font Montserrat mungkin memerlukan koneksi. Foto atlas hanya dapat tersedia offline setelah berhasil dimuat dan tersimpan; kemampuan offline native kandidat ini masih perlu diuji."
   ],
   [
     "Apakah catatan otomatis muncul di ponsel lain?",

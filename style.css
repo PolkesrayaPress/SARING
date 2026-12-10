@@ -316,3 +316,16 @@ body[data-route=home] .photo-grid .photo-image-link[href="#diary"] .photo-frame.
 
 /* Alpha24: private measured portions, existing design tokens. */
 .portion-record{display:flex;gap:12px;align-items:flex-start;flex-wrap:wrap}.portion-record>div{flex:1;min-width:0;overflow-wrap:anywhere}.portion-photo{width:120px;max-width:100%;height:120px;object-fit:contain;object-position:center;background:var(--surface);border-radius:8px;border:1px solid var(--line)}.portion-picker{margin:12px 0}.portion-picker summary{cursor:pointer}
+
+/* Alpha28: scoped trend and challenge components, existing theme tokens. */
+#trendPanel .trend-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}
+#trendPanel .trend-metrics>div{border:1px solid var(--line);border-radius:10px;padding:10px;min-width:0;overflow-wrap:anywhere}
+#trendPanel .trend-metrics strong{display:block;font-size:1.15rem;color:var(--fg)}
+#trendPanel .trend-days{display:grid;gap:6px;margin:12px 0 20px}
+#trendPanel .trend-day{display:grid;grid-template-columns:110px repeat(2,minmax(0,1fr));gap:10px;padding:10px 0;border-bottom:1px solid var(--line);min-width:0}
+#trendPanel .trend-day small,#trendPanel .trend-day span{display:block;overflow-wrap:anywhere}
+#trendPanel .trend-track{height:8px;background:var(--surface-strong);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:5px}
+#trendPanel .trend-track span{height:100%;background:#FF5001}#trendPanel .trend-track .trend-plan{background:#646368}
+#challengePanel progress{width:100%;height:12px;accent-color:#FF5001;margin-bottom:12px}
+#challengePanel .challenge-days{padding-inline-start:26px}#challengePanel .challenge-days li{margin-bottom:10px}#challengePanel .challenge-days li span,#challengePanel .challenge-days li small{display:block}
+@media(max-width:520px){#trendPanel .trend-day{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#trendPanel .trend-day>strong{grid-column:1/-1}#trendPanel .trend-metrics{grid-template-columns:1fr}}
