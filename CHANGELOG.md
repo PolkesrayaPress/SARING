@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## v0.8.3-alpha31
+
+- Revisi khusus gambar beranda sesuai referensi pemilik: empat thumbnail full-bleed 4:3 dengan cover dan titik fokus, hero transparan diperbesar secara proporsional menggunakan foto asli. Identitas, susunan panel, teks, modul, kredit dan data tetap.
+
 ## v0.8.2-alpha30
 
 - Hotfix beranda: lima foto dokumentasi pribadi sesuai kategori; kredit lengkap pemilik foto, framing contain responsif, cache versi baru. Tidak ada perubahan domain atau atlas.

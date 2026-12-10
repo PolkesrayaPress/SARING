@@ -1,0 +1,7 @@
+B31 1440 light 4 cover 4:3, hero uniform scale, credit keyboard, routes, layout PASS
+B31 1440 dark 4 cover 4:3, hero uniform scale, credit keyboard, routes, layout PASS
+B31 768 light 4 cover 4:3, hero uniform scale, credit keyboard, routes, layout PASS
+B31 768 dark 4 cover 4:3, hero uniform scale, credit keyboard, routes, layout PASS
+B31 390 light 4 cover 4:3, hero uniform scale, credit keyboard, routes, layout PASS
+B31 390 dark 4 cover 4:3, hero uniform scale, credit keyboard, routes, layout PASS
+B31 no page errors PASS
