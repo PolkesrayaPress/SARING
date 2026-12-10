@@ -1,0 +1,16 @@
+B28-01 empty actual, planned separately PASS
+B28-02 save, partial, deletion refresh, 30 days PASS
+B28-03 challenge start, mark, revisit, undo, reset preserves diary and plan PASS
+B28-04 layout diary 1440 light PASS
+B28-04 layout diary 1440 dark PASS
+B28-04 layout diary 768 light PASS
+B28-04 layout diary 768 dark PASS
+B28-04 layout diary 390 light PASS
+B28-04 layout diary 390 dark PASS
+B28-04 layout family 1440 light PASS
+B28-04 layout family 1440 dark PASS
+B28-04 layout family 768 light PASS
+B28-04 layout family 768 dark PASS
+B28-04 layout family 390 light PASS
+B28-04 layout family 390 dark PASS
+PAGE ERRORS []
