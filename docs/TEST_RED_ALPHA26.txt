@@ -1,0 +1,96 @@
+TAP version 13
+# Subtest: SCI26-01 ambiguous label text is never a numeric hint
+not ok 1 - SCI26-01 ambiguous label text is never a numeric hint
+  ---
+  duration_ms: 2.555605
+  type: 'test'
+  location: '/mnt/data/saring26work/tests/scientific-alpha26.test.js:6:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Natrium -120 mg
+    
+    120 !== null
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: ~
+  actual: 120
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/saring26work/tests/scientific-alpha26.test.js:6:263)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: SCI26-02 explicit integers and true zero remain valid
+not ok 2 - SCI26-02 explicit integers and true zero remain valid
+  ---
+  duration_ms: 0.501944
+  type: 'test'
+  location: '/mnt/data/saring26work/tests/scientific-alpha26.test.js:7:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    null !== 120
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 120
+  actual: ~
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/saring26work/tests/scientific-alpha26.test.js:7:199)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: SCI26-03 BDD gross 150 g at 80% gives 120 g; 250 mg/100g gives 300 mg
+ok 3 - SCI26-03 BDD gross 150 g at 80% gives 120 g; 250 mg/100g gives 300 mg
+  ---
+  duration_ms: 0.51342
+  type: 'test'
+  ...
+# Subtest: SCI26-04 liquid 180 mg/100mL x 250mL =450; 125mg x 2.5 servings=312.5
+ok 4 - SCI26-04 liquid 180 mg/100mL x 250mL =450; 125mg x 2.5 servings=312.5
+  ---
+  duration_ms: 0.272879
+  type: 'test'
+  ...
+# Subtest: SCI26-05 WHO approximate salt conversion: 5g -> 2000mg, null preserved
+ok 5 - SCI26-05 WHO approximate salt conversion: 5g -> 2000mg, null preserved
+  ---
+  duration_ms: 0.849181
+  type: 'test'
+  ...
+# Subtest: SCI26-06 exact threshold is not below target and incomplete does not imply remaining
+ok 6 - SCI26-06 exact threshold is not below target and incomplete does not imply remaining
+  ---
+  duration_ms: 0.860597
+  type: 'test'
+  ...
+# Subtest: SCI26-07 recipe 500 mg + 300 mg, revised 250 + 300; four servings, 31.25 percent
+ok 7 - SCI26-07 recipe 500 mg + 300 mg, revised 250 + 300; four servings, 31.25 percent
+  ---
+  duration_ms: 0.467834
+  type: 'test'
+  ...
+# Subtest: SCI26-08 review source and AI photo-only value do not become estimates
+ok 8 - SCI26-08 review source and AI photo-only value do not become estimates
+  ---
+  duration_ms: 0.568932
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 6
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 99.996091

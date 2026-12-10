@@ -1,0 +1,172 @@
+TAP version 13
+# Subtest: H29-01 precache uses reload, not stale browser HTTP cache
+not ok 1 - H29-01 precache uses reload, not stale browser HTTP cache
+  ---
+  duration_ms: 73.34112
+  type: 'test'
+  location: '/mnt/data/saring29/tests/hardening-alpha29.test.js:4:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(f.calls.every(r=>r.cache==='reload'))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/saring29/tests/hardening-alpha29.test.js:4:150)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: H29-02 unrelated same-origin requests are not intercepted
+not ok 2 - H29-02 unrelated same-origin requests are not intercepted
+  ---
+  duration_ms: 5.822961
+  type: 'test'
+  location: '/mnt/data/saring29/tests/hardening-alpha29.test.js:5:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + Response {
+    +   [Symbol(headers)]: Headers {},
+    +   [Symbol(state)]: {
+    +     aborted: false,
+    +     body: {
+    +       length: 5,
+    +       source: 'photo',
+    +       stream: <ref *1> ReadableStream {
+    +         [Symbol(kState)]: [Object: null prototype] {
+    +           controller: ReadableByteStreamController {
+    +             [Symbol(kState)]: {
+    +               autoAllocateChunkSize: undefined,
+    +               byobRequest: null,
+    +               cancelAlgorithm: [Function: cancel2Algorithm],
+    +               closeRequested: false,
+    +               highWaterMark: 0,
+    +               pendingPullIntos: [],
+    +               pullAgain: false,
+    +               pullAlgorithm: [Function: pull2Algorithm],
+    +               pulling: false,
+    +               queue: [],
+    +               queueTotalSize: 0,
+    +               started: true,
+    +               stream: [Circular *1]
+    +             },
+    +             [Symbol(kType)]: 'ReadableByteStreamController'
+    +           },
+    +           disturbed: false,
+    +           reader: undefined,
+    +           state: 'readable',
+    +           storedError: undefined,
+    +           transfer: [Object: null prototype] {
+    +             port1: undefined,
+    +             port2: undefined,
+    +             promise: undefined,
+    +             writable: undefined
+    +           }
+    +         },
+    +         [Symbol(kType)]: 'ReadableStream',
+    +         [Symbol(nodejs.webstream.isClosedPromise)]: {
+    +           promise: Promise {
+    +             <pending>,
+    +             [Symbol(async_id_symbol)]: 122,
+    +             [Symbol(trigger_async_id_symbol)]: 113
+    +           },
+    +           reject: [Function (anonymous)],
+    +           resolve: [Function (anonymous)]
+    +         },
+    +         constructor: [class ReadableStream] {
+    +           from: [Function: from]
+    +         }
+    +       }
+    +     },
+    +     cacheState: '',
+    +     headersList: HeadersList {
+    +       [Symbol(headers map sorted)]: null,
+    +       [Symbol(headers map)]: Map(1) {
+    +         'content-type' => {
+    +           name: 'content-type',
+    +           value: 'image/webp'
+    +         }
+    +       },
+    +       cookies: null
+    +     },
+    +     rangeRequested: false,
+    +     requestIncludesCredentials: false,
+    +     status: 200,
+    +     statusText: '',
+    +     timingAllowPassed: false,
+    +     timingInfo: null,
+    +     type: 'default',
+    +     urlList: []
+    +   }
+    + }
+    - undefined
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  actual:
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/saring29/tests/hardening-alpha29.test.js:5:103)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: H29-03 atlas cache verifies SHA and offline reuses verified image
+not ok 3 - H29-03 atlas cache verifies SHA and offline reuses verified image
+  ---
+  duration_ms: 17.535889
+  type: 'test'
+  location: '/mnt/data/saring29/tests/hardening-alpha29.test.js:6:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(f.entries.has(f.scope+path))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/saring29/tests/hardening-alpha29.test.js:6:478)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: H29-04 mismatched atlas photo and unknown path never cached
+not ok 4 - H29-04 mismatched atlas photo and unknown path never cached
+  ---
+  duration_ms: 4.210037
+  type: 'test'
+  location: '/mnt/data/saring29/tests/hardening-alpha29.test.js:7:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    200 !== 502
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 502
+  actual: 200
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/saring29/tests/hardening-alpha29.test.js:7:302)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 0
+# fail 4
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 223.882675

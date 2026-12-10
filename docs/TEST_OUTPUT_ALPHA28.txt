@@ -1,0 +1,826 @@
+TAP version 13
+# Subtest: A01 label preserves basis, composition and requires confirmation
+ok 1 - A01 label preserves basis, composition and requires confirmation
+  ---
+  duration_ms: 1.161806
+  type: 'test'
+  ...
+# Subtest: A02 unread sodium remains null, salt not converted
+ok 2 - A02 unread sodium remains null, salt not converted
+  ---
+  duration_ms: 0.272099
+  type: 'test'
+  ...
+# Subtest: A03 reject package basis
+ok 3 - A03 reject package basis
+  ---
+  duration_ms: 0.320011
+  type: 'test'
+  ...
+# Subtest: A04 reject conflicting read status
+ok 4 - A04 reject conflicting read status
+  ---
+  duration_ms: 0.378128
+  type: 'test'
+  ...
+# Subtest: A05 reject missing basis or unknown basis
+ok 5 - A05 reject missing basis or unknown basis
+  ---
+  duration_ms: 0.142324
+  type: 'test'
+  ...
+# Subtest: A06 drink and condiment mode
+ok 6 - A06 drink and condiment mode
+  ---
+  duration_ms: 0.222754
+  type: 'test'
+  ...
+# Subtest: A07 reject malformed numeric value
+ok 7 - A07 reject malformed numeric value
+  ---
+  duration_ms: 0.323927
+  type: 'test'
+  ...
+# Subtest: A08 explicit zero preserved
+ok 8 - A08 explicit zero preserved
+  ---
+  duration_ms: 0.138779
+  type: 'test'
+  ...
+# Subtest: A22-01 bundled photo IDs, hashes, coverage and pending rights
+ok 9 - A22-01 bundled photo IDs, hashes, coverage and pending rights
+  ---
+  duration_ms: 32.811436
+  type: 'test'
+  ...
+# Subtest: A22-02 reject unknown IDs, paths, duplicate IDs, mismatched kinds and missing credit
+ok 10 - A22-02 reject unknown IDs, paths, duplicate IDs, mismatched kinds and missing credit
+  ---
+  duration_ms: 0.610849
+  type: 'test'
+  ...
+# Subtest: A22-03 exact filename suggestion distinguishes editions, no fuzzy auto-match
+ok 11 - A22-03 exact filename suggestion distinguishes editions, no fuzzy auto-match
+  ---
+  duration_ms: 2.456393
+  type: 'test'
+  ...
+# Subtest: A22-04 export manifest merges only selected ID and preserves all others
+ok 12 - A22-04 export manifest merges only selected ID and preserves all others
+  ---
+  duration_ms: 1.760316
+  type: 'test'
+  ...
+# Subtest: A22-05 failed atlas fetch isolated; valid fetch returns manifest
+ok 13 - A22-05 failed atlas fetch isolated; valid fetch returns manifest
+  ---
+  duration_ms: 0.742977
+  type: 'test'
+  ...
+# Subtest: A22-06 no initial PWA precache for atlas image files; manifest and code included
+ok 14 - A22-06 no initial PWA precache for atlas image files; manifest and code included
+  ---
+  duration_ms: 0.248053
+  type: 'test'
+  ...
+# Subtest: C01 auto load nine packaged files without storage/import
+ok 15 - C01 auto load nine packaged files without storage/import
+  ---
+  duration_ms: 52.529298
+  type: 'test'
+  ...
+# Subtest: C02 source counts and null values
+ok 16 - C02 source counts and null values
+  ---
+  duration_ms: 36.404578
+  type: 'test'
+  ...
+# Subtest: C03 missing shard atomic fallback
+ok 17 - C03 missing shard atomic fallback
+  ---
+  duration_ms: 26.041468
+  type: 'test'
+  ...
+# Subtest: C04 invalid count and repeated IDs rejected
+ok 18 - C04 invalid count and repeated IDs rejected
+  ---
+  duration_ms: 97.518091
+  type: 'test'
+  ...
+# Subtest: C05 base failure does not claim loaded
+ok 19 - C05 base failure does not claim loaded
+  ---
+  duration_ms: 0.313812
+  type: 'test'
+  ...
+# Subtest: C06 old backup with duplicate IDs retained and builtin wins
+ok 20 - C06 old backup with duplicate IDs retained and builtin wins
+  ---
+  duration_ms: 4.109909
+  type: 'test'
+  ...
+# Subtest: C07 capacity with 20000 unique local records
+ok 21 - C07 capacity with 20000 unique local records
+  ---
+  duration_ms: 52.380344
+  type: 'test'
+  ...
+# Subtest: C08 assets hashes and cache manifest match
+ok 22 - C08 assets hashes and cache manifest match
+  ---
+  duration_ms: 5.232776
+  type: 'test'
+  ...
+# Subtest: T01 label 380 x 2
+ok 23 - T01 label 380 x 2
+  ---
+  duration_ms: 1.389098
+  type: 'test'
+  ...
+# Subtest: T02 unknown null, not zero
+ok 24 - T02 unknown null, not zero
+  ---
+  duration_ms: 0.966904
+  type: 'test'
+  ...
+# Subtest: T03 pure salt and MSG
+ok 25 - T03 pure salt and MSG
+  ---
+  duration_ms: 0.236445
+  type: 'test'
+  ...
+# Subtest: T04 basis mismatch, invalid numeric
+ok 26 - T04 basis mismatch, invalid numeric
+  ---
+  duration_ms: 0.534564
+  type: 'test'
+  ...
+# Subtest: T05 reformulation example and zero amount
+ok 27 - T05 reformulation example and zero amount
+  ---
+  duration_ms: 0.424458
+  type: 'test'
+  ...
+# Subtest: T06 incomplete recipe blocks total
+ok 28 - T06 incomplete recipe blocks total
+  ---
+  duration_ms: 0.171688
+  type: 'test'
+  ...
+# Subtest: T07 ingredient presence only
+ok 29 - T07 ingredient presence only
+  ---
+  duration_ms: 21.004857
+  type: 'test'
+  ...
+# Subtest: T08 OCR text parser ambiguity
+ok 30 - T08 OCR text parser ambiguity
+  ---
+  duration_ms: 1.811323
+  type: 'test'
+  ...
+# Subtest: T09 AI modes no guessed plate sodium
+ok 31 - T09 AI modes no guessed plate sodium
+  ---
+  duration_ms: 0.916157
+  type: 'test'
+  ...
+# Subtest: T10 AI invalid and null
+ok 32 - T10 AI invalid and null
+  ---
+  duration_ms: 0.787434
+  type: 'test'
+  ...
+# Subtest: T11 seed validated, source present, duplicates rejected
+ok 33 - T11 seed validated, source present, duplicates rejected
+  ---
+  duration_ms: 1.142417
+  type: 'test'
+  ...
+# Subtest: T12 projection
+ok 34 - T12 projection
+  ---
+  duration_ms: 0.183175
+  type: 'test'
+  ...
+# Subtest: T13 backup validate
+ok 35 - T13 backup validate
+  ---
+  duration_ms: 0.284958
+  type: 'test'
+  ...
+# Subtest: T14 CSV quotes and missing values
+ok 36 - T14 CSV quotes and missing values
+  ---
+  duration_ms: 0.808746
+  type: 'test'
+  ...
+# Subtest: T15 salt equivalent, gram sodium and decimal
+ok 37 - T15 salt equivalent, gram sodium and decimal
+  ---
+  duration_ms: 0.288513
+  type: 'test'
+  ...
+# Subtest: T16 reject malformed CSV/missing field/duplicate
+ok 38 - T16 reject malformed CSV/missing field/duplicate
+  ---
+  duration_ms: 0.285659
+  type: 'test'
+  ...
+# Subtest: D28-01 dates inclusive and empty vs zero vs unknown vs partial
+ok 39 - D28-01 dates inclusive and empty vs zero vs unknown vs partial
+  ---
+  duration_ms: 5.282351
+  type: 'test'
+  ...
+# Subtest: D28-02 plan and actual independent; no data is null
+ok 40 - D28-02 plan and actual independent; no data is null
+  ---
+  duration_ms: 0.79815
+  type: 'test'
+  ...
+# Subtest: D28-03 calendar rollover, invalid dates excluded, names grouped only for numeric entries
+ok 41 - D28-03 calendar rollover, invalid dates excluded, names grouped only for numeric entries
+  ---
+  duration_ms: 0.699081
+  type: 'test'
+  ...
+# Subtest: C28-01 30 unique actions and dates across year
+ok 42 - C28-01 30 unique actions and dates across year
+  ---
+  duration_ms: 0.507553
+  type: 'test'
+  ...
+# Subtest: C28-02 only today, explicit confirmation, undo and no double count
+ok 43 - C28-02 only today, explicit confirmation, undo and no double count
+  ---
+  duration_ms: 1.966326
+  type: 'test'
+  ...
+# Subtest: C28-03 reject malformed backup, duplicate/out of range; old backup intact
+ok 44 - C28-03 reject malformed backup, duplicate/out of range; old backup intact
+  ---
+  duration_ms: 1.806336
+  type: 'test'
+  ...
+# Subtest: D01 source-specific recipe completeness and unique IDs
+ok 45 - D01 source-specific recipe completeness and unique IDs
+  ---
+  duration_ms: 0.85179
+  type: 'test'
+  ...
+# Subtest: D02 local food coverage and missing sodium remains null
+ok 46 - D02 local food coverage and missing sodium remains null
+  ---
+  duration_ms: 0.374934
+  type: 'test'
+  ...
+# Subtest: D03 local aliases distinguish species and preserved foods
+ok 47 - D03 local aliases distinguish species and preserved foods
+  ---
+  duration_ms: 2.226106
+  type: 'test'
+  ...
+# Subtest: D04 per-portion vs whole-recipe and source variants remain separate
+ok 48 - D04 per-portion vs whole-recipe and source variants remain separate
+  ---
+  duration_ms: 0.243436
+  type: 'test'
+  ...
+# Subtest: D05 template never invents sodium, never converts household measures
+ok 49 - D05 template never invents sodium, never converts household measures
+  ---
+  duration_ms: 0.454052
+  type: 'test'
+  ...
+# Subtest: D06 preservation and alternative formulas guarded
+ok 50 - D06 preservation and alternative formulas guarded
+  ---
+  duration_ms: 0.378929
+  type: 'test'
+  ...
+# Subtest: D07 general lookup keeps original catalog and blocks unreviewed local numbers
+ok 51 - D07 general lookup keeps original catalog and blocks unreviewed local numbers
+  ---
+  duration_ms: 71.418655
+  type: 'test'
+  ...
+# Subtest: D08 failure and duplicate validation
+ok 52 - D08 failure and duplicate validation
+  ---
+  duration_ms: 0.729086
+  type: 'test'
+  ...
+# Subtest: D09 new sources cached and route wiring
+ok 53 - D09 new sources cached and route wiring
+  ---
+  duration_ms: 1.941669
+  type: 'test'
+  ...
+# Subtest: H17 local distinct hero, credit, cache and exact selected bytes
+ok 54 - H17 local distinct hero, credit, cache and exact selected bytes
+  ---
+  duration_ms: 2.240639
+  type: 'test'
+  ...
+# Subtest: I01 all Indonesia source filters and null counts
+ok 55 - I01 all Indonesia source filters and null counts
+  ---
+  duration_ms: 38.497625
+  type: 'test'
+  ...
+# Subtest: I02 every candidate guarded, including older ID prefixes
+ok 56 - I02 every candidate guarded, including older ID prefixes
+  ---
+  duration_ms: 3.522134
+  type: 'test'
+  ...
+# Subtest: I03 Indonesia source IDs distinct and search by name/code
+ok 57 - I03 Indonesia source IDs distinct and search by name/code
+  ---
+  duration_ms: 40.285833
+  type: 'test'
+  ...
+# Subtest: I04 old local imports preserved and never duplicate or override built-in review records
+ok 58 - I04 old local imports preserved and never duplicate or override built-in review records
+  ---
+  duration_ms: 8.356022
+  type: 'test'
+  ...
+# Subtest: I05 source warnings and filters in both views, no automatic fill
+ok 59 - I05 source warnings and filters in both views, no automatic fill
+  ---
+  duration_ms: 0.599431
+  type: 'test'
+  ...
+# Subtest: J01 bilingual retrieval from actual catalog without changing data
+ok 60 - J01 bilingual retrieval from actual catalog without changing data
+  ---
+  duration_ms: 68.104913
+  type: 'test'
+  ...
+# Subtest: J02 exact rank and source filter over alias
+ok 61 - J02 exact rank and source filter over alias
+  ---
+  duration_ms: 0.245129
+  type: 'test'
+  ...
+# Subtest: J03 typo fallback bounded and not applied if exact
+ok 62 - J03 typo fallback bounded and not applied if exact
+  ---
+  duration_ms: 0.207341
+  type: 'test'
+  ...
+# Subtest: J04 exact source and review metadata preserved
+ok 63 - J04 exact source and review metadata preserved
+  ---
+  duration_ms: 5.616855
+  type: 'test'
+  ...
+# Subtest: J05 confirmed daily projection and alternatives
+ok 64 - J05 confirmed daily projection and alternatives
+  ---
+  duration_ms: 4.599484
+  type: 'test'
+  ...
+# Subtest: J06 unknown or incomplete never treated as complete
+ok 65 - J06 unknown or incomplete never treated as complete
+  ---
+  duration_ms: 0.308503
+  type: 'test'
+  ...
+# Subtest: J07 confirmed draft preserves source and null, no implicit save
+ok 66 - J07 confirmed draft preserves source and null, no implicit save
+  ---
+  duration_ms: 0.800424
+  type: 'test'
+  ...
+# Subtest: J08 explicit label suggestions only
+ok 67 - J08 explicit label suggestions only
+  ---
+  duration_ms: 0.623618
+  type: 'test'
+  ...
+# Subtest: J09 current routes and no implicit writes in draft helper (static assertion)
+ok 68 - J09 current routes and no implicit writes in draft helper (static assertion)
+  ---
+  duration_ms: 0.814435
+  type: 'test'
+  ...
+# Subtest: J10 cache contains decision module
+ok 69 - J10 cache contains decision module
+  ---
+  duration_ms: 0.371609
+  type: 'test'
+  ...
+# Subtest: F01 exact rank, token search and source
+ok 70 - F01 exact rank, token search and source
+  ---
+  duration_ms: 1.706986
+  type: 'test'
+  ...
+# Subtest: F02 same name across sources remains separate
+ok 71 - F02 same name across sources remains separate
+  ---
+  duration_ms: 6.754384
+  type: 'test'
+  ...
+# Subtest: F03 edible portion and BDD once
+ok 72 - F03 edible portion and BDD once
+  ---
+  duration_ms: 0.407963
+  type: 'test'
+  ...
+# Subtest: F04 complete ingredient subtotal and known total
+ok 73 - F04 complete ingredient subtotal and known total
+  ---
+  duration_ms: 0.858331
+  type: 'test'
+  ...
+# Subtest: F05 unknown and unconfirmed completeness
+ok 74 - F05 unknown and unconfirmed completeness
+  ---
+  duration_ms: 0.179319
+  type: 'test'
+  ...
+# Subtest: F06 prevent aggregate plus component in whole mode
+ok 75 - F06 prevent aggregate plus component in whole mode
+  ---
+  duration_ms: 0.109665
+  type: 'test'
+  ...
+# Subtest: F07 block candidate review values
+ok 76 - F07 block candidate review values
+  ---
+  duration_ms: 0.154403
+  type: 'test'
+  ...
+# Subtest: F08 user confirmations required
+ok 77 - F08 user confirmations required
+  ---
+  duration_ms: 0.131588
+  type: 'test'
+  ...
+# Subtest: F09 portion references and basis mismatch
+ok 78 - F09 portion references and basis mismatch
+  ---
+  duration_ms: 0.843277
+  type: 'test'
+  ...
+# Subtest: F10 6458 real data search with bounded results
+ok 79 - F10 6458 real data search with bounded results
+  ---
+  duration_ms: 49.08492
+  type: 'test'
+  ...
+# Subtest: L01 audit preserves source counts and nulls
+ok 80 - L01 audit preserves source counts and nulls
+  ---
+  duration_ms: 3.841395
+  type: 'test'
+  ...
+# Subtest: L02 reference transcriptions, basis and source locations
+ok 81 - L02 reference transcriptions, basis and source locations
+  ---
+  duration_ms: 0.503617
+  type: 'test'
+  ...
+# Subtest: L03 spelling and edition filter
+ok 82 - L03 spelling and edition filter
+  ---
+  duration_ms: 2.479408
+  type: 'test'
+  ...
+# Subtest: L04 source code lookup and separate raw/prepared values
+ok 83 - L04 source code lookup and separate raw/prepared values
+  ---
+  duration_ms: 1.936521
+  type: 'test'
+  ...
+# Subtest: L05 ingredient search and loadable filter
+ok 84 - L05 ingredient search and loadable filter
+  ---
+  duration_ms: 2.290212
+  type: 'test'
+  ...
+# Subtest: L06 suggestions exact, no substitutions for preserved or cooked forms
+ok 85 - L06 suggestions exact, no substitutions for preserved or cooked forms
+  ---
+  duration_ms: 1.404211
+  type: 'test'
+  ...
+# Subtest: M25-01 validate date, positive quantity, meal, category, source and confirmation
+ok 86 - M25-01 validate date, positive quantity, meal, category, source and confirmation
+  ---
+  duration_ms: 3.030065
+  type: 'test'
+  ...
+# Subtest: M25-02 exact math, meal grouping and date exclusion
+ok 87 - M25-02 exact math, meal grouping and date exclusion
+  ---
+  duration_ms: 0.528375
+  type: 'test'
+  ...
+# Subtest: M25-03 unknown, empty, incomplete and threshold are distinct
+ok 88 - M25-03 unknown, empty, incomplete and threshold are distinct
+  ---
+  duration_ms: 0.521574
+  type: 'test'
+  ...
+# Subtest: M25-04 backup round trip is additive, no diary writes, duplicate and over-limit rejected
+ok 89 - M25-04 backup round trip is additive, no diary writes, duplicate and over-limit rejected
+  ---
+  duration_ms: 1.967217
+  type: 'test'
+  ...
+# Subtest: M25-05 no derived sodium or arbitrary fields trusted
+ok 90 - M25-05 no derived sodium or arbitrary fields trusted
+  ---
+  duration_ms: 0.361954
+  type: 'test'
+  ...
+# Subtest: P24-01 measured net weight requires positive number and explicit confirmation
+ok 91 - P24-01 measured net weight requires positive number and explicit confirmation
+  ---
+  duration_ms: 1.758814
+  type: 'test'
+  ...
+# Subtest: P24-02 matches exact name and gram only; explicit confirmation required
+ok 92 - P24-02 matches exact name and gram only; explicit confirmation required
+  ---
+  duration_ms: 1.049528
+  type: 'test'
+  ...
+# Subtest: P24-03 optional legacy backup and new round trip; duplicate IDs reject
+ok 93 - P24-03 optional legacy backup and new round trip; duplicate IDs reject
+  ---
+  duration_ms: 0.728766
+  type: 'test'
+  ...
+# Subtest: P24-04 photo never sets weight or sodium, unsafe image rejected
+ok 94 - P24-04 photo never sets weight or sodium, unsafe image rejected
+  ---
+  duration_ms: 0.235193
+  type: 'test'
+  ...
+# Subtest: P01 actual catalog count, unique string barcodes, sodium all null
+ok 95 - P01 actual catalog count, unique string barcodes, sodium all null
+  ---
+  duration_ms: 3.274213
+  type: 'test'
+  ...
+# Subtest: P02 actual names and composition completeness
+ok 96 - P02 actual names and composition completeness
+  ---
+  duration_ms: 1.225262
+  type: 'test'
+  ...
+# Subtest: P03 barcode leading zeros and Indonesian composition
+ok 97 - P03 barcode leading zeros and Indonesian composition
+  ---
+  duration_ms: 7.239543
+  type: 'test'
+  ...
+# Subtest: P04 searchable product/brand/category, bounded results and empty query
+ok 98 - P04 searchable product/brand/category, bounded results and empty query
+  ---
+  duration_ms: 22.698232
+  type: 'test'
+  ...
+# Subtest: P05 incomplete shard and invalid sodium rejected
+ok 99 - P05 incomplete shard and invalid sodium rejected
+  ---
+  duration_ms: 33.185008
+  type: 'test'
+  ...
+# Subtest: P06 source hashes, cache and asset size
+ok 100 - P06 source hashes, cache and asset size
+  ---
+  duration_ms: 2.290263
+  type: 'test'
+  ...
+# Subtest: P07 local photographs, automatic load, attribution and cache
+ok 101 - P07 local photographs, automatic load, attribution and cache
+  ---
+  duration_ms: 1.344441
+  type: 'test'
+  ...
+# Subtest: P08 missing composition has no detected terms, no numeric inference
+ok 102 - P08 missing composition has no detected terms, no numeric inference
+  ---
+  duration_ms: 5.368961
+  type: 'test'
+  ...
+# Subtest: SCAN27-01 GTIN check digit and leading zero
+ok 103 - SCAN27-01 GTIN check digit and leading zero
+  ---
+  duration_ms: 1.662389
+  type: 'test'
+  ...
+# Subtest: SCAN27-02 exact matching, UPC alias and no partial lookup
+ok 104 - SCAN27-02 exact matching, UPC alias and no partial lookup
+  ---
+  duration_ms: 0.69825
+  type: 'test'
+  ...
+# Subtest: SCAN27-03 clean EAN13, EAN8, UPC including rotation and reverse
+ok 105 - SCAN27-03 clean EAN13, EAN8, UPC including rotation and reverse
+  ---
+  duration_ms: 47.824967
+  type: 'test'
+  ...
+# Subtest: SCAN27-04 rejects invalid checksum, blank and clipped image
+ok 106 - SCAN27-04 rejects invalid checksum, blank and clipped image
+  ---
+  duration_ms: 6.00002
+  type: 'test'
+  ...
+# Subtest: SCAN27-05 native results strict GTIN, distinct codes, canonical UPC
+ok 107 - SCAN27-05 native results strict GTIN, distinct codes, canonical UPC
+  ---
+  duration_ms: 0.281263
+  type: 'test'
+  ...
+# Subtest: SCAN27-06 native text remains separate, blank and invalid data handled
+ok 108 - SCAN27-06 native text remains separate, blank and invalid data handled
+  ---
+  duration_ms: 0.582847
+  type: 'test'
+  ...
+# Subtest: SCAN27-07 file guard
+ok 109 - SCAN27-07 file guard
+  ---
+  duration_ms: 0.211779
+  type: 'test'
+  ...
+# Subtest: SCAN27-08 multiple codes remain distinct, no single candidate selection
+ok 110 - SCAN27-08 multiple codes remain distinct, no single candidate selection
+  ---
+  duration_ms: 4.518702
+  type: 'test'
+  ...
+# Subtest: SCI26-01 ambiguous label text is never a numeric hint
+ok 111 - SCI26-01 ambiguous label text is never a numeric hint
+  ---
+  duration_ms: 1.803632
+  type: 'test'
+  ...
+# Subtest: SCI26-02 explicit integers and true zero remain valid
+ok 112 - SCI26-02 explicit integers and true zero remain valid
+  ---
+  duration_ms: 0.150747
+  type: 'test'
+  ...
+# Subtest: SCI26-03 BDD gross 150 g at 80% gives 120 g; 250 mg/100g gives 300 mg
+ok 113 - SCI26-03 BDD gross 150 g at 80% gives 120 g; 250 mg/100g gives 300 mg
+  ---
+  duration_ms: 0.300612
+  type: 'test'
+  ...
+# Subtest: SCI26-04 liquid 180 mg/100mL x 250mL =450; 125mg x 2.5 servings=312.5
+ok 114 - SCI26-04 liquid 180 mg/100mL x 250mL =450; 125mg x 2.5 servings=312.5
+  ---
+  duration_ms: 0.13295
+  type: 'test'
+  ...
+# Subtest: SCI26-05 WHO approximate salt conversion: 5g -> 2000mg, null preserved
+ok 115 - SCI26-05 WHO approximate salt conversion: 5g -> 2000mg, null preserved
+  ---
+  duration_ms: 0.37877
+  type: 'test'
+  ...
+# Subtest: SCI26-06 exact threshold is not below target and incomplete does not imply remaining
+ok 116 - SCI26-06 exact threshold is not below target and incomplete does not imply remaining
+  ---
+  duration_ms: 0.597127
+  type: 'test'
+  ...
+# Subtest: SCI26-07 recipe 500 mg + 300 mg, revised 250 + 300; four servings, 31.25 percent
+ok 117 - SCI26-07 recipe 500 mg + 300 mg, revised 250 + 300; four servings, 31.25 percent
+  ---
+  duration_ms: 0.353942
+  type: 'test'
+  ...
+# Subtest: SCI26-08 review source and AI photo-only value do not become estimates
+ok 118 - SCI26-08 review source and AI photo-only value do not become estimates
+  ---
+  duration_ms: 0.397438
+  type: 'test'
+  ...
+# Subtest: K23-01 trace preserves contributions, source and basis, reconciles totals
+ok 119 - K23-01 trace preserves contributions, source and basis, reconciles totals
+  ---
+  duration_ms: 2.020166
+  type: 'test'
+  ...
+# Subtest: K23-02 unknown contributes null, never false total or percent
+ok 120 - K23-02 unknown contributes null, never false total or percent
+  ---
+  duration_ms: 0.215033
+  type: 'test'
+  ...
+# Subtest: K23-03 zero quantity vs unknown and zero denominator
+ok 121 - K23-03 zero quantity vs unknown and zero denominator
+  ---
+  duration_ms: 0.297257
+  type: 'test'
+  ...
+# Subtest: K23-04 invalid inputs or missing source are rejected
+ok 122 - K23-04 invalid inputs or missing source are rejected
+  ---
+  duration_ms: 0.435615
+  type: 'test'
+  ...
+# Subtest: K23-05 increase is not presented as reduction
+ok 123 - K23-05 increase is not presented as reduction
+  ---
+  duration_ms: 0.184418
+  type: 'test'
+  ...
+# Subtest: K23-06 approved identity and retained slogan
+ok 124 - K23-06 approved identity and retained slogan
+  ---
+  duration_ms: 1.352332
+  type: 'test'
+  ...
+# Subtest: FONT01 Montserrat family, variable weights and swap stylesheet
+ok 125 - FONT01 Montserrat family, variable weights and swap stylesheet
+  ---
+  duration_ms: 0.948747
+  type: 'test'
+  ...
+# Subtest: FONT02 shared form inheritance and no font override by light theme
+ok 126 - FONT02 shared form inheritance and no font override by light theme
+  ---
+  duration_ms: 0.357157
+  type: 'test'
+  ...
+# Subtest: UI01 exact footer credits and all module links
+ok 127 - UI01 exact footer credits and all module links
+  ---
+  duration_ms: 1.562429
+  type: 'test'
+  ...
+# Subtest: UI02 palette and defaults, version consistency
+ok 128 - UI02 palette and defaults, version consistency
+  ---
+  duration_ms: 0.323116
+  type: 'test'
+  ...
+# Subtest: UI03 question count and FAQ retained (source check)
+ok 129 - UI03 question count and FAQ retained (source check)
+  ---
+  duration_ms: 0.337878
+  type: 'test'
+  ...
+# Subtest: UI04 selected text contrast pairs >=4.5:1
+ok 130 - UI04 selected text contrast pairs >=4.5:1
+  ---
+  duration_ms: 0.295064
+  type: 'test'
+  ...
+# Subtest: UX01 complete practical guide for all 12 modules and analysis, backup, troubleshooting
+ok 131 - UX01 complete practical guide for all 12 modules and analysis, backup, troubleshooting
+  ---
+  duration_ms: 2.649704
+  type: 'test'
+  ...
+# Subtest: UX02 twenty distinct questions and practical answers, no deployment instructions
+ok 132 - UX02 twenty distinct questions and practical answers, no deployment instructions
+  ---
+  duration_ms: 0.261783
+  type: 'test'
+  ...
+# Subtest: UX03 footer visible without header jump button; no broken links
+ok 133 - UX03 footer visible without header jump button; no broken links
+  ---
+  duration_ms: 0.189155
+  type: 'test'
+  ...
+# Subtest: UX04 button navigation and light-mode hierarchy declared
+ok 134 - UX04 button navigation and light-mode hierarchy declared
+  ---
+  duration_ms: 0.427723
+  type: 'test'
+  ...
+# Subtest: UX05 user guide accessible in cache, advanced controls retained and optional
+ok 135 - UX05 user guide accessible in cache, advanced controls retained and optional
+  ---
+  duration_ms: 0.486792
+  type: 'test'
+  ...
+# Subtest: UX06 contrast on selected new menu, panel and hero colors at least 4.5:1
+ok 136 - UX06 contrast on selected new menu, panel and hero colors at least 4.5:1
+  ---
+  duration_ms: 0.30596
+  type: 'test'
+  ...
+1..136
+# tests 136
+# suites 0
+# pass 136
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 775.899133

@@ -1,0 +1,137 @@
+TAP version 13
+# Subtest: M25-01 validate date, positive quantity, meal, category, source and confirmation
+not ok 1 - M25-01 validate date, positive quantity, meal, category, source and confirmation
+  ---
+  duration_ms: 1.30704
+  type: 'test'
+  location: '/mnt/data/saring25work/tests/menu-planner.test.js:4:1'
+  failureType: 'testCodeFailure'
+  error: 'c.menuRecord is not a function'
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/saring25work/tests/menu-planner.test.js:4:109)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: M25-02 exact math, meal grouping and date exclusion
+not ok 2 - M25-02 exact math, meal grouping and date exclusion
+  ---
+  duration_ms: 0.225832
+  type: 'test'
+  location: '/mnt/data/saring25work/tests/menu-planner.test.js:5:1'
+  failureType: 'testCodeFailure'
+  error: 'c.menuSummary is not a function'
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/saring25work/tests/menu-planner.test.js:5:191)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: M25-03 unknown, empty, incomplete and threshold are distinct
+not ok 3 - M25-03 unknown, empty, incomplete and threshold are distinct
+  ---
+  duration_ms: 0.172464
+  type: 'test'
+  location: '/mnt/data/saring25work/tests/menu-planner.test.js:6:1'
+  failureType: 'testCodeFailure'
+  error: 'c.menuSummary is not a function'
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/saring25work/tests/menu-planner.test.js:6:82)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: M25-04 backup round trip is additive, no diary writes, duplicate and over-limit rejected
+not ok 4 - M25-04 backup round trip is additive, no diary writes, duplicate and over-limit rejected
+  ---
+  duration_ms: 4.603012
+  type: 'test'
+  location: '/mnt/data/saring25work/tests/menu-planner.test.js:7:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+    + undefined
+    - [
+    -   {
+    -     amount: 75,
+    -     basis: '100g',
+    -     category: 'sayur',
+    -     confirmed: true,
+    -     date: '2026-12-08',
+    -     id: 'm1',
+    -     meal: 'pagi',
+    -     name: 'Kalakai',
+    -     source: 'TKPI fixture, segar, 100 g BDD',
+    -     unit: 'g',
+    -     value: 7
+    -   }
+    - ]
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    0:
+      id: 'm1'
+      date: '2026-12-08'
+      meal: 'pagi'
+      category: 'sayur'
+      name: 'Kalakai'
+      amount: 75
+      unit: 'g'
+      basis: '100g'
+      value: 7
+      source: 'TKPI fixture, segar, 100 g BDD'
+      confirmed: true
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/saring25work/tests/menu-planner.test.js:7:201)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: M25-05 no derived sodium or arbitrary fields trusted
+not ok 5 - M25-05 no derived sodium or arbitrary fields trusted
+  ---
+  duration_ms: 0.184992
+  type: 'test'
+  location: '/mnt/data/saring25work/tests/menu-planner.test.js:8:1'
+  failureType: 'testCodeFailure'
+  error: 'c.menuRecord is not a function'
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/saring25work/tests/menu-planner.test.js:8:76)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 0
+# fail 5
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 110.001041
