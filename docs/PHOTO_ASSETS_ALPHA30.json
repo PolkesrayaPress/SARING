@@ -1,0 +1,67 @@
+[
+  {
+    "route": "hero",
+    "upload": "hero.webp",
+    "path": "assets/photos/hero-nasi-campur.webp",
+    "source_sha256": "a982951865857b621d2a7b1f171a542b027662cc80fddce9e0804a6193b63cb0",
+    "sha256": "d2dbded22094e45de744954bd23792456943dd07da0a671acbcb14dacf2b58dc",
+    "width": 1500,
+    "height": 1225,
+    "bytes": 248826,
+    "credit": "Yetti Wira Citerawati SY, S.Pd., S.Gz., M.Pd.",
+    "rights": "Dokumentasi pribadi; bukan lisensi terbuka.",
+    "provenance": "USER_REPORTED"
+  },
+  {
+    "route": "vision",
+    "upload": "periksa.webp",
+    "path": "assets/photos/label-gizi.webp",
+    "source_sha256": "ca0d1680e9c7a3c37d602b64c15ad4cde09b11c0c5d58b72661983e6fb11c2ce",
+    "sha256": "05a28aaf0314884619964666d26083424274a6f48fefb65dcb31a2c6ffd9d68c",
+    "width": 750,
+    "height": 1000,
+    "bytes": 174576,
+    "credit": "Yetti Wira Citerawati SY, S.Pd., S.Gz., M.Pd.",
+    "rights": "Dokumentasi pribadi; bukan lisensi terbuka.",
+    "provenance": "USER_REPORTED"
+  },
+  {
+    "route": "recipe",
+    "upload": "masak.webp",
+    "path": "assets/photos/bumbu-indonesia.webp",
+    "source_sha256": "dcb4af8bd21580bc374cf1826f42f7ce24912227235a270abeb48dc82ecb006f",
+    "sha256": "59024a5e90de53d2aa05770223a75709040c6ac5346d1ad73cf7b324b951d749",
+    "width": 750,
+    "height": 1000,
+    "bytes": 195980,
+    "credit": "Yetti Wira Citerawati SY, S.Pd., S.Gz., M.Pd.",
+    "rights": "Dokumentasi pribadi; bukan lisensi terbuka.",
+    "provenance": "USER_REPORTED"
+  },
+  {
+    "route": "products",
+    "upload": "bijak.webp",
+    "path": "assets/photos/belanja.webp",
+    "source_sha256": "5ef9d692b732f5365b1b1d1787e9173edcf4f07c77c7e5226729b2b48e444197",
+    "sha256": "b8e5250cd0d8adb1af6a50cc81f245774f50a5756ac808b44e757b512ddfd31d",
+    "width": 750,
+    "height": 1000,
+    "bytes": 180346,
+    "credit": "Yetti Wira Citerawati SY, S.Pd., S.Gz., M.Pd.",
+    "rights": "Dokumentasi pribadi; bukan lisensi terbuka.",
+    "provenance": "USER_REPORTED"
+  },
+  {
+    "route": "diary",
+    "upload": "catat makanan.png",
+    "path": "assets/photos/catatan-makan.webp",
+    "source_sha256": "46f637e35a5cc2dff2cc264d0160ed89ec4cf247256a99e1f5f0d5302c53c58a",
+    "sha256": "f7fb23ed0a6f949b7486fefcad471dd7dc35c644400796100dc00b7455c3d060",
+    "width": 924,
+    "height": 1000,
+    "bytes": 239302,
+    "credit": "Yetti Wira Citerawati SY, S.Pd., S.Gz., M.Pd.",
+    "rights": "Dokumentasi pribadi; bukan lisensi terbuka.",
+    "provenance": "USER_REPORTED"
+  }
+]

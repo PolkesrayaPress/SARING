@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## v0.8.2-alpha30
+
+- Hotfix beranda: lima foto dokumentasi pribadi sesuai kategori; kredit lengkap pemilik foto, framing contain responsif, cache versi baru. Tidak ada perubahan domain atau atlas.
+
 ## v0.8.1-alpha29
 
 - Runtime hardening: penolakan penulisan snapshot lama di transaksi IndexedDB; ekspor membaca catatan tersimpan terbaru.

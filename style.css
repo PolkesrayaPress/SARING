@@ -277,17 +277,17 @@ body[data-route=home] .module-grid .card.module{min-height:140px;padding:16px;bo
 @media(max-width:520px){.editorial-hero.hero::before{display:none}.editorial-hero .hero-visual{background:radial-gradient(circle,#FF983F,#B84417);border-radius:50%;padding:5px}}
 .editorial-hero .photo-credit small{color:#EFEFEF}
 
-/* Alpha17: dedicated hero photograph, contained desktop image; crop only spare wood on mobile. */
+/* Alpha30: transparent personal hero; separate text and image areas, no crop. */
 .editorial-hero.hero{--hero-base:#242122;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:0;min-height:clamp(340px,39vw,510px);padding:clamp(24px,4vw,56px);align-items:center;background:var(--hero-base)}
 html[data-theme=light] .editorial-hero.hero{--hero-base:#FCF9F5;background:var(--hero-base)}
 .editorial-hero.hero::before{display:none}
 .editorial-hero .hero-copy{z-index:3;grid-column:1;max-width:100%;}
 .editorial-hero.hero h1{font-size:clamp(2.05rem,3.65vw,3.6rem)}
-.editorial-hero .hero-visual{position:absolute;inset:0;margin:0;width:100%;max-width:none;height:100%;padding:0;border-radius:0;background:var(--hero-base);z-index:1;justify-self:stretch;overflow:hidden}
+.editorial-hero .hero-visual{position:absolute;inset:0 0 0 40%;margin:0;width:auto;max-width:none;height:100%;padding:0;border-radius:0;background:var(--hero-base);z-index:1;justify-self:stretch;overflow:hidden}
 .editorial-hero .hero-photo{position:absolute;inset:0;width:100%;height:100%;max-width:none;aspect-ratio:auto;border:0;border-radius:0;background:var(--hero-base);box-shadow:none;overflow:hidden}
 .editorial-hero .hero-photo>span{position:absolute;right:8%;color:var(--ink)}
-.editorial-hero .hero-photo img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:contain;object-position:right center}
-.editorial-hero .hero-photo.loaded::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,var(--hero-base) 0%,var(--hero-base) 42%,transparent 49%)}
+.editorial-hero .hero-photo img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:contain;object-position:center}
+.editorial-hero .hero-photo.loaded::after{display:none}
 .editorial-hero .hero-visual .photo-attribution{z-index:4;inset:12px 12px auto auto}
 .editorial-hero .hero-visual .photo-credit :is(a,small,strong){color:#EFEFEF}
 @media(max-width:850px){
@@ -295,15 +295,14 @@ html[data-theme=light] .editorial-hero.hero{--hero-base:#FCF9F5;background:var(-
  .editorial-hero .hero-copy{padding:26px 22px 24px;grid-column:1;max-width:100%}
  .editorial-hero.hero h1{font-size:clamp(2.45rem,8vw,3.9rem)}
  .editorial-hero .hero-visual{position:relative;inset:auto;grid-column:1;aspect-ratio:6/5;height:auto;width:100%;overflow:hidden}
- .editorial-hero .hero-photo img{object-fit:cover;object-position:right center}
+ .editorial-hero .hero-photo img{object-fit:contain;object-position:center}
  .editorial-hero .hero-photo.loaded::after{display:none}
 }
 
-/* Alpha20: portrait diary image, centered bowl in a fixed landscape frame. */
-body[data-route=home] .photo-grid .photo-image-link[href="#diary"] .photo-frame{position:relative;display:grid;isolation:isolate;background:linear-gradient(120deg,#302C2D,#484345);overflow:hidden}
-html[data-theme=light] body[data-route=home] .photo-grid .photo-image-link[href="#diary"] .photo-frame{background:linear-gradient(120deg,#E0DAD5,#F7F3F0)}
-body[data-route=home] .photo-grid .photo-image-link[href="#diary"] .photo-frame.loaded img{position:absolute;inset:0 auto 0 50%;width:62.5%;height:100%;max-width:none;min-width:0;transform:translateX(-50%);object-fit:cover;object-position:50% 76%;display:block}
-
+/* Alpha30: all four portrait photos fit without crop; uniform frame and neutral theme background. */
+body[data-route=home] .photo-grid .photo-frame{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(120deg,#302C2D,#484345)}
+html[data-theme=light] body[data-route=home] .photo-grid .photo-frame{background:linear-gradient(120deg,#E0DAD5,#F7F3F0)}
+body[data-route=home] .photo-grid .photo-frame img{position:absolute;inset:0;width:100%;height:100%;max-width:none;min-width:0;object-fit:contain;object-position:center}
 /* Alpha22: scoped atlas; approved palette unchanged. */
 .atlas-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}.atlas-count{grid-column:1/-1}.atlas-tile{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface);min-width:0}.atlas-tile>.card{margin:0;border:0;border-radius:0;box-shadow:none}.atlas-figure{margin:0;max-width:640px}.atlas-figure img,.atlas-import img{display:block;width:100%;height:240px;object-fit:contain;object-position:center;background:var(--surface-strong);border-radius:8px}.atlas-tile .atlas-figure img{height:190px;border-radius:0}.atlas-figure figcaption{padding:6px 10px;font-size:.8rem;overflow-wrap:anywhere}.atlas-figure figcaption details{margin:0}.atlas-missing{display:grid;place-items:center;min-height:100px;padding:12px;background:var(--surface-strong);color:var(--ink);border:1px dashed var(--line);border-radius:8px}.atlas-tile .atlas-missing{min-height:190px}.atlas-manager{max-width:1000px;margin:0 auto;padding:clamp(12px,3vw,30px)}.atlas-import{overflow-wrap:anywhere}.atlas-import img{max-width:350px}.atlas-import label{display:block;margin:12px 0}.atlas-import input:not([type=checkbox]),.atlas-import select{max-width:100%;width:100%}
 .atlas-value{padding:8px 12px;margin:0;color:var(--ink);font-weight:700}.atlas-value small{font-weight:400;color:var(--muted)}
@@ -329,3 +328,5 @@ body[data-route=home] .photo-grid .photo-image-link[href="#diary"] .photo-frame.
 #challengePanel progress{width:100%;height:12px;accent-color:#FF5001;margin-bottom:12px}
 #challengePanel .challenge-days{padding-inline-start:26px}#challengePanel .challenge-days li{margin-bottom:10px}#challengePanel .challenge-days li span,#challengePanel .challenge-days li small{display:block}
 @media(max-width:520px){#trendPanel .trend-day{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#trendPanel .trend-day>strong{grid-column:1/-1}#trendPanel .trend-metrics{grid-template-columns:1fr}}
+
+@media(min-width:851px){.editorial-hero.hero{grid-template-columns:minmax(0,38%) minmax(0,62%)}.editorial-hero .hero-visual{inset:0 0 0 42%}}

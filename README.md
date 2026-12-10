@@ -6,13 +6,13 @@
 
 **Aplikasi edukasi gizi preventif untuk membantu masyarakat lebih bijak mengonsumsi garam dan natrium.**
 
-**Versi:** `0.8.1-alpha29` · **Status:** Alpha Candidate · **Akses:** Gratis · **Katalog:** 9.810 referensi pangan awal + 9.266 entri produk + 85 entri pangan Dayak + 75 contoh resep lintas edisi
+**Versi:** `0.8.2-alpha30` · **Status:** Alpha Candidate · **Akses:** Gratis · **Katalog:** 9.810 referensi pangan awal + 9.266 entri produk + 85 entri pangan Dayak + 75 contoh resep lintas edisi
 
 SARING membantu masyarakat memeriksa informasi gizi pada kemasan, mengenali sumber natrium tersembunyi, mencari informasi pangan, menghitung jumlah natrium sesuai porsi, membandingkan pilihan makanan, serta mencoba mengurangi garam dalam masakan. Aplikasi ini gratis, nonkomersial, dan tidak memerlukan akun.
 
 SARING ditujukan untuk masyarakat umum, keluarga, mahasiswa, pendidik, dan pendamping kegiatan literasi gizi. Aplikasi ini bukan alat diagnosis, terapi, atau pengganti penilaian tenaga kesehatan.
 
-> **Status paket:** v0.8.1-alpha29, kandidat uji lokal/terbatas. Seluruh katalog sudah dibundel, tetapi hak redistribusi TKPI, NutriSurvey, AndraFarm dan CSV produk Indonesia, kedua buku pangan Dayak serta foto Catat Makanan baru belum dipastikan. Jangan memublikasikan paket lengkap melalui repository atau website publik sebelum ketentuan sumber dipenuhi. Status gratis tidak dengan sendirinya memberikan hak redistribusi.
+> **Status paket:** v0.8.2-alpha30, kandidat uji lokal/terbatas. Seluruh katalog sudah dibundel, tetapi hak redistribusi TKPI, NutriSurvey, AndraFarm dan CSV produk Indonesia, kedua buku pangan Dayak dan hak publikasi dokumentasi foto belum dipastikan secara independen. Jangan memublikasikan paket lengkap melalui repository atau website publik sebelum ketentuan sumber dipenuhi. Status gratis tidak dengan sendirinya memberikan hak redistribusi.
 
 ## Isi README
 
@@ -112,12 +112,12 @@ Data berasal dari dua buku karya Yetti Wira Citerawati SY dan Anisa Silvianti: *
 
 ## Katalog produk dan foto beranda
 
-Foto Catat Makanan berformat potret dibingkai secara khusus agar mangkuk tampil utuh di tengah. Area samping memakai warna netral sesuai tema. File foto asli dan hero tidak diubah.
+Alpha30 mengganti lima foto beranda dengan dokumentasi pribadi Yetti Wira Citerawati SY, S.Pd., S.Gz., M.Pd. sesuai kategori. Foto potret ditampilkan utuh di tengah dengan area samping netral, hero transparan terpisah dari teks.
 
 - Buka **04 Daftar pangan → Cari produk kemasan** (juga tersedia melalui Periksa foto & label serta Bandingkan makanan). Cari nama, merek, kategori atau barcode. Pilih Lihat detail untuk membaca komposisi dan indikasi sumber natrium.
 - 9.266 barcode unik berasal dari CSV pengguna; 8.856 memiliki nama dan 1.551 memiliki komposisi. Semua nilai natrium tetap tidak diketahui. Sebagian entri bukan pangan atau tidak lengkap. Selalu cocokkan produk dengan kemasan aktual.
 - Teruskan nama dan komposisi ke pemeriksaan label atau detektor bahan; masukkan sendiri angka dari label untuk kalkulator dan rencana makan. Pembanding dapat memilih nama produk A dan B berturut-turut, lalu isi kedua angka serta sumber; tidak ada angka yang diisi otomatis.
-- Empat kartu aksi menggunakan foto nyata unggahan pengguna, tersimpan di `assets/photos/` dalam format WebP. Foto tampil otomatis tanpa akses ke Wikimedia. Atribusi dan lisensi tampil sebagai panel di atas foto ketika kursor diarahkan; tombol informasi dapat disentuh atau diaktifkan melalui keyboard. Tidak ada teks teknis atau kredit di bawah foto. Hero menggunakan gambar nasi campur tersendiri yang diunggah pengguna, hasil penyuntingan AI dari foto sumber Kandhi Bharata (Pexels); kredit dan keterangan penyuntingan tersedia di atas gambar. Tiga foto kegiatan lama dipertahankan; foto Catat Makanan diganti dengan unggahan hidangan lokal (kredit pembuat dan izin publikasi belum dikonfirmasi). Atribusi juga tersedia di [PHOTO_CREDITS.md](PHOTO_CREDITS.md). Foto masuk daftar cache PWA; uji offline pada hosting masih diperlukan. Kartu tetap berfungsi jika gambar gagal dimuat.
+- Empat kartu aksi dan hero menggunakan lima foto dokumentasi pribadi terbaru, disimpan lokal dalam WebP. Kredit dan informasi hak penggunaan tampil melalui ikon informasi (hover, sentuhan atau keyboard). Tidak ada lisensi terbuka atau klaim dukungan merek. Lihat [PHOTO_CREDITS.md](PHOTO_CREDITS.md). Foto masuk cache PWA; uji native belum dilakukan. Kartu tetap berfungsi jika foto gagal dimuat.
 - Database produk tersedia sebagai sepuluh bagian JSON dengan manifest dan dimuat saat katalog dibuka, bukan pada startup wajib. Converter opsional di `tools/convert_products.py` memerlukan CSV asli pengguna dan Python standar; tidak diperlukan untuk menjalankan aplikasi.
 
 ## Integrasi fungsi alpha12 yang dipertahankan
@@ -196,7 +196,7 @@ Baca [DATA_SOURCES.md](DATA_SOURCES.md) untuk atribusi, ketentuan penggunaan, ba
 
 ## Desain dan aksesibilitas
 
-Alpha18 mempertahankan tata letak Arang Oranye dari alpha16: beranda selebar area konten, navigasi atas, hero hampir setinggi banner dengan gambar nasi campur pilihan pengguna, panel natrium harian, empat kartu fotografi dan kisi 12 modul. Menu kiri tetap tersedia di halaman modul. Kartu satu baris memakai warna yang seragam. Palet, Montserrat, logo dan footer dipertahankan. Angka harian berasal dari catatan, bukan angka contoh; catatan kosong, gagal dibaca dan angka belum diketahui dibedakan.
+Alpha18 mempertahankan tata letak Arang Oranye dari alpha16: beranda selebar area konten, navigasi atas, hero dengan gambar dokumentasi pribadi terbaru (alpha30), panel natrium harian, empat kartu fotografi dan kisi 12 modul. Menu kiri tetap tersedia di halaman modul. Kartu satu baris memakai warna yang seragam. Palet, Montserrat, logo dan footer dipertahankan. Angka harian berasal dari catatan, bukan angka contoh; catatan kosong, gagal dibaca dan angka belum diketahui dibedakan.
 
 | Warna | Kode HEX | Peran visual |
 |---|---|---|
@@ -288,7 +288,7 @@ Paket lengkap memuat seluruh source, katalog, tes dan dokumentasi. Seluruh file 
 
 Kerangka POLKESRAYA AI ENGINEERING | Chat Edition v2.1-alpha1. Alpha18 menambah pangan dan contoh resep lokal, serta mengganti foto Catat Makanan di atas alpha17. Alpha20 memperbaiki pembingkaian foto dan konsistensi versi. Alpha21 menambah audit data lokal, pencarian berdasarkan bahan, 12 rujukan tabel TKPI, dan pilihan sumber pada baris resep. Hero dan desain tetap.
 
-Hasil pengujian kandidat alpha29 tersedia di [TEST_REPORT.md](docs/TEST_REPORT.md), [log unit](docs/TEST_OUTPUT_ALPHA29.txt), dan [checkpoint](docs/SARING_PROJECT_STATE.md). Bukti alpha28 dan sebelumnya dipertahankan sebagai riwayat, bukan hasil uji baru. Pengujian Node opsional: `node --test tests/*.test.js` dari root.
+Hasil pengujian kandidat alpha30 tersedia di [TEST_REPORT.md](docs/TEST_REPORT.md), [log unit](docs/TEST_OUTPUT_ALPHA30.txt), dan [checkpoint](docs/SARING_PROJECT_STATE.md). Bukti alpha29 dan sebelumnya adalah riwayat. Pengujian Node: `node --test tests/*.test.js`.
 
 Status **ALPHA CANDIDATE**, bukan STABLE. OCR lengkap, atlas porsi standar terkalibrasi, validasi ilmiah dan pengujian native belum selesai. Tidak ada deployment publik.
 
@@ -296,7 +296,7 @@ Status **ALPHA CANDIDATE**, bukan STABLE. OCR lengkap, atlas porsi standar terka
 
 1. Buka **Sumber, privasi & cadangan** dan unduh cadangan data sebelum memperbarui website.
 2. Gunakan seluruh isi ZIP kandidat untuk memperbarui lingkungan uji. Pertahankan alamat website yang sama agar penyimpanan lokal tetap dapat diakses.
-3. Tutup seluruh tab SARING pada alamat tersebut, buka kembali, dan muat ulang. Periksa indikator versi `v0.8.1-alpha29` dan jumlah 9.810 referensi awal dan katalog tambahan.
+3. Tutup seluruh tab SARING pada alamat tersebut, buka kembali, dan muat ulang. Periksa indikator versi `v0.8.2-alpha30` dan jumlah 9.810 referensi awal dan katalog tambahan.
 4. Uji mode terang/gelap, menu, input formulir, pencarian pangan, panduan, FAQ, footer, dan catatan lama.
 5. Jika versi lama tetap muncul, periksa cache/service worker. Jangan menghapus seluruh data situs atau IndexedDB tanpa cadangan.
 
@@ -328,4 +328,4 @@ Yetti Wira Citerawati SY, S.Pd., S.Gz., M.Pd. (PLP Ahli Muda)
 
 [Website institusi](https://polkesraya.ac.id) · [Jurusan Gizi](https://gizi.polkesraya.ac.id) · [Perpustakaan](https://bibliotec.polkesraya.ac.id)
 
-*SARING v0.8.1-alpha29 · Saring Sebelum Memilih · 2026*
+*SARING v0.8.2-alpha30 · Saring Sebelum Memilih · 2026*

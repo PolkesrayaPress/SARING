@@ -1,22 +1,14 @@
-# TEST REPORT | SARING v0.8.1-alpha29
-STANDARD; baseline SHA256 36f4e085abe39833689f2e07fc05d18d6c2aca9fae4d03a1bb9c8fdc36bb3e23. Scope: SARING_SCOPE_ALPHA29.md. Candidate file hashes and archive identity: external distribution manifest. Node v22.16.0; Chromium with actual source and simulated fetch/IndexedDB; SW lifecycle/fetch tested in Node VM with simulated CacheStorage and real SHA256.
-
-| ID | AC | Method / criterion | Actual | Status |
-|---|---|---|---|---|
-| BASE29 | 04 | exact alpha28, node --test tests/*.test.js | 136/136 | PASS |
-| RED29 | 02 | four SW behavior tests on baseline | four intended failures | FAIL (baseline, expected) |
-| H29-01..04 | 02 | reload install, scope, photo hash, mismatch and offline reuse | 4/4 | PASS |
-| H29-05..07 | 01 | simulated transaction read/commit/abort, stale snapshot, blocked open | 3/3 | PASS |
-| H29-08 | 03 | timeouts and late cleanup using synthetic detector and promises | 1/1 | PASS |
-| H29-09 | 02 | scoped cache cleanup, leave other and legacy caches intact | 1/1 | PASS |
-| REG29 | 04 | all tests on final runtime candidate | 145/145 | PASS |
-| LINT29 | 04 | node --check each root JS | 16/16 | PASS |
-| B29-REG | 04 | repeat dashboard/challenge DOM flows; 2 routes x 3 widths x 2 modes | three flow checks and 12/12 layout, no pageerror | PASS (fixture) |
-| B29-01 | 01 | simulated external write while stale view open | reject, preserve new record | PASS (fixture) |
-| B29-02 | 01 | export after simulated external write | latest record present in exported Blob | PASS (fixture) |
-| NATIVE29 | 01–04 | localhost browser navigation | ERR_BLOCKED_BY_ADMINISTRATOR | BLOCKED |
-| OCR29 | 03 | obtain Tesseract browser binaries | curl registry: Could not resolve host | BLOCKED |
-| REAL29 | 03–04 | actual device camera/OCR accuracy, PWA offline and multi-tab IndexedDB | not executed | NOT_RUN |
-| DOMAIN29 | 04 | domain expert and rights | not approved | NOT_RUN/BLOCKED |
-
-Evidence: TEST_BASELINE_ALPHA29.txt, TEST_RED_ALPHA29.txt, TEST_OUTPUT_ALPHA29.txt, BROWSER_FIXTURE_ALPHA29.txt, browser_fixture_alpha29.py. Baseline RED covers cache behavior only; storage and OCR tests authored after patch, no behavioral RED claimed for them. H29-04 fixture unknown path corrected to valid-shaped nonregistered atlas name; mismatch/unknown negative checks preserved. Two existing tests updated only version constants. No full accessibility/security/performance audit or independent review. Browser fixture deliberately mocks storage; it does not test true serial transaction scheduling or native service worker. Native offline is not claimed. All 150 asset files and style.css unchanged. No new numeric values, photos or new routes. Packaging checks are in external manifest. ALPHA CANDIDATE.
+# TEST REPORT | SARING v0.8.2-alpha30
+Baseline SARING-v0.8.1-alpha29-GitHub-Lengkap-Uji-Lokal.zip, SHA256 66d3885acb13a664f0af646ebe9706e9113e046f086b76ac6dae7dc345912156, CRC clean, 390 files.
+Framework v2.1-alpha1. Scope: SARING_SCOPE_ALPHA30.md. Candidate: final source identified by external distribution manifest.
+| ID | Method / criteria | Actual | Status |
+|---|---|---|---|
+| BASE30 | Node baseline suite | 145/145 | PASS |
+| PH30-01/02 + regression | Node candidate suite | 147/147 | PASS |
+| LINT30 | node --check root JS | 16/16 | PASS |
+| IMG30 | Pillow decode/dimensions/hash; hero RGBA | 5/5 | PASS |
+| B30 | Chromium fixture; 3 widths x 2 themes; all five decoded, contain/center, no document overflow, desktop text area separate, keyboard credit open/close | 6/6 | PASS |
+| PRES30 | byte compare other assets + domain files, app outside home, cache code other than version | 145 assets; domain unchanged | PASS |
+| NATIVE30 | hosting/PWA/IndexedDB | not executed | NOT_RUN |
+| OCR/SCI | OCR full and independent scientific validation | not executed | NOT_RUN |
+Evidence: TEST_BASELINE_ALPHA30.txt, TEST_OUTPUT_ALPHA30.txt, BROWSER_FIXTURE_ALPHA30.txt, browser_fixture_alpha30.py, PHOTO_ASSETS_ALPHA30.json and HOME30 screenshots. Chromium isolated data/fetch/storage fixture, fallback fonts, not live site. First run failed version regex C08; updated only expected version. First browser attempt caught syntax error in array closing bracket, corrected and reran browser, syntax and entire Node suite. Python startup emitted unrelated spreadsheet warmup warning; fixture exited 0. Existing photo-specific tests intentionally updated to new authorized photo baseline, no unrelated assertions weakened. Historical H17 test archived. No publication. User attribution USER_REPORTED; no blanket license granted. Rights for other data and atlas, photo participant consent and expert/native validation remain open.
