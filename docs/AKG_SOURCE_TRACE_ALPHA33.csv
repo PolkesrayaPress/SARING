@@ -1,0 +1,27 @@
+id,group,age,sodium_mg,potassium_mg,chloride_mg,page,kind
+c0,Bayi/Anak,0–5 bulan,120,400,180,12,base
+c6,Bayi/Anak,6–11 bulan,370,700,570,12,base
+c1,Bayi/Anak,1–3 tahun,800,2600,1200,12,base
+c4,Bayi/Anak,4–6 tahun,900,2700,1300,12,base
+c7,Bayi/Anak,7–9 tahun,1000,3200,1500,12,base
+m10,Laki-laki,10–12 tahun,1300,3900,1900,12,base
+m13,Laki-laki,13–15 tahun,1500,4800,2300,12,base
+m16,Laki-laki,16–18 tahun,1700,5300,2500,12,base
+m19,Laki-laki,19–29 tahun,1500,4700,2250,12,base
+m30,Laki-laki,30–49 tahun,1500,4700,2250,13,base
+m50,Laki-laki,50–64 tahun,1300,4700,2100,13,base
+m65,Laki-laki,65–80 tahun,1100,4700,1900,13,base
+m80,Laki-laki,80+ tahun,1000,4700,1600,13,base
+f10,Perempuan,10–12 tahun,1400,4400,2100,13,base
+f13,Perempuan,13–15 tahun,1500,4800,2300,13,base
+f16,Perempuan,16–18 tahun,1600,5000,2400,13,base
+f19,Perempuan,19–29 tahun,1500,4700,2250,13,base
+f30,Perempuan,30–49 tahun,1500,4700,2250,13,base
+f50,Perempuan,50–64 tahun,1400,4700,2100,13,base
+f65,Perempuan,65–80 tahun,1200,4700,1900,13,base
+f80,Perempuan,80+ tahun,1000,4700,1600,13,base
+p1,Hamil,Trimester 1,0,0,0,13,addition
+p2,Hamil,Trimester 2,0,0,0,13,addition
+p3,Hamil,Trimester 3,0,0,0,13,addition
+l1,Menyusui,6 bulan pertama,0,400,0,14,addition
+l2,Menyusui,6 bulan kedua,0,400,0,14,addition
