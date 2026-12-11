@@ -41,3 +41,19 @@ Sumber: `produk_indonesia.csv`, unggahan pengguna. 9.266 baris dengan barcode un
 
 ## Alpha22: Metadata atlas visual
 Foto hanya aset edukasi terpisah. Tidak menambah atau mengubah nilai natrium maupun profil gizi; identitas berdasarkan judul/keterangan dokumen. Hak publikasi belum dikonfirmasi.
+
+## Referensi AKG nasional (alpha33)
+Permenkes 28/2019, Lampiran I Tabel 3 hlm. 12–14; PDF unggahan 34 halaman SHA-256 `ddb5569c943fe9f18356f7483398e983b61c64b05d1804c4dd5c949373f9b03b`. [JDIH Kemenkes](https://jdih.kemkes.go.id/documents/peraturan-menteri-kesehatan-nomor-28-tahun-2019), status berlaku diperiksa 10 Desember 2026; [salinan resmi](https://jdih.kemkes.go.id/storage/documents/pdfs/2019permenkes028.pdf). 78 sel (26 baris × 3 mineral) ditranskripsi manual dari gambar tabel dan dicocokkan dengan tampilan resmi; belum validasi ahli independen. Basis mg/orang/hari. Referensi terpisah, tidak menambah jumlah entri pangan. [WHO sodium reduction](https://www.who.int/news-room/fact-sheets/detail/sodium-reduction): batas preventif dewasa berbeda dari AKG. [PerBPOM 10/2026](https://peraturan.bpk.go.id/Details/357840/peraturan-bpom-no-10-tahun-2026-informasi-nilai-gizi-pada-label-pangan-olahan) berlaku 17 Juni 2026 dan mencabut Perka 9/2016, PerBPOM 16/2020 dan 26/2021; audit ALG/ING terpisah, tidak ada angka ALG baru pada batch ini.
+
+## PerBPOM 10/2026 (alpha34)
+Sumber: PDF unggahan Per BPOM Nomor 10 Tahun 2026.pdf, 73 halaman, SHA256 `069a48d3055ae0328f22922b6d990a82a7ebba3ec3cea4bc40c8fc70054de7bc`. Pasal 8–12, 20, 27–29, 31–34; Lampiran I hlm. 15–18, II contoh hlm. 33–53, III hlm. 55, V hlm. 66, VI hlm. 67. Metadata resmi JDIH BPOM: diundangkan 17 Juni 2026, BN 394; PDF unggahan mempunyai placeholder pada halaman pengundangan sehingga tanggal dikonfirmasi dari metadata, bukan kesamaan byte dengan PDF resmi. PDF tidak dibundel. Rujukan dan batas cakupan: docs/REGULATORY_SOURCE_TRACE_ALPHA34.md.
+
+## RC1: ALG lengkap dan katalog produk
+BPOM 10/2026 Lampiran III hlm 55–56: 39 baris × 6 kelompok, 234 sel termasuk dash/inequality/zero. Read-only reference; no new dietary target. Rujukan data kemasan dan batas lisensi: [PRODUCT_DATA_RC1.md](docs/PRODUCT_DATA_RC1.md). Tidak ada data website tambahan yang dibundel.
+
+## RC2: sumber kalkulator dan edukasi
+- MODIFIKASI RESEP MASAKAN BIJAK GARAM.docx, hlm. 1–3: skenario ilustratif Juhu 10 g garam per 1 L, substitusi 30%, angka sumber 3.900→3.090 mg dengan pembulatan 390/120. Teks hlm. 2 salah satuan 10.000 gram; konteks 10.000 mg. RC2 menggunakan 393/123 mg/g sesuai Materi 1 PERSAGI hlm. 7; hasil 3.930→3.120 mg; selisih 810 mg. Skenario 40% dihitung, bukan hasil lab. Bahan lain dan porsi belum diketahui.
+- Materi 1 PERSAGI hlm. 12–14: hasil laboratorium 8 dari 9 turun, ikan asam manis 373→393 mg; tidak menjamin rasa atau reduksi total. Materi 2 hlm. 9–13, 23: komunikasi dan teach-back; diadaptasi dengan teks ringkas, bukan materi utuh.
+- CISDI materi tambahan 2026 Tabel 1.1 hlm. 4: sebagian kriteria natrium, basis sesuai jenis; draf Nutri-Level 2024 berbeda dari regulasi final BPOM 2026. Tidak mengimplementasikan model penuh.
+- Yulianti dkk. 2026 DOI 10.20884/1.jgipas.2026.10.1.20045: statistik agregat, bukan data produk. WHO 2024 ISBN 9789240092013: tautan referensi, belum tabel terstruktur.
+- Tidak membundel dokumen unggahan atau data scraping baru; status hak sumber existing tidak berubah.

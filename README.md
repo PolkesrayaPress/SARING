@@ -6,13 +6,13 @@
 
 **Aplikasi edukasi gizi preventif untuk membantu masyarakat lebih bijak mengonsumsi garam dan natrium.**
 
-**Versi:** `0.8.4-alpha32` · **Status:** Alpha Candidate · **Akses:** Gratis · **Katalog:** 9.810 referensi pangan awal + 9.266 entri produk + 85 entri pangan Dayak + 75 contoh resep lintas edisi
+**Versi:** `1.0.0-rc2` · **Status:** Kandidat rilis uji terbatas · **Akses:** Gratis · **Katalog:** 9.810 referensi pangan awal + 9.266 entri produk + 85 entri pangan Dayak + 75 contoh resep lintas edisi
 
 SARING membantu masyarakat memeriksa informasi gizi pada kemasan, mengenali sumber natrium tersembunyi, mencari informasi pangan, menghitung jumlah natrium sesuai porsi, membandingkan pilihan makanan, serta mencoba mengurangi garam dalam masakan. Aplikasi ini gratis, nonkomersial, dan tidak memerlukan akun.
 
 SARING ditujukan untuk masyarakat umum, keluarga, mahasiswa, pendidik, dan pendamping kegiatan literasi gizi. Aplikasi ini bukan alat diagnosis, terapi, atau pengganti penilaian tenaga kesehatan.
 
-> **Status paket:** v0.8.4-alpha32, kandidat uji lokal/terbatas. Seluruh katalog sudah dibundel, tetapi hak redistribusi TKPI, NutriSurvey, AndraFarm dan CSV produk Indonesia, kedua buku pangan Dayak dan hak publikasi dokumentasi foto belum dipastikan secara independen. Jangan memublikasikan paket lengkap melalui repository atau website publik sebelum ketentuan sumber dipenuhi. Status gratis tidak dengan sendirinya memberikan hak redistribusi.
+> **Status paket:** v1.0.0-rc2, kandidat uji lokal/terbatas. Seluruh katalog sudah dibundel, tetapi hak redistribusi TKPI, NutriSurvey, AndraFarm dan CSV produk Indonesia, kedua buku pangan Dayak dan hak publikasi dokumentasi foto belum dipastikan secara independen. Jangan memublikasikan paket lengkap melalui repository atau website publik sebelum ketentuan sumber dipenuhi. Status gratis tidak dengan sendirinya memberikan hak redistribusi.
 
 ## Isi README
 
@@ -31,6 +31,11 @@ SARING ditujukan untuk masyarakat umum, keluarga, mahasiswa, pendidik, dan penda
 - [Pembaruan dan pemulihan](#pembaruan-dan-pemulihan)
 - [Privasi dan batasan](#privasi-dan-batasan)
 - [Pengembang](#pengembang)
+
+## Mode Masyarakat dan Tenaga Kesehatan (RC2)
+Mode Masyarakat adalah default: enam kegiatan utama. Pilih Mode Tenaga Kesehatan pada header untuk membuka 12 modul, referensi ALG/AKG/Nutri-Level, telaah data label tambahan dan evaluasi edukasi. Mode bukan verifikasi profesi atau otorisasi. Preferensi disimpan lokal terpisah dari catatan; berpindah mode pada halaman kerja meminta konfirmasi karena isian yang belum disimpan dapat hilang. Data tersimpan tidak dimigrasikan. Pada mode masyarakat subfitur pangan, pembanding, rencana, rempah dan kebiasaan keluarga tersedia dari kegiatan terkait. Kalkulator lama dan resep multibahan tersedia di bagian pilihan lain.
+
+**Hitung Natrium:** isi mg per sajian, ukuran saji, jumlah yang digunakan, satuan yang sama, jumlah porsi dan sumber. **Masak Lebih Sehat:** contoh Juhu 10 g garam, 30% atau 40% diganti MSG murni dengan berat sama; hasil kontribusi bumbu 3.930 menjadi 3.120 atau 2.850 mg. Total resep dan per porsi hanya ditampilkan jika data yang diperlukan diketahui. Contoh bukan takaran anjuran, bukan uji rasa/laboratorium. Mode Tenaga Kesehatan juga memiliki telaah sebagian kriteria natrium CISDI di pembanding, panduan teach-back di Belajar, serta pusat referensi di Sumber/privasi. Belum mencakup seluruh AKG, WHO benchmark per kategori, atau seluruh NPM. Data Harvester tetap staging; tidak ada produk baru yang dibundel. Lihat [scope](docs/SARING_SCOPE_RC2.md) dan [test report](docs/TEST_REPORT.md).
 
 ## Mulai menggunakan SARING
 
@@ -284,11 +289,14 @@ Ketentuan akses dan redistribusi yang sama berlaku pada kedua alternatif. Kompat
 
 Paket lengkap memuat seluruh source, katalog, tes dan dokumentasi. Seluruh file data individual berukuran di bawah 1 MB. Aplikasi menggunakan HTML, CSS, JavaScript ES Modules, JSON, IndexedDB dan Service Worker, tanpa build step atau backend wajib.
 
+## AKG Intelligence (alpha33)
+Buka **07 Rencana natrium harian**, bagian **AKG Intelligence: natrium, kalium dan klor**. Pilih kelompok umur dan jenis kelamin pada Tabel 3 Permenkes 28/2019. Tersedia 21 baris dasar dan lima baris tambahan hamil/menyusui, masing-masing tiga mineral dalam mg/orang/hari. Tabel tambahan ditampilkan terpisah; +0 adalah tambahan nol, bukan kebutuhan nol. Bayi 0–5 bulan: catatan sumber ASI eksklusif. Rentang 65–80/80+ dipertahankan sebagaimana sumber; tidak dipetakan otomatis. Tidak ada profil tersimpan, diagnosis, atau penggantian acuan WHO 2.000 mg pada mesin rencana. Anak 2–15 tahun membutuhkan penyesuaian acuan WHO berdasarkan energi; alat ini tidak menghitungnya. AKG bukan ALG atau batas maksimum. Jangan gunakan kalium untuk menentukan suplementasi/penggantian garam sendiri. Rujukan regulasi tersedia di DATA_SOURCES.md. Tabel vitamin dan zat gizi lainnya belum didigitalkan. Referensi ALG/ING BPOM 10/2026 tersedia pada modul 01 (lihat alpha34).
+
 ## Pengujian dan status rilis
 
 Kerangka POLKESRAYA AI ENGINEERING | Chat Edition v2.1-alpha1. Alpha18 menambah pangan dan contoh resep lokal, serta mengganti foto Catat Makanan di atas alpha17. Alpha20 memperbaiki pembingkaian foto dan konsistensi versi. Alpha21 menambah audit data lokal, pencarian berdasarkan bahan, 12 rujukan tabel TKPI, dan pilihan sumber pada baris resep. Hero dan desain tetap.
 
-Hasil pengujian kandidat alpha32 tersedia di [TEST_REPORT.md](docs/TEST_REPORT.md), [log unit](docs/TEST_OUTPUT_ALPHA32.txt), dan [checkpoint](docs/SARING_PROJECT_STATE.md). Bukti alpha29 dan sebelumnya adalah riwayat. Pengujian Node: `node --test tests/*.test.js`.
+Hasil pengujian kandidat RC2 tersedia di [TEST_REPORT.md](docs/TEST_REPORT.md), [log unit](docs/TEST_OUTPUT_RC2.txt), dan [checkpoint](docs/SARING_PROJECT_STATE.md). Bukti alpha29 dan sebelumnya adalah riwayat. Pengujian Node: `node --test tests/*.test.js`.
 
 Status **ALPHA CANDIDATE**, bukan STABLE. OCR lengkap, atlas porsi standar terkalibrasi, validasi ilmiah dan pengujian native belum selesai. Tidak ada deployment publik.
 
@@ -296,9 +304,9 @@ Status **ALPHA CANDIDATE**, bukan STABLE. OCR lengkap, atlas porsi standar terka
 
 1. Buka **Sumber, privasi & cadangan** dan unduh cadangan data sebelum memperbarui website.
 2. Gunakan seluruh isi ZIP kandidat untuk memperbarui lingkungan uji. Pertahankan alamat website yang sama agar penyimpanan lokal tetap dapat diakses.
-3. Tutup seluruh tab SARING pada alamat tersebut, buka kembali, dan muat ulang. Periksa indikator versi `v0.8.4-alpha32` dan jumlah 9.810 referensi awal dan katalog tambahan.
+3. Tutup seluruh tab SARING pada alamat tersebut, buka kembali, dan muat ulang. Periksa indikator versi `v1.0.0-rc2` dan jumlah 9.810 referensi awal dan katalog tambahan.
 4. Uji mode terang/gelap, menu, input formulir, pencarian pangan, panduan, FAQ, footer, dan catatan lama.
-5. Jika versi lama tetap muncul, pastikan deployment uji sudah selesai. Tutup semua tab dan PWA SARING, lalu buka kembali. Periksa footer v0.8.4-alpha32. Pada Chrome/Edge DevTools > Application > Service Workers, pilih Update atau Unregister jika masih lama; muat ulang dengan Ctrl+Shift+R saat online. Jangan pilih Clear site data atau hapus IndexedDB. CSS index kini menggunakan URL berversi. Rollback: pulihkan paket alpha31 dan perbarui cache setelah backup.
+5. Jika versi lama tetap muncul, pastikan deployment uji sudah selesai. Tutup semua tab dan PWA SARING, lalu buka kembali. Periksa footer v1.0.0-rc2. Pada Chrome/Edge DevTools > Application > Service Workers, pilih Update atau Unregister jika masih lama; muat ulang dengan Ctrl+Shift+R saat online. Jangan pilih Clear site data atau hapus IndexedDB. CSS index kini menggunakan URL berversi. Rollback: pulihkan paket alpha34 dan perbarui cache setelah backup.
 
 Rollback alpha28 ke alpha27: ekspor cadangan alpha28 dan simpan terpisah. Alpha27 mengabaikan field challenge sehingga penulisan ulang pada versi lama dapat menghilangkan kemajuan tantangan. Pulihkan paket alpha27 dan cache pada lingkungan uji; jangan hapus IndexedDB tanpa backup. Rollback alpha27 ke alpha26: ekspor cadangan terlebih dahulu; pulihkan paket alpha26 dan cache pada lingkungan uji. Skema tidak berubah. Rollback alpha26 ke alpha25: ekspor cadangan dahulu; skema sama. Pulihkan paket asli alpha25 pada lingkungan uji dan perbarui cache. Jika kembali ke alpha24, ekspor cadangan alpha25 dan simpan terpisah karena alpha24 mengabaikan field menuPlans; perubahan lokal di alpha24 dapat menghilangkan rencana menu. Kembalikan paket `v0.7.6-alpha24` pada lingkungan uji dan perbarui cache. Jika kembali lebih jauh ke alpha23, catatan porsi juga berisiko hilang. Pemulihan melalui file cadangan mengganti seluruh catatan lokal setelah konfirmasi. Jangan commit file backup pengguna ke repository.
 
@@ -328,4 +336,10 @@ Yetti Wira Citerawati SY, S.Pd., S.Gz., M.Pd. (PLP Ahli Muda)
 
 [Website institusi](https://polkesraya.ac.id) · [Jurusan Gizi](https://gizi.polkesraya.ac.id) · [Perpustakaan](https://bibliotec.polkesraya.ac.id)
 
-*SARING v0.8.4-alpha32 · Saring Sebelum Memilih · 2026*
+*SARING v1.0.0-rc2 · Saring Sebelum Memilih · 2026*
+
+## Smart Label Intelligence (alpha34)
+Pada modul 01 Periksa foto dan label, buka panel BPOM 10/2026. Pilih format label, kelompok ALG produk, basis per sajian/per kemasan dan angka Garam (Natrium) dalam mg, lalu konfirmasi. Persen ALG terpisah dari AKG individu dan acuan preventif WHO. Nol tercantum bukan bukti bebas natrium. Untuk simulasi Nutri-Level minuman, isi gula tanpa laktosa, natrium dan lemak per 100 mL siap konsumsi, jenis pemanis (termasuk ikutan) dan kategori yang benar. Pengecualian lemak hanya untuk susu plain yang memenuhi syarat. Hasil ditahan bila data tidak lengkap atau pemanis tidak sesuai. Simulasi edukasi bukan label resmi atau keputusan kepatuhan. Sepuluh contoh takaran saji bukan daftar lengkap. Tidak ada transfer otomatis ke catatan makan. Lihat docs/REGULATORY_SOURCE_TRACE_ALPHA34.md.
+
+## RC1: tabel ALG dan sumber produk kemasan
+Pada Periksa foto dan label pilih Tabel ALG lengkap (39 komponen, enam kelompok, Lampiran III halaman 55–56). Nilai tidak ditetapkan bukan nol; batas kolesterol bukan penyebut persentase. Mesin persentase natrium dan AKG tiga mineral tetap sama. Pada Cari produk kemasan buka Telaah data label tambahan untuk delapan rujukan dan telaah file JSON opsional. File hanya tersedia pada halaman aktif, tidak menimpa katalog, tidak disimpan ke catatan konsumsi. Lihat [petunjuk dan sumber](docs/PRODUCT_DATA_RC1.md). Paket tidak membawa angka natrium baru dari situs eksternal. AKG lengkap, seluruh takaran saji, Logo Pilihan Lebih Sehat, OCR mandiri masih ditunda. Jangan publikasikan paket sebelum hak dan validasi ahli/native selesai.

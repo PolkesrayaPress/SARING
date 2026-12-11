@@ -1,4 +1,26 @@
+# RC2 | 1.0.0-rc2 (2026-12-11)
+
+- Enam kegiatan masyarakat dan 12 modul tenaga kesehatan; preferensi lokal, navigasi dan footer adaptif.
+- Kalkulator label per sajian ke gram/mL dan per porsi; Smart Kitchen dengan skenario Juhu, garam/MSG 393/123 mg/g dan data tak lengkap.
+- Telaah sebagian kriteria natrium CISDI, panduan edukasi PERSAGI, pusat referensi.
+- Tidak ada perubahan skema penyimpanan, data, foto, rumus core selain versi. Kandidat uji terbatas; tidak ada deployment.
+
+# RC1 — 1.0.0-rc1 (2026-12-11)
+
+- Tabel ALG 39 komponen, 6 kelompok, sumber BPOM 10/2026 Lampiran III.
+- Sumber produk kemasan dan telaah JSON sementara, validasi barcode, basis, satuan, status sumber, izin dan konfirmasi; tanpa penimpaan katalog atau catatan.
+- Versi/cache RC1; UI, seluruh aset, 12 modul, schema dan formula existing tetap.
+- Kandidat uji terbatas, bukan rilis publik stabil. Tidak ada dataset eksternal baru.
+
 # CHANGELOG
+
+## v0.8.6-alpha34
+- Panel referensi BPOM 10/2026 pada modul 01: enam ALG natrium, persen label, simulasi Nutri-Level minuman dengan guard kategori, pemanis, laktosa dan basis, sepuluh contoh takaran saji dan masa peralihan.
+- Tidak mengubah mesin konsumsi, AKG, acuan WHO, foto, desain atau penyimpanan.
+
+## v0.8.5-alpha33
+- Alat referensi AKG read-only di modul 07: 21 kelompok dan lima tambahan maternal, natrium/kalium/klor. Sumber Tabel 3 Permenkes 28/2019. Tidak mengubah acuan WHO, data pengguna, aset atau CSS.
+- Panduan, rujukan dan cache diperbarui. Audit ALG/ING BPOM 10/2026 terpisah.
 
 ## v0.8.4-alpha32
 - Hotfix thumbnail beranda: frame blok, cover eksplisit pada gambar loaded, CSS URL berversi dan precache URL yang sama. Seluruh foto, hero, domain dan penyimpanan tetap.
