@@ -1,0 +1,12 @@
+B25-01 reference, confirmation, calculation and diary separation PASS
+B25-02 recipe edition and unknown guard PASS
+B25-03 edit, source invalidation, date isolation PASS
+B25-04 layout 1440 light PASS
+B25-04 layout 1440 dark PASS
+B25-04 layout 768 light PASS
+B25-04 layout 768 dark PASS
+B25-04 layout 390 light PASS
+B25-04 layout 390 dark PASS
+B25-05 backup, delete, restore fixture PASS
+B25-06 confirmed calculator draft prefill only PASS
+PAGE ERRORS []

@@ -1,0 +1,46 @@
+BF01 catalog and home render PASS
+BF02 route vision PASS Periksa foto dan label
+BF02 route hidden PASS Natrium tersembunyi
+BF02 route calculator PASS Hitung natrium
+BF02 route database PASS Daftar pangan
+BF02 route intelligence PASS Hitung bahan dan porsi
+BF02 route compare PASS Bandingkan makanan dan minuman
+BF02 route recipe PASS Kurangi garam dalam resep
+BF02 route budget PASS Rencana natrium harian
+BF02 route umami PASS Bumbu dan rempah
+BF02 route diary PASS Catatan makan
+BF02 route literacy PASS Belajar dan kuis gizi
+BF02 route family PASS Kebiasaan sehat keluarga
+BF02 route research PASS Evaluasi edukasi
+BF02 route guide PASS Panduan penggunaan
+BF02 route faq PASS Pertanyaan umum
+BF02 route about PASS Sumber, privasi dan cadangan
+BF02 route products PASS Cari produk kemasan
+BF03 vision -> plan with complete/partial guards PASS
+BF04 stale result rejected; diary draft requires confirmation PASS
+BF05 actual dataset bilingual search PASS
+BF06 recipe -> plan PASS
+BF07 review-candidate food plan -> unknown draft PASS
+BF08 comparable label results PASS
+BP01 product -> label with unknown sodium PASS
+BP02 product -> manual label calculation -> plan PASS
+BP03 two product names retained, no sodium auto-filled PASS
+BP04 missing composition stays blank PASS
+BP05 local image decode/render and credits PASS 1440 light
+BP05 local image decode/render and credits PASS 1440 dark
+BP05 local image decode/render and credits PASS 390 light
+BP05 local image decode/render and credits PASS 390 dark
+BP07 same row colors PASS 1440 light rows 3
+BP07 same row colors PASS 1440 dark rows 3
+BP07 same row colors PASS 1100 light rows 4
+BP07 same row colors PASS 1100 dark rows 4
+BP07 same row colors PASS 768 light rows 4
+BP07 same row colors PASS 768 dark rows 4
+BP07 same row colors PASS 390 light rows 12
+BP07 same row colors PASS 390 dark rows 12
+BP08 hover opens/closes credits PASS
+BP09 keyboard toggles credits PASS
+BP10 touch toggle PASS
+BP11 copy and description PASS
+BP06 failed image fallback retains action links PASS
+PAGE ERRORS []

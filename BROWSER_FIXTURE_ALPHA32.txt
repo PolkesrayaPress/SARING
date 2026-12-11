@@ -1,0 +1,31 @@
+PIX32 1440 light ./assets/photos/label-gizi.webp mean/max 1.38 8.69 PASS
+PIX32 1440 light ./assets/photos/bumbu-indonesia.webp mean/max 2.98 11.35 PASS
+PIX32 1440 light ./assets/photos/belanja.webp mean/max 0.97 2.46 PASS
+PIX32 1440 light ./assets/photos/catatan-makan.webp mean/max 2.35 11.2 PASS
+B32 1440 light 4 cover 4:3, hero uniform scale, credit keyboard, routes, layout PASS
+PIX32 1440 dark ./assets/photos/label-gizi.webp mean/max 1.38 8.69 PASS
+PIX32 1440 dark ./assets/photos/bumbu-indonesia.webp mean/max 2.98 11.35 PASS
+PIX32 1440 dark ./assets/photos/belanja.webp mean/max 0.97 2.46 PASS
+PIX32 1440 dark ./assets/photos/catatan-makan.webp mean/max 2.35 11.2 PASS
+B32 1440 dark 4 cover 4:3, hero uniform scale, credit keyboard, routes, layout PASS
+PIX32 768 light ./assets/photos/label-gizi.webp mean/max 1.16 4.33 PASS
+PIX32 768 light ./assets/photos/bumbu-indonesia.webp mean/max 0.85 2.52 PASS
+PIX32 768 light ./assets/photos/belanja.webp mean/max 0.82 1.92 PASS
+PIX32 768 light ./assets/photos/catatan-makan.webp mean/max 2.39 9.29 PASS
+B32 768 light 4 cover 4:3, hero uniform scale, credit keyboard, routes, layout PASS
+PIX32 768 dark ./assets/photos/label-gizi.webp mean/max 1.16 4.33 PASS
+PIX32 768 dark ./assets/photos/bumbu-indonesia.webp mean/max 0.85 2.52 PASS
+PIX32 768 dark ./assets/photos/belanja.webp mean/max 0.82 1.92 PASS
+PIX32 768 dark ./assets/photos/catatan-makan.webp mean/max 2.39 9.29 PASS
+B32 768 dark 4 cover 4:3, hero uniform scale, credit keyboard, routes, layout PASS
+PIX32 390 light ./assets/photos/label-gizi.webp mean/max 1.67 5.5 PASS
+PIX32 390 light ./assets/photos/bumbu-indonesia.webp mean/max 2.45 5.88 PASS
+PIX32 390 light ./assets/photos/belanja.webp mean/max 1.37 5.7 PASS
+PIX32 390 light ./assets/photos/catatan-makan.webp mean/max 3.24 14.56 PASS
+B32 390 light 4 cover 4:3, hero uniform scale, credit keyboard, routes, layout PASS
+PIX32 390 dark ./assets/photos/label-gizi.webp mean/max 1.67 5.5 PASS
+PIX32 390 dark ./assets/photos/bumbu-indonesia.webp mean/max 2.45 5.88 PASS
+PIX32 390 dark ./assets/photos/belanja.webp mean/max 1.37 5.7 PASS
+PIX32 390 dark ./assets/photos/catatan-makan.webp mean/max 3.24 14.56 PASS
+B32 390 dark 4 cover 4:3, hero uniform scale, credit keyboard, routes, layout PASS
+B32 no page errors PASS

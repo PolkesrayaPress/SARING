@@ -1,0 +1,18 @@
+B27-01 real pixel fallback, exact catalog lookup and null sodium PASS
+B27-02 missing catalog code, invalid checksum and changed photo PASS
+B27-03 text adapter fixture, separate review, confirmation and ambiguity PASS
+B27-04 stale OCR discarded PASS
+B27-05 missing OCR manual fallback PASS
+B27-06 layout products 1440 light PASS
+B27-06 layout products 1440 dark PASS
+B27-06 layout products 768 light PASS
+B27-06 layout products 768 dark PASS
+B27-06 layout products 390 light PASS
+B27-06 layout products 390 dark PASS
+B27-06 layout vision 1440 light PASS
+B27-06 layout vision 1440 dark PASS
+B27-06 layout vision 768 light PASS
+B27-06 layout vision 768 dark PASS
+B27-06 layout vision 390 light PASS
+B27-06 layout vision 390 dark PASS
+PAGE ERRORS []

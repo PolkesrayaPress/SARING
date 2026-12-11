@@ -1,0 +1,36 @@
+{
+  "baseline_sha256": "1238ef6014d4ce6a3449a1d71d587261764e26879a73be5bf6486dd8bb41c332",
+  "unchanged_existing_assets": 23,
+  "modified": [
+    "CHANGELOG.md",
+    "PHOTO_CREDITS.md",
+    "README.md",
+    "app.js",
+    "core.js",
+    "docs/PROJECT_STATE.md",
+    "docs/SARING_PROJECT_STATE.md",
+    "docs/TEST_REPORT.md",
+    "index.html",
+    "package.json",
+    "sw.js",
+    "tests/catalog.test.js",
+    "tests/products.test.js",
+    "tests/ui-static.test.js"
+  ],
+  "added": [
+    "assets/photos/belanja.webp",
+    "assets/photos/bumbu-indonesia.webp",
+    "assets/photos/catatan-makan.webp",
+    "assets/photos/label-gizi.webp",
+    "docs/CONTRAST_ALPHA14.json",
+    "docs/CONTRAST_OUTPUT_ALPHA14.txt",
+    "docs/DOM_FIXTURE_ALPHA14.txt",
+    "docs/PHOTO_ASSETS_ALPHA14.json",
+    "docs/PROJECT_STATE_ALPHA13.md",
+    "docs/SARING_PROJECT_STATE_ALPHA13.md",
+    "docs/TEST_OUTPUT_ALPHA14.txt",
+    "docs/TEST_REPORT_ALPHA13.md",
+    "docs/browser_fixture_alpha14.py"
+  ],
+  "removed": []
+}

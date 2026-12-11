@@ -1,0 +1,179 @@
+{
+  "version": "0.7.8-alpha26",
+  "groups": [
+    {
+      "file": "assets/foods.json",
+      "rows": 33,
+      "numeric": 22,
+      "unknown": 11,
+      "zero": 6,
+      "invalid": 0,
+      "basis": {
+        "100g": 31,
+        "g": 2
+      },
+      "sha256": "c9c1772346696d5b0f6dfde95e24370086dcdb58fab999905c8e01653f23d5f8"
+    },
+    {
+      "file": "assets/datasets/andrafarm-review.json",
+      "rows": 1148,
+      "numeric": 850,
+      "unknown": 298,
+      "zero": 0,
+      "invalid": 0,
+      "basis": {
+        "100g": 1148
+      },
+      "sha256": "b509ec468f80b86874c813d8750ce01ebf6cc28c2eff1052130f6cc66a0d3230"
+    },
+    {
+      "file": "assets/datasets/cnf2026-01.json",
+      "rows": 2186,
+      "numeric": 2184,
+      "unknown": 2,
+      "zero": 76,
+      "invalid": 0,
+      "basis": {
+        "100g": 2186
+      },
+      "sha256": "e2f7268508574c07e52c480e1a3e2af4ad4a9aa633b1024fcf2c5f584974a722"
+    },
+    {
+      "file": "assets/datasets/cnf2026-02.json",
+      "rows": 2144,
+      "numeric": 2106,
+      "unknown": 38,
+      "zero": 21,
+      "invalid": 0,
+      "basis": {
+        "100g": 2144
+      },
+      "sha256": "97899393092df1241160cf6bfec502f26003500364f816750b0d192c2d4931a1"
+    },
+    {
+      "file": "assets/datasets/cnf2026-03.json",
+      "rows": 1663,
+      "numeric": 1660,
+      "unknown": 3,
+      "zero": 14,
+      "invalid": 0,
+      "basis": {
+        "100g": 1663
+      },
+      "sha256": "6ff8242f8a2a6225c262d29097d2dae28fd9d1614077ba15998ac34ed984af7a"
+    },
+    {
+      "file": "assets/datasets/dayak-foods.json",
+      "rows": 85,
+      "numeric": 16,
+      "unknown": 69,
+      "zero": 0,
+      "invalid": 0,
+      "basis": {
+        "100g": 66,
+        "None": 17,
+        "serving": 2
+      },
+      "sha256": "c48d27bc4fbeaf65efaa66b28bcb27506bd3b79e3ab0c18be2f81cbea3679ffa"
+    },
+    {
+      "file": "assets/datasets/dayak-recipes.json",
+      "rows": 75,
+      "numeric": 5,
+      "unknown": 70,
+      "zero": 0,
+      "invalid": 0,
+      "basis": {
+        "per_porsi": 69,
+        "per_resep": 4,
+        "tidak_ditetapkan": 2
+      },
+      "sha256": "0245042ec72399a84c8a161e31c6e5353655bfd6ece15cb8ac6a74f28e5e71d6"
+    },
+    {
+      "file": "assets/datasets/fda-previous-01.json",
+      "rows": 41,
+      "numeric": 41,
+      "unknown": 0,
+      "zero": 16,
+      "invalid": 0,
+      "basis": {
+        "100g": 41
+      },
+      "sha256": "fec3acb8e9b55243ac227a8061e788d73bfe7f3d88013505303c096093bb3b08"
+    },
+    {
+      "file": "assets/datasets/nutrisurvey-review.json",
+      "rows": 1105,
+      "numeric": 1007,
+      "unknown": 98,
+      "zero": 0,
+      "invalid": 0,
+      "basis": {
+        "100g": 1105
+      },
+      "sha256": "1d430b3487baf60e0c307424972c0d413ab010d9202fad1613e6e808ea435255"
+    },
+    {
+      "file": "assets/datasets/tkpi2020-review.json",
+      "rows": 1066,
+      "numeric": 589,
+      "unknown": 477,
+      "zero": 0,
+      "invalid": 0,
+      "basis": {
+        "100g": 1066
+      },
+      "sha256": "e0d58857a971e0080387b0e981c69baef1fa5cc1a52b078c4578a4f3585804af"
+    },
+    {
+      "file": "assets/datasets/usda-foundation2026-01.json",
+      "rows": 424,
+      "numeric": 378,
+      "unknown": 46,
+      "zero": 94,
+      "invalid": 0,
+      "basis": {
+        "100g": 424
+      },
+      "sha256": "cfe4e7eb115d04d99eb7eaaaa55c201953f3a22e242c01cc9b1b21db2c1fa50a"
+    }
+  ],
+  "unique_catalog_ids": 9970,
+  "products": {
+    "records": 9266,
+    "unique_barcodes": 9266,
+    "numeric_natrium": 0
+  },
+  "local_missing_origin": [
+    "dayak-2026-fig-3",
+    "dayak-2026-fig-18",
+    "dayak-2026-fig-24",
+    "dayak-2026-table-31",
+    "dayak-2026-fig-40",
+    "dayak-2026-fig-42",
+    "dayak-2026-fig-44",
+    "dayak-2026-fig-45",
+    "dayak-2026-fig-46",
+    "dayak-2026-fig-47",
+    "dayak-2026-fig-50",
+    "dayak-2026-fig-52",
+    "dayak-2026-fig-55",
+    "dayak-2025-food-1",
+    "dayak-2025-food-6",
+    "dayak-2025-food-15",
+    "dayak-2025-food-22",
+    "dayak-2025-food-23",
+    "dayak-2025-food-25"
+  ],
+  "source_sha256": {
+    "Warisan_Pangan_Dayak_Kalimantan_Tengah_Revisi_BRIN.docx": "800b6d266c6776a741ace6f93a49d7c71a583a23fa335d9b7f0f274b4801a1eb",
+    "ISBN_9786238989904.pdf": "0a20820e8bf6b0f5c269bae9196b2ed02c193d74cf986d2bfeebfd6b6bbccafd",
+    "TKPI Final 30April2018 Katalog.pdf": "8b6f842a7bd51ac78d53a1fa44278a52c28c12820f2e7689c37fd3e16d3c19ea"
+  },
+  "source_checks": {
+    "book_values": 21,
+    "tkpi_index": 12,
+    "method": "DOCX structured table reading, PDF text and visual row crop; manual source numeric transcription and catalog comparison, no independent science review"
+  }
+}

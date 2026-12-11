@@ -1,0 +1,6 @@
+M22-01 manager loads 160 entri siap dipilih. 119 foto dalam manifest.
+M22-02 single import and confirmation guard PASS
+M22-03 ZIP bulk import PASS
+crypto.subtle available False
+M22-04 ZIP export with digest bridge PASS; native browser digest NOT_RUN
+PAGE ERRORS []
