@@ -1,13 +1,2 @@
-# TEST REPORT | SARING v0.8.4-alpha32
-Baseline ZIP SHA256 ff63c352416e24f21659ef6f400cde81c0d43eaf8158aa225d23085120adf78c, 426 files, CRC clean. Scope SARING_SCOPE_ALPHA32.md. Candidate identity in external manifest.
-| ID | Method and criterion | Actual | Status |
-|---|---|---|---|
-| BASE32 | Node baseline without added test | 147/147 | PASS |
-| RED32 | versioned stylesheet and exact precache test on baseline | 1 intended failure | FAIL (expected RED) |
-| REG32 | Node suite on candidate | 148/148 | PASS |
-| LINT32 | node --check root JS files | all pass | PASS |
-| B32 | Chromium actual HTML stylesheet link via isolated route, actual CSS/JS/photos, 1440/768/390 both themes; cover 4:3, hero scaling, credit keyboard, routes, no overflow/page errors | 6/6 | PASS |
-| PIX32 | compare 15 sampled 7x7 RGB patches including both side edges per photo against proportional crop of source; mean channel error <12 and max <35 per frame | 24/24 | PASS |
-| PRES32 | compare original asset bytes and app.js/storage.js/PHOTO_CREDITS.md | 150 assets unchanged; app.js, storage and credits unchanged | PASS |
-| NATIVE32 | production URL, installed service worker, IndexedDB | not accessed | NOT_RUN |
-Evidence TEST_BASELINE_ALPHA32.txt, TEST_RED_ALPHA32.txt, TEST_OUTPUT_ALPHA32.txt, BROWSER_FIXTURE_ALPHA32.txt, browser_fixture_alpha32.py and HOME32 screenshots. Fixture uses intercepted local responses, mocked storage, fallback font; not native PWA or website. Initial candidate C08 failed due to old version literal; updated version expectation only, rerun passed. USER_REPORTED screenshot is consistent with old 16:10/contain but deployed cause not proven. No deployment. Other rights, OCR and expert validation blockers remain.
+# SARING RC2 test report
+Candidate v1.0.0-rc2. Evidence bound to distribution passport and runtime SHA256 manifest. Node v22.16.0, Chromium Playwright fixture (data URL modules, local immutable datasets, mocked IndexedDB/localStorage, no live network, fallback fonts). Baseline 166/166 PASS, candidate 173/173 PASS. RC2-01 mode/group routing; 02 label 1525/381.25; 03 invalid units/unknown; 04 Juhu 30/40; 05 existing MSG and total increase; 06 missing portions/other inputs; 07 partial CISDI thresholds. See TEST_BASELINE_RC2.txt, TEST_OUTPUT_RC2.txt. Four existing assertions updated solely to new version or explicit professional-only AKG invocation; old checks otherwise retained. Initial two assertion failures saved TEST_INITIAL_RC2.txt; browser initial failure from history.replaceState in fixture corrected by hash redirect; initial log retained. Browser fixture RC2 six groups PASS (1440,768,390 x light/dark): menu counts, footer, route, visibility, calc, slider, validation, photo decode/cover, fixture state, layout, no page errors. BROWSER_FIXTURE_RC2.txt. Extra RC1-specific browser regression attempted, timed out before result; no PASS. Native PWA/IndexedDB, hosting and professional user validation NOT_RUN. Full security/accessibility/mutation test NOT_RUN. Redistribution rights BLOCKED. No new source data published. No STABLE.
