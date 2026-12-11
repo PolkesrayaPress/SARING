@@ -335,3 +335,7 @@ body[data-route=home] .photo-grid .photo-tile:nth-child(4) img{object-position:5
 @media(max-width:520px){#trendPanel .trend-day{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#trendPanel .trend-day>strong{grid-column:1/-1}#trendPanel .trend-metrics{grid-template-columns:1fr}}
 
 @media(min-width:851px){.editorial-hero.hero{grid-template-columns:minmax(0,38%) minmax(0,62%)}.editorial-hero .hero-visual{inset:0 0 0 42%}}
+
+/* RC2: audience preference, existing theme tokens and images unchanged. */
+.audience-control{display:flex;flex-direction:column;gap:3px;font-size:.75rem;min-width:0;margin:0}.audience-control select{font:inherit;font-weight:700;width:auto;max-width:100%;min-width:0;margin:0;padding:7px 9px}.head-actions{flex-wrap:wrap}.audience-subnav{margin-top:1rem}.audience-subnav .actions{flex-wrap:wrap}
+@media(max-width:600px){.audience-control{max-width:100%}.head-actions{max-width:100%}}
