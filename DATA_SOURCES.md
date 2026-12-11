@@ -57,3 +57,6 @@ BPOM 10/2026 Lampiran III hlm 55–56: 39 baris × 6 kelompok, 234 sel termasuk 
 - CISDI materi tambahan 2026 Tabel 1.1 hlm. 4: sebagian kriteria natrium, basis sesuai jenis; draf Nutri-Level 2024 berbeda dari regulasi final BPOM 2026. Tidak mengimplementasikan model penuh.
 - Yulianti dkk. 2026 DOI 10.20884/1.jgipas.2026.10.1.20045: statistik agregat, bukan data produk. WHO 2024 ISBN 9789240092013: tautan referensi, belum tabel terstruktur.
 - Tidak membundel dokumen unggahan atau data scraping baru; status hak sumber existing tidak berubah.
+
+## RC3: Gizipedia dan NilaiGizi.id
+Hasil Harvester tanggal 11 Desember 2026 ditelaah sebagai data sekunder terpisah. Tidak ada data mentah atau staging dibundel di aplikasi; izin redistribusi tidak terverifikasi. Lihat docs/HARVEST_DATA_RC3.md. Jangan mengambil skor Nutri-Level pihak ketiga sebagai klasifikasi resmi. Tidak ada barcode pada batch ini.

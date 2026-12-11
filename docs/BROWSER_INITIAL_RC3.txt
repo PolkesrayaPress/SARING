@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/tmp/saring-rc3/docs/browser_fixture_rc3.py", line 34, in <module>
+    mode('public');route('products');assert page.locator('#harvestFile').count()==0
+    ~~~~^^^^^^^^^^
+  File "/tmp/saring-rc3/docs/browser_fixture_rc3.py", line 25, in mode
+    assert page.evaluate("localStorage.getItem('saring-audience')")==m
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

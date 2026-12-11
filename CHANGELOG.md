@@ -183,3 +183,7 @@
 - Redesign awal UI/UX SARING.
 - Penambahan rute `#guide` dan `#faq`.
 - Penambahan footer, topbar baru, serta perluasan bank soal modul literasi.
+
+## v1.0.0-rc3 (2026-12-11) - local harvested product review
+- Professional-only optional staging importer for Gizipedia and NilaiGizi, with source filtering, confirmation-gated calculation, strict provenance/URL and null handling. Base catalogue/diary unchanged.
+- Separate staging delivery; no scraped dataset in deployable application. 328 source records after deduplication; publication remains blocked by rights and scientific review.

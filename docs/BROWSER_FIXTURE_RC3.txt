@@ -1,0 +1,7 @@
+RC3 1440 light import 328, source, search, confirmation, calculation, invalid JSON, mode and fixture state PASS
+RC3 1440 dark import 328, source, search, confirmation, calculation, invalid JSON, mode and fixture state PASS
+RC3 768 light import 328, source, search, confirmation, calculation, invalid JSON, mode and fixture state PASS
+RC3 768 dark import 328, source, search, confirmation, calculation, invalid JSON, mode and fixture state PASS
+RC3 390 light import 328, source, search, confirmation, calculation, invalid JSON, mode and fixture state PASS
+RC3 390 dark import 328, source, search, confirmation, calculation, invalid JSON, mode and fixture state PASS
+RC3 no page errors PASS

@@ -343,3 +343,6 @@ Pada modul 01 Periksa foto dan label, buka panel BPOM 10/2026. Pilih format labe
 
 ## RC1: tabel ALG dan sumber produk kemasan
 Pada Periksa foto dan label pilih Tabel ALG lengkap (39 komponen, enam kelompok, Lampiran III halaman 55–56). Nilai tidak ditetapkan bukan nol; batas kolesterol bukan penyebut persentase. Mesin persentase natrium dan AKG tiga mineral tetap sama. Pada Cari produk kemasan buka Telaah data label tambahan untuk delapan rujukan dan telaah file JSON opsional. File hanya tersedia pada halaman aktif, tidak menimpa katalog, tidak disimpan ke catatan konsumsi. Lihat [petunjuk dan sumber](docs/PRODUCT_DATA_RC1.md). Paket tidak membawa angka natrium baru dari situs eksternal. AKG lengkap, seluruh takaran saji, Logo Pilihan Lebih Sehat, OCR mandiri masih ditunda. Jangan publikasikan paket sebelum hak dan validasi ahli/native selesai.
+
+## RC3: Database hasil Harvester (telaah lokal)
+Mode Tenaga Kesehatan > Cari produk kemasan > Database hasil Harvester. Pilih JSON staging yang diberikan terpisah, telaah dan cari produk. Cocokkan dengan label sebelum simulasi. Data tidak mengganti katalog/diari, tidak disimpan setelah berpindah halaman. Jangan unggah data staging ke repo publik. Lihat docs/HARVEST_DATA_RC3.md. RC3 kandidat uji terbatas, rollback RC2 setelah backup.
